@@ -1,0 +1,355 @@
+caption_id,contest,image_path,caption,true_source,generator,tier,human_mean,votes,precision,funny,somewhat_funny,not_funny,n_words
+522_h00,522,data/cartoons/522.jpg,Have you tried turning it off and back on again?,human,,top,1.8973076006671432,4197,0.0116806262142858,1008,1750,1439,10
+522_h01,522,data/cartoons/522.jpg,"Yes sir, a martini for you and a screwdriver for the monster.",human,,top,1.796319018404908,2445,0.0157406978032525,542,863,1040,12
+522_h02,522,data/cartoons/522.jpg,"Do you still need a hand, Sir?",human,,top,1.7570934256055364,1445,0.0202513203423784,295,504,646,7
+522_h03,522,data/cartoons/522.jpg,the mrs. requests you come upstairs and try creating life the old fashioned way,human,,top,1.7379983726606998,1229,0.0222571639854489,255,397,577,14
+522_h04,522,data/cartoons/522.jpg,He has your mother's eyes.,human,,top,1.7188841201716738,932,0.0256830827668079,192,286,454,5
+522_h05,522,data/cartoons/522.jpg,"Yes sir, good help is hard to make.",human,,middle,1.502262443438914,221,0.0428443820012845,17,77,127,8
+522_h06,522,data/cartoons/522.jpg,"Sadly, sir, monster.com is already taken. Did you have a second choice?",human,,middle,1.4977168949771689,219,0.0472858625518737,26,57,136,12
+522_h07,522,data/cartoons/522.jpg,"Sir, should I set an extra place for dinner?",human,,middle,1.5023255813953489,215,0.0479415072335989,26,56,133,9
+522_h08,522,data/cartoons/522.jpg,"Sir, may I say, by using domestic parts you are making America Great Again",human,,middle,1.4976525821596245,213,0.0478172757162095,25,56,132,14
+522_h09,522,data/cartoons/522.jpg,I've prepared a guest room with all the creature comforts,human,,middle,1.5023696682464456,211,0.0462419371285325,21,64,126,10
+522_h10,522,data/cartoons/522.jpg,Mr. Drake U. La the rapper on the telly for you Doctor.,human,,bottom,1.0,37,0.0273998312175595,0,0,37,12
+522_h11,522,data/cartoons/522.jpg,Mr. Purr-kins. Does your muhthuh know what you are doing?,human,,bottom,1.0,37,0.0273998312175595,0,0,37,10
+522_h12,522,data/cartoons/522.jpg,"Sir, your mother has called to ask why she hasn't heard from you in several and asks if you're alright.",human,,bottom,1.0,36,0.0281718084909505,0,0,36,20
+522_h13,522,data/cartoons/522.jpg,Fly the friendlier catapult coach class prototype is ready for testing.,human,,bottom,1.0,34,0.0298540717013266,0,0,34,11
+522_h14,522,data/cartoons/522.jpg,Mama was asking when you and Papa will be coming to dinner?,human,,bottom,1.0,37,0.0273998312175595,0,0,37,12
+528_h00,528,data/cartoons/528.jpg,Welcome to Weight Watchers!,human,,top,1.6428571428571428,42,0.1312029068057275,10,7,25,4
+528_h01,528,data/cartoons/528.jpg,We're here today to discuss firing the architect.,human,,top,1.625,40,0.1055358731087231,4,17,19,8
+528_h02,528,data/cartoons/528.jpg,This meeting is getting away from me.,human,,top,1.6216216216216215,37,0.1361821302507295,8,7,22,7
+528_h03,528,data/cartoons/528.jpg,I am entertaining a motion to evacuate. Do I hear a second?,human,,top,1.619047619047619,42,0.1178217957529481,7,12,23,12
+528_h04,528,data/cartoons/528.jpg,Welcome to orientation.,human,,top,1.5897435897435896,39,0.1145191715172835,5,13,21,3
+528_h05,528,data/cartoons/528.jpg,"Before we begin, I'd just like to point out that Mr. Gehry was very highly recommended.",human,,middle,1.5,34,0.128407217660212,5,7,22,16
+528_h06,528,data/cartoons/528.jpg,"On second thought, maybe rolling chairs were a bad idea.",human,,middle,1.5,34,0.128407217660212,5,7,22,10
+528_h07,528,data/cartoons/528.jpg,We appear to have reached the tipping point.,human,,middle,1.5142857142857142,35,0.1320264079226409,6,6,23,8
+528_h08,528,data/cartoons/528.jpg,I see the weight of my argument has failed to move you in my direction.,human,,middle,1.5142857142857142,35,0.1320264079226409,6,6,23,15
+528_h09,528,data/cartoons/528.jpg,Welcome to the Pisa branch offices.,human,,middle,1.4857142857142858,35,0.1255001996813073,5,7,23,6
+528_h10,528,data/cartoons/528.jpg,So our plan to move corporate HQ offshore has had some unexpected drawbacks...,human,,bottom,1.0,17,0.0606339062590832,0,0,17,13
+528_h11,528,data/cartoons/528.jpg,"This is MY seat, Perkins -- no matter how early you get to the meeting.",human,,bottom,1.0,18,0.0571661950475029,0,0,18,15
+528_h12,528,data/cartoons/528.jpg,Who's up for a pie fight?,human,,bottom,1.0,18,0.0571661950475029,0,0,18,6
+528_h13,528,data/cartoons/528.jpg,"Ooh, I can see Chapter 11 from up here!",human,,bottom,1.0,17,0.0606339062590832,0,0,17,9
+528_h14,528,data/cartoons/528.jpg,Can anyone tell me why this conference room is called 'The Titanic?',human,,bottom,1.0,17,0.0606339062590832,0,0,17,12
+568_h00,568,data/cartoons/568.jpg,Our timeshare presentation will begin in about 5 minutes.,human,,top,1.8491287717807048,2353,0.0164711708441411,600,798,955,9
+568_h01,568,data/cartoons/568.jpg,If you get a choice the East River is nice.,human,,top,1.7964601769911503,1356,0.0209161007128377,292,496,568,10
+568_h02,568,data/cartoons/568.jpg,"Grammatically, indeed it IS sleep with the fish, not 'fishes'.",human,,top,1.7952488687782806,1768,0.0195652054514357,454,498,816,10
+568_h03,568,data/cartoons/568.jpg,So Vito tells me you're leaving the organization.,human,,top,1.7944832944832945,2574,0.0154078134037144,576,893,1105,8
+568_h04,568,data/cartoons/568.jpg,How was your flight in on United?,human,,top,1.7630757220921156,2562,0.0159212141585978,600,755,1207,7
+568_h05,568,data/cartoons/568.jpg,What does your Fitbit say now?,human,,middle,1.4982332155477032,283,0.0454353392744073,47,47,189,6
+568_h06,568,data/cartoons/568.jpg,"Well, I'd say you're going easy on yourselves considering you voted for him.",human,,middle,1.4982332155477032,283,0.045983601421882,49,43,191,13
+568_h07,568,data/cartoons/568.jpg,If it's any consolation-- these new shoes are killing me too,human,,middle,1.4981949458483754,277,0.041433701913766,31,76,170,11
+568_h08,568,data/cartoons/568.jpg,I see you've met my husband.,human,,middle,1.4963768115942029,276,0.0399268726825441,26,85,165,6
+568_h09,568,data/cartoons/568.jpg,"So, how long have you two Democrats been in Washington?",human,,middle,1.4945054945054943,273,0.0422005908814224,32,71,170,10
+568_h10,568,data/cartoons/568.jpg,"So, come here often?",human,,bottom,1.0,23,0.0444554224474387,0,0,23,4
+568_h11,568,data/cartoons/568.jpg,I see you two took the Met's new Mafia tour.,human,,bottom,1.0,19,0.0540738070435875,0,0,19,10
+568_h12,568,data/cartoons/568.jpg,Stomping grapes is the welcome ritual in our club. This way we do not run out of wine.,human,,bottom,1.0,19,0.0540738070435875,0,0,19,18
+568_h13,568,data/cartoons/568.jpg,Who's ready for party games?,human,,bottom,1.0,20,0.0512989176042577,0,0,20,5
+583_h00,583,data/cartoons/583.jpg,So much for the suggestion box being anonymous,human,,top,2.082170193606484,4442,0.011592466394245,1523,1761,1158,8
+583_h01,583,data/cartoons/583.jpg,"Don't worry, Ken's in stocks. You'll be working in bonds.",human,,top,2.0762545556490046,3567,0.0129016348244158,1205,1429,933,10
+583_h02,583,data/cartoons/583.jpg,"Whatever you do, don't take the stock option.",human,,top,2.0733269292347103,3123,0.0140774667889988,1089,1174,860,8
+583_h03,583,data/cartoons/583.jpg,Let's see him check his phone during a meeting now.,human,,top,2.058666666666667,3750,0.012484095569406,1212,1546,992,10
+583_h04,583,data/cartoons/583.jpg,It was a very hostile takeover.,human,,top,2.034298224276332,4111,0.0121595028588306,1322,1608,1181,6
+583_h05,583,data/cartoons/583.jpg,This area is stocks. Next door is bonds.,human,,middle,1.5,206,0.0470538609465651,21,61,124,8
+583_h06,583,data/cartoons/583.jpg,I have a hunch the audit isn't going so well.,human,,middle,1.5,206,0.0490255506605529,25,53,128,10
+583_h07,583,data/cartoons/583.jpg,"It may be harsh, but missing pens and paper clips are down 40%",human,,middle,1.5,114,0.0626114903744173,11,35,68,13
+583_h08,583,data/cartoons/583.jpg,He doesn't use the oxford comma.,human,,middle,1.5023923444976075,209,0.0489700705513366,26,53,130,6
+583_h09,583,data/cartoons/583.jpg,"Notice how it's never upper management, no matter what they've done.",human,,middle,1.497560975609756,205,0.0487158826127819,24,54,127,11
+583_h10,583,data/cartoons/583.jpg,"Our new CEO is an avowed Liberal... and very upset when he heard Jerry spreading his slogan; "" The pillory for Hillary """,human,,bottom,1.0,18,0.0571661950475029,0,0,18,23
+583_h11,583,data/cartoons/583.jpg,"Good luck with the end of your shift, Steven!",human,,bottom,1.0,17,0.0606339062590832,0,0,17,9
+583_h12,583,data/cartoons/583.jpg,He forgot casual Friday. Twice.,human,,bottom,1.0,17,0.0606339062590832,0,0,17,5
+583_h13,583,data/cartoons/583.jpg,So now we're all more careful about hitting 'Reply All.',human,,bottom,1.0,17,0.0606339062590832,0,0,17,10
+583_h14,583,data/cartoons/583.jpg,He's just waiting for someone to ask about his stocks.,human,,bottom,1.0,17,0.0606339062590832,0,0,17,10
+587_h00,587,data/cartoons/587.jpg,I see myself in so much of his work.,human,,top,1.999482669425763,1933,0.0173562810210837,562,808,563,9
+587_h01,587,data/cartoons/587.jpg,I was young and needed the money.,human,,top,1.9762057877813504,1555,0.0206066925102993,495,528,532,7
+587_h02,587,data/cartoons/587.jpg,It's a forgery. The original is only a half-mile from where I live.,human,,top,1.930921052631579,1824,0.0183961798329018,504,690,630,13
+587_h03,587,data/cartoons/587.jpg,"It's a little pedestrian, don't you think?",human,,top,1.9308943089430888,1230,0.0223797683886368,339,467,424,7
+587_h04,587,data/cartoons/587.jpg,You can almost hear the car coming.,human,,top,1.925531914893617,1880,0.0184123384567366,534,672,674,7
+587_h05,587,data/cartoons/587.jpg,"I couldn't get anywhere with her, and now she's a nude model.",human,,middle,1.5,378,0.0410809960854453,73,43,262,12
+587_h06,587,data/cartoons/587.jpg,That was back in the day when we walked on all fours.,human,,middle,1.5,378,0.0369439414942514,50,89,239,12
+587_h07,587,data/cartoons/587.jpg,"It kind of ruins the element of surprise, don't you think?",human,,middle,1.4986737400530503,377,0.0360527476852025,45,98,234,11
+587_h08,587,data/cartoons/587.jpg,"I gotta be honest, I don't get it.",human,,middle,1.4986666666666666,375,0.0375496660607193,52,83,240,8
+587_h09,587,data/cartoons/587.jpg,I especially appreciate the way that the color scheme and the diagonal format heightens the sense of existential angst.,human,,middle,1.5025906735751295,386,0.0358030907928135,47,100,239,19
+587_h10,587,data/cartoons/587.jpg,And that's my aunt Alice and my nephew Conrad.,human,,bottom,1.0,28,0.0363696483726653,0,0,28,9
+587_h11,587,data/cartoons/587.jpg,Completely misses that our rut is raison d'être of the exhibition.,human,,bottom,1.0,29,0.0350931203171798,0,0,29,11
+587_h12,587,data/cartoons/587.jpg,"I really think this one captures a mothers love, don't you frank?",human,,bottom,1.0,28,0.0363696483726653,0,0,28,12
+587_h13,587,data/cartoons/587.jpg,And this is Bucky with his coach before he went pro...,human,,bottom,1.0,30,0.0339031751810405,0,0,30,11
+587_h14,587,data/cartoons/587.jpg,"I'm sick of the economy, dear. Can't we disagree about something else?",human,,bottom,1.0,28,0.0363696483726653,0,0,28,12
+616_h00,616,data/cartoons/616.jpg,I've advised my client not to talk.,human,,top,1.907074780058651,5456,0.0105456176123256,1425,2099,1932,7
+616_h01,616,data/cartoons/616.jpg,I've got corporate up my ass on this one John...,human,,top,1.901238122660524,3473,0.0143328211917637,1084,962,1427,10
+616_h02,616,data/cartoons/616.jpg,I want to report inappropriate touching.,human,,top,1.8798805695911804,4354,0.0125185105238176,1255,1321,1778,6
+616_h03,616,data/cartoons/616.jpg,Of course he had a hand in this!,human,,top,1.87595818815331,4305,0.011854354369021,1068,1635,1602,8
+616_h04,616,data/cartoons/616.jpg,I need you to order all of the 'For Dummies' books on this list.,human,,top,1.860056657223796,1765,0.0186629338330688,436,646,683,14
+616_h05,616,data/cartoons/616.jpg,The boss says we need to downsize.,human,,middle,1.5,412,0.0339349947803022,46,114,252,7
+616_h06,616,data/cartoons/616.jpg,Here's my resume for White House Press Officer.,human,,middle,1.501199040767386,417,0.0361142853934483,61,87,269,8
+616_h07,616,data/cartoons/616.jpg,My client and I speak with one voice.,human,,middle,1.501199040767386,417,0.0336348485541452,46,117,254,8
+616_h08,616,data/cartoons/616.jpg,is this your tweet that calls me a dummy with little hands?,human,,middle,1.498759305210918,403,0.0369134125354884,60,81,262,12
+616_h09,616,data/cartoons/616.jpg,You think you can manipulate me?!,human,,middle,1.5023809523809524,420,0.0331164914533583,44,123,253,6
+616_h10,616,data/cartoons/616.jpg,Geez and people think I'm thick! For the very last time my name is Snerd not Snide!,human,,bottom,1.0,29,0.0350931203171798,0,0,29,17
+616_h11,616,data/cartoons/616.jpg,"You heard him, Raphael",human,,bottom,1.0,29,0.0350931203171798,0,0,29,4
+616_h12,616,data/cartoons/616.jpg,"OK, I admit, our new avatar technology needs some work.",human,,bottom,1.0,30,0.0339031751810405,0,0,30,10
+651_h00,651,data/cartoons/651.jpg,No need to panic: a reptile dysfunction is common for men of your age.,human,,top,1.771551724137931,232,0.0558043548004169,63,53,116,14
+651_h01,651,data/cartoons/651.jpg,You have a reptile dysfunction.,human,,top,1.748936170212766,235,0.0539724448703571,58,60,117,5
+651_h02,651,data/cartoons/651.jpg,"Oh, a REPTILE dysfunction...",human,,top,1.6826568265682658,271,0.0502431544316129,63,59,149,4
+651_h03,651,data/cartoons/651.jpg,Reptile Disfunction is very common in men your age.,human,,top,1.6822033898305084,236,0.0522078798280772,50,61,125,9
+651_h04,651,data/cartoons/651.jpg,"With your plan, it's the only way to measure your blood pressure. Just wait until you see how we check your prostate.",human,,middle,1.5,226,0.0514298980647047,39,35,152,22
+651_h05,651,data/cartoons/651.jpg,"We got the monkey off your back, but you'll need to see a specialist for this one.",human,,middle,1.5,240,0.0445807996647073,27,66,147,17
+651_h06,651,data/cartoons/651.jpg,Your insurance provider has denied coverage based on a pre-existing constriction.,human,,middle,1.5,236,0.0467092347881758,31,56,149,11
+651_h07,651,data/cartoons/651.jpg,"I'm sorry, but COBRA and BOA are actually two separate policies.",human,,middle,1.5,214,0.0494584777422263,29,49,136,11
+651_h08,651,data/cartoons/651.jpg,I'm writing a prescription for something to help you unwind.,human,,middle,1.5,230,0.0472321020475629,30,55,145,10
+651_h09,651,data/cartoons/651.jpg,"People call me sneaky, but I can't seem to understand why.",human,,bottom,1.0502283105022832,219,0.0173958588751653,2,7,210,11
+651_h10,651,data/cartoons/651.jpg,I prescribe you two snake hatchlings to grow up on your feet.,human,,bottom,1.0722433460076046,263,0.0177163152520166,2,15,246,12
+651_h11,651,data/cartoons/651.jpg,You're lucky! Exoes are always earlier than enodoes.,human,,bottom,1.0723404255319149,235,0.0189611123589003,2,13,220,8
+684_h00,684,data/cartoons/684.jpg,"Publicly, we're still saying there are no side effects.",human,,top,2.34137523465202,14383,0.0063175174651533,7428,4427,2526,9
+684_h01,684,data/cartoons/684.jpg,You all remember Phil - we used to hang out under his bed.,human,,top,2.11263907124594,14471,0.0065426367786726,5393,5311,3766,13
+684_h02,684,data/cartoons/684.jpg,This is a good point to stop the meeting; I see that lunch has arrived.,human,,top,2.03758206927779,13251,0.0070105988668813,4573,4601,4074,15
+684_h03,684,data/cartoons/684.jpg,"Suddenly, Jeff realized he should have posted his resume on other sites besides monster.com",human,,top,2.0302907260029235,12314,0.0072876798827733,4227,4225,3861,14
+684_h04,684,data/cartoons/684.jpg,Dr. Smith here will explain what went wrong with the clinical trial.,human,,top,2.0101719544683943,12387,0.0069217559740312,3745,5016,3626,12
+684_h05,684,data/cartoons/684.jpg,And now a word from the man who brought us genetic engineering,human,,middle,1.5,668,0.0265891300802058,74,186,408,12
+684_h06,684,data/cartoons/684.jpg,This is Bob. He saw our listing on Monster.com.,human,,middle,1.4993065187239945,721,0.0261965044380838,88,181,450,9
+684_h07,684,data/cartoons/684.jpg,"""He's from a small planet on a distant galaxy and he wants us to help his dad 'get something' on somebody named Joe Biden.""",human,,middle,1.4984126984126984,630,0.0290970953651009,89,136,405,24
+684_h08,684,data/cartoons/684.jpg,"He's not our usual kind of slimy, but he did work on Wall Street.",human,,middle,1.5017921146953406,558,0.0296641935019825,67,146,345,14
+684_h09,684,data/cartoons/684.jpg,I see lunch has arrived,human,,middle,1.4981992797118848,833,0.0241512380996709,98,219,516,5
+684_h10,684,data/cartoons/684.jpg,"he is tame, he just looks frightening",human,,bottom,1.0,37,0.0273998312175595,0,0,37,7
+684_h11,684,data/cartoons/684.jpg,"This is Victor, he is here to present the Sexual Harassment and Workplace Diversity Training.",human,,bottom,1.0,38,0.0266690373531332,0,0,38,15
+684_h12,684,data/cartoons/684.jpg,"Brian has never been on an intergalactic panel before but he's white and middle aged, so he should be perfect.",human,,bottom,1.0,38,0.0266690373531332,0,0,38,20
+684_h13,684,data/cartoons/684.jpg,This is the kind of Board of Directors I want for running our company.,human,,bottom,1.0212765957446808,47,0.021506619680967,0,1,46,14
+684_h14,684,data/cartoons/684.jpg,Here comes that weird lookin' guy from personnel,human,,bottom,1.0212765957446808,47,0.021506619680967,0,1,46,8
+703_h00,703,data/cartoons/703.jpg,"We have them between all tables, it encourages social distancing.",human,,top,2.108550979407333,15928,0.0058147102081091,5250,7139,3535,10
+703_h01,703,data/cartoons/703.jpg,He's acting up because your purse was somebody he knew,human,,top,2.10674452171631,15242,0.0061377505996016,5281,6293,3665,10
+703_h02,703,data/cartoons/703.jpg,You can tell whether it's an alligator or a crocodile by whether you see it later or after a while.,human,,top,2.0733408482457376,14194,0.0068983302747463,5364,4488,4339,20
+703_h03,703,data/cartoons/703.jpg,"No, you can't have another customer. You haven't finished the last one.",human,,top,2.0276993513925983,13105,0.0068398090254026,4220,5003,3876,12
+703_h04,703,data/cartoons/703.jpg,"We asked the flooring company for red tiles, but it autocorrected to rep-tiles.",human,,top,2.024167987321712,12620,0.0070167062930424,4083,4730,3796,13
+703_h05,703,data/cartoons/703.jpg,"For the last time, I said 'I'll see you later'!",human,,middle,1.5,516,0.0307332433948525,61,136,319,10
+703_h06,703,data/cartoons/703.jpg,"No, she did NOT say you'd make a nice handbag. Don't be so touchy.",human,,middle,1.50093808630394,533,0.0297668726312987,59,149,325,14
+703_h07,703,data/cartoons/703.jpg,Don't mind him. He snaps at everybody.,human,,middle,1.50093808630394,533,0.0300028876478493,61,145,327,7
+703_h08,703,data/cartoons/703.jpg,I could have sworn that I sat two of you.,human,,middle,1.4990439770554491,523,0.0300636747356807,58,145,320,10
+703_h09,703,data/cartoons/703.jpg,We take our zero-waste policy very seriously.,human,,middle,1.4990439770554491,523,0.0291983495147248,51,159,313,7
+703_h10,703,data/cartoons/703.jpg,"No Gerald, we serve crocodiles at 6. Right now it's happy hour so enjoy it.",human,,bottom,1.0,31,0.0327912917891976,0,0,31,15
+703_h11,703,data/cartoons/703.jpg,We'll stop stomping around up here the moment you stop playing Crocodile Rock on repeat!,human,,bottom,1.0,31,0.0327912917891976,0,0,31,15
+703_h12,703,data/cartoons/703.jpg,You keep that up and your owner is going to have new shoes and a purse.,human,,bottom,1.0,31,0.0327912917891976,0,0,31,16
+703_h13,703,data/cartoons/703.jpg,is this loss?,human,,bottom,1.0,32,0.0317500317500476,0,0,32,3
+705_h00,705,data/cartoons/705.jpg,"Tall salted caramel macchiato with low-fat organic almond milk, no sugar... It's him alright.",human,,top,2.197254147381559,19229,0.0053328014199407,7531,7931,3767,14
+705_h01,705,data/cartoons/705.jpg,Smells like decaf. They can't have gone far.,human,,top,2.1478494623655915,16740,0.0057358942461489,6044,7102,3594,8
+705_h02,705,data/cartoons/705.jpg,I knew I heard espresso shots.,human,,top,2.125902554456647,16481,0.0059926025611609,6051,6438,3992,6
+705_h03,705,data/cartoons/705.jpg,Unfiltered water and styrofoam cups. These are some bad hombres.,human,,top,2.0251498486065627,16183,0.0059883179061092,4953,6643,4587,10
+705_h04,705,data/cartoons/705.jpg,"Well, that explains the avocado toast we found a mile back.",human,,top,2.0248043423377933,15844,0.0060859190416607,4864,6491,4489,11
+705_h05,705,data/cartoons/705.jpg,"From the looks of it, I'd say it's that gang from Seattle.",human,,middle,1.5,686,0.0251614776058678,63,217,406,12
+705_h06,705,data/cartoons/705.jpg,Reckon there's trouble brewing!,human,,middle,1.499292786421499,707,0.024628035155587,63,227,417,4
+705_h07,705,data/cartoons/705.jpg,Must have been the Pony Espresso.,human,,middle,1.4992826398852224,697,0.0257736076184066,74,200,423,6
+705_h08,705,data/cartoons/705.jpg,Looks like we got here just a little too latte.,human,,middle,1.4992764109985528,691,0.0264177135589765,80,185,426,10
+705_h09,705,data/cartoons/705.jpg,"Dang, looks like they're closed.",human,,middle,1.5010570824524312,473,0.0321142475879218,56,125,292,5
+705_h10,705,data/cartoons/705.jpg,Here lies the 2020 Howard Schultz Presidential Exploratory Committee.,human,,bottom,1.0,39,0.0259762166733065,0,0,39,9
+705_h11,705,data/cartoons/705.jpg,Do you think that robot can make love?,human,,bottom,1.0,36,0.0281718084909505,0,0,36,8
+705_h12,705,data/cartoons/705.jpg,Some folks just can't live without their Latte Expresso.,human,,bottom,1.024390243902439,41,0.0246932399162397,0,1,40,9
+709_h00,709,data/cartoons/709.jpg,You might want to try the stairs. This one only goes down and takes an eternity.,human,,top,2.238284352660842,12590,0.0064109190571776,5119,5323,2144,16
+709_h01,709,data/cartoons/709.jpg,I just pressed 2020,human,,top,2.078147226173542,11248,0.0075322514232902,4075,3940,3232,4
+709_h02,709,data/cartoons/709.jpg,Kellyanne! We've been waiting for you.,human,,top,2.049980864906238,13065,0.0073127353521011,4923,3842,4297,6
+709_h03,709,data/cartoons/709.jpg,This is Hell. For High Water take the elevator to the right.,human,,top,2.040708211348111,14346,0.0063151332329729,4425,6036,3878,12
+709_h04,709,data/cartoons/709.jpg,"No, the worst part is still the music.",human,,top,2.0285336488273367,14369,0.0066853772114053,4828,5102,4428,8
+709_h05,709,data/cartoons/709.jpg,"So, the GOP Convention wasn't canceled after all.",human,,middle,1.5,590,0.0290616587979073,73,149,368,8
+709_h06,709,data/cartoons/709.jpg,Hey! You got fired too?,human,,middle,1.5,592,0.0279847020645389,62,170,359,5
+709_h07,709,data/cartoons/709.jpg,"Sorry, we're full. You'll have to take the handbasket.",human,,middle,1.5008347245409015,599,0.0295011494160471,81,138,380,9
+709_h08,709,data/cartoons/709.jpg,Should have taken the stairway to heaven.,human,,middle,1.5008375209380234,597,0.0290005664132869,75,149,373,7
+709_h09,709,data/cartoons/709.jpg,Ironically the Muzak is 'Stairway to Heaven',human,,middle,1.4991568296795952,593,0.0293423336984706,77,142,374,7
+709_h10,709,data/cartoons/709.jpg,"C'mon jump in, it's warm!",human,,bottom,1.0,33,0.0307728727448331,0,0,33,5
+709_h11,709,data/cartoons/709.jpg,Save US From The Hell-ivator!,human,,bottom,1.0,33,0.0307728727448331,0,0,33,5
+709_h12,709,data/cartoons/709.jpg,We're not afraid to party naked with no ghosts.,human,,bottom,1.0,38,0.0266690373531332,0,0,38,9
+709_h13,709,data/cartoons/709.jpg,Ready to burn my day,human,,bottom,1.0,37,0.0273998312175595,0,0,36,5
+710_h00,710,data/cartoons/710.jpg,Remember when he was just a humming bird?,human,,top,2.274105381797689,17745,0.0054024171555474,7745,7080,2912,8
+710_h01,710,data/cartoons/710.jpg,That's what happens when you make a nest with bluegrass.,human,,top,2.120637554067666,16877,0.0057773043377127,5917,7060,3896,10
+710_h02,710,data/cartoons/710.jpg,This next song is for the two idiots with the binoculars.,human,,top,2.089979285344381,15448,0.00639896479023,5674,5452,4311,11
+710_h03,710,data/cartoons/710.jpg,"A Martin? No, I think it's a Gibson.",human,,top,2.014684789290349,14641,0.0064567184727825,4614,5598,4422,8
+710_h04,710,data/cartoons/710.jpg,"Well, I'll be damned Bill. It's a Rockin' Robin.",human,,top,1.983273596176822,8370,0.0084474807791506,2447,3325,2598,9
+710_h05,710,data/cartoons/710.jpg,The Trilby fedora is a dead giveaway: it's a bluesbird.,human,,middle,1.5,592,0.0275731399108263,59,178,355,10
+710_h06,710,data/cartoons/710.jpg,"His wife migrated south, he lost his nest egg, and his dog died?",human,,middle,1.499597099113618,1241,0.0197829748268134,146,328,767,13
+710_h07,710,data/cartoons/710.jpg,The only concert we'll be seeing in 2020.,human,,middle,1.5011820330969268,1269,0.0196806794593907,153,330,786,8
+710_h08,710,data/cartoons/710.jpg,"He's been playing ""I'll fly away"" for 30 minutes and still nothing has happened!",human,,middle,1.501197126895451,1253,0.0190490417968791,128,372,753,14
+710_h09,710,data/cartoons/710.jpg,Left the Byrds years ago - just winging it now.,human,,middle,1.4987775061124695,1227,0.0189245423595469,116,380,731,10
+710_h10,710,data/cartoons/710.jpg,They did promise we'd like the social distancing at Birdland.,human,,bottom,1.0,41,0.0246932399162397,0,0,41,10
+710_h11,710,data/cartoons/710.jpg,That avian Casanova knows how to attract the ladies.,human,,bottom,1.0,41,0.0246932399162397,0,0,41,9
+710_h12,710,data/cartoons/710.jpg,The species has been like this since Dylan plugged in.,human,,bottom,1.0,42,0.0240981346355939,0,0,42,10
+710_h13,710,data/cartoons/710.jpg,"Yowzah! Finally, a Roc, Donald! Hmm, a soft rock, rather.",human,,bottom,1.0,41,0.0246932399162397,0,0,41,10
+710_h14,710,data/cartoons/710.jpg,"No, I said it looks like a Blue Tooth ""speaker"" not a blue bird.",human,,bottom,1.0,41,0.0246932399162397,0,0,41,14
+713_h00,713,data/cartoons/713.jpg,...there's yer problem! ya gotta short circus!,human,,top,2.1765005604809944,9813,0.0078135112560346,3963,3611,2239,7
+713_h01,713,data/cartoons/713.jpg,Is it wise for the entire presidential administration to ride in one car?,human,,top,2.10619365413886,8541,0.008907001501348,3397,2647,2497,13
+713_h02,713,data/cartoons/713.jpg,"On your way to the Republican National Convention, I see.",human,,top,2.027609108159393,10540,0.0080581793144624,3757,3307,3476,10
+713_h03,713,data/cartoons/713.jpg,No wonder it pulls to the right.,human,,top,1.99702712746191,8073,0.0090523153393049,2660,2720,2693,7
+713_h04,713,data/cartoons/713.jpg,"We had to replace one of the clowns with a politician, but you shouldn't see much of a difference in the ride.",human,,top,1.9951289057859087,8417,0.0086862877871902,2654,3063,2700,22
+713_h05,713,data/cartoons/713.jpg,There's your problem. Some clown has installed a nerd in here.,human,,middle,1.5,370,0.0383215567591421,54,77,239,11
+713_h06,713,data/cartoons/713.jpg,"Mr. President, it was never intended to fit your entire cabinet comfortably.",human,,middle,1.5,368,0.0375076503668036,49,86,233,12
+713_h07,713,data/cartoons/713.jpg,I see your problem - your dipstick's been swapped out for slapstick.,human,,middle,1.5,368,0.0358936548762033,41,102,225,12
+713_h08,713,data/cartoons/713.jpg,We've located the source of that funny sound under your hood.,human,,middle,1.4986376021798364,367,0.037979261639934,51,81,235,11
+713_h09,713,data/cartoons/713.jpg,Describe the funny noises.,human,,middle,1.4986376021798364,367,0.037979261639934,51,81,235,4
+713_h10,713,data/cartoons/713.jpg,You weren't just clowning around.,human,,bottom,1.0,28,0.0363696483726653,0,0,28,5
+713_h11,713,data/cartoons/713.jpg,"I've seen ambushes before, but this one's a complete joke!",human,,bottom,1.0303030303030305,33,0.0307728727448331,0,1,32,10
+713_h12,713,data/cartoons/713.jpg,You better fix it. I've got room for one more mechanic in there.,human,,bottom,1.0303030303030305,33,0.0307728727448331,0,1,32,13
+713_h13,713,data/cartoons/713.jpg,you have a timing problem,human,,bottom,1.0303030303030305,33,0.0307728727448331,0,1,32,5
+713_h14,713,data/cartoons/713.jpg,Looks like some clown used the wrong part.,human,,bottom,1.0303030303030305,33,0.0307728727448331,0,1,32,8
+714_h00,714,data/cartoons/714.jpg,"God, I cannot wait until they go back to work",human,,top,2.098690404861765,11683,0.0071530582347848,4129,4560,2982,10
+714_h01,714,data/cartoons/714.jpg,It was times like these that Mr. Snuffles most regretted being declawed.,human,,top,2.033475915938256,10754,0.0075191874949224,3463,4173,3114,12
+714_h02,714,data/cartoons/714.jpg,"When you suggested wine, the hot tub, your balls and my pussy, I expected something different.",human,,top,2.0262218254853828,8962,0.0090674382842649,3441,2298,3222,16
+714_h03,714,data/cartoons/714.jpg,"""Get adopted,"" they said. ""It'll be fun,"" they said",human,,top,1.97578125,10240,0.0077374365078558,3022,3935,3278,9
+714_h04,714,data/cartoons/714.jpg,"Tonight, your bottom dresser drawer is my litter box.",human,,top,1.923950170785614,9954,0.0080313625329149,2852,3477,3618,9
+714_h05,714,data/cartoons/714.jpg,But it does keep him off the drapes.,human,,middle,1.500590318772137,847,0.0226542286595451,78,268,501,8
+714_h06,714,data/cartoons/714.jpg,"Day 94, Pouilly-Fuissé kitty toss",human,,middle,1.4984177215189871,632,0.0271518407501459,68,179,385,5
+714_h07,714,data/cartoons/714.jpg,I can't believe I've got to spend nine lives with these bozos.,human,,middle,1.5024,625,0.0277463973175359,72,170,383,12
+714_h08,714,data/cartoons/714.jpg,No cats were harmed during the making of this cartoon,human,,middle,1.5051311288483469,877,0.0234711725930762,102,239,536,10
+714_h09,714,data/cartoons/714.jpg,It was in that moment Felix realized he was on his ninth and final life.,human,,middle,1.4935822637106184,857,0.0244965530451736,113,197,547,15
+714_h10,714,data/cartoons/714.jpg,I think the LSD is kicking in.,human,,bottom,1.0,38,0.0266690373531332,0,0,38,7
+714_h11,714,data/cartoons/714.jpg,I don't think she's buying our little spaycation.,human,,bottom,1.0,38,0.0266690373531332,0,0,38,8
+714_h12,714,data/cartoons/714.jpg,"try not to throw the cat in the pool, it's allergic to the water",human,,bottom,1.0,38,0.0266690373531332,0,0,38,14
+714_h13,714,data/cartoons/714.jpg,These kneeless sporting events are exhausting.,human,,bottom,1.0,38,0.0266690373531332,0,0,38,6
+714_h14,714,data/cartoons/714.jpg,Whoever gets the cat embedded in his chest has to pour the next glasses of wine.,human,,bottom,1.0,38,0.0266690373531332,0,0,38,16
+731_h00,731,data/cartoons/731.jpg,"With all due respect, Helen, you're gonna find crappy men in China, too",human,,top,2.0468677494199534,4310,0.0118832046116887,1417,1678,1215,13
+731_h01,731,data/cartoons/731.jpg,During next week's session we'll have you paint yourself into a corner.,human,,top,2.012336074683263,8998,0.0083597914436429,2885,3339,2774,12
+731_h02,731,data/cartoons/731.jpg,"Well, I think we did more than scratch the surface today",human,,top,2.001754129513229,6841,0.0089712115533302,1889,3075,1877,11
+731_h03,731,data/cartoons/731.jpg,"No, by all means-I want to see where you're going with this.",human,,top,2.001503307276008,6652,0.0092530419093706,1899,2864,1889,12
+731_h04,731,data/cartoons/731.jpg,I think we broke new ground today.,human,,top,1.9963074398249447,7312,0.0089110168306537,2112,3059,2141,7
+731_h05,731,data/cartoons/731.jpg,You're looking for love in the wrong places.,human,,middle,1.5,256,0.0449673083865313,34,60,162,8
+731_h06,731,data/cartoons/731.jpg,You're making tangible progress.,human,,middle,1.5,256,0.0391390181928218,18,92,146,4
+731_h07,731,data/cartoons/731.jpg,I think your issue is your attachment to the shovel.,human,,middle,1.5,260,0.0398616556223093,21,88,151,10
+731_h08,731,data/cartoons/731.jpg,When I said we needed to dig a little deeper this isn't what I meant.,human,,middle,1.5,256,0.0439334389596754,31,66,159,15
+731_h09,731,data/cartoons/731.jpg,Let's go a little deeper.,human,,middle,1.5,256,0.040674460840998,22,84,150,5
+731_h10,731,data/cartoons/731.jpg,"This is just in case, Richard.",human,,bottom,1.0,24,0.0425628265379374,0,0,24,6
+731_h11,731,data/cartoons/731.jpg,Just in case Jabba the trump wins next week...,human,,bottom,1.0,24,0.0425628265379374,0,0,24,9
+731_h12,731,data/cartoons/731.jpg,Keep digging. At the bottom of that hole you'll find the source of your intimacy issues.,human,,bottom,1.0,24,0.0425628265379374,0,0,24,16
+731_h13,731,data/cartoons/731.jpg,"So, this is how I die.",human,,bottom,1.0,24,0.0425628265379374,0,0,24,6
+731_h14,731,data/cartoons/731.jpg,has the quarantine finished? Has the election debate come to its end?,human,,bottom,1.0,24,0.0425628265379374,0,0,24,12
+732_h00,732,data/cartoons/732.jpg,"It's true, your honor. I slept with the witness.",human,,top,2.3111082753780385,15673,0.0061585334114636,7863,4820,2991,9
+732_h01,732,data/cartoons/732.jpg,And at what point did they threaten to beat the stuffing out of you?,human,,top,2.104775280898876,3560,0.0126762628372899,1224,1485,851,14
+732_h02,732,data/cartoons/732.jpg,"Isn't it true, Mr. Bear, that you were in bed with my client on the night in question?",human,,top,2.0759995824198767,9579,0.0079183977812589,3268,3771,2540,18
+732_h03,732,data/cartoons/732.jpg,The defense can't rest without this witness.,human,,top,2.0559562081848988,11509,0.0075795609354562,4149,3852,3508,7
+732_h04,732,data/cartoons/732.jpg,The witness admits having slept with the defendant.,human,,top,2.0436805764034824,13324,0.006699958080611,4294,5314,3716,8
+732_h05,732,data/cartoons/732.jpg,The defendant exercised both the Fifth Amendment and his right to bear arms.,human,,middle,1.501138952164009,439,0.0338060604544129,55,110,274,13
+732_h06,732,data/cartoons/732.jpg,"Permission to treat Eric Trump as hostile, your honor?",human,,middle,1.4988344988344988,429,0.0353348774639958,61,92,276,9
+732_h07,732,data/cartoons/732.jpg,Show us on the bear where the president touched you.,human,,middle,1.4988344988344988,429,0.0355653253433893,67,77,285,10
+732_h08,732,data/cartoons/732.jpg,He's just a material witness your Honor.,human,,middle,1.502212389380531,452,0.0327015663182231,54,118,280,7
+732_h09,732,data/cartoons/732.jpg,"Don't try and be so cute, answer the question",human,,bottom,1.0789473684210529,38,0.0443312718129371,0,3,35,9
+732_h10,732,data/cartoons/732.jpg,"Your honor, may I have permission to treat this teddy bear as a hostile witness?",human,,bottom,1.0810810810810811,37,0.0454932654881174,0,3,34,15
+733_h00,733,data/cartoons/733.jpg,"It seems you promised them herd immunity, Sir.",human,,top,2.2094096627707884,13433,0.0068222761113924,5900,4446,3087,8
+733_h01,733,data/cartoons/733.jpg,Every time we attempt a re-count we fall asleep.,human,,top,2.102526412494258,10885,0.0078171459091682,4235,3531,3119,9
+733_h02,733,data/cartoons/733.jpg,YOU unstick them. Breeding Velcro wool was your idea.,human,,top,1.9786826653050804,7834,0.0096018326343577,2747,2173,2914,9
+733_h03,733,data/cartoons/733.jpg,They don't like wolves in cheap clothing.,human,,top,1.972521246458924,3530,0.0132296509999931,1043,1347,1140,7
+733_h04,733,data/cartoons/733.jpg,They don't hate us because we're wolves; they hate us because we're lawyers.,human,,top,1.9596834563148329,9351,0.0085072963355519,2983,3008,3360,13
+733_h05,733,data/cartoons/733.jpg,I like your idea of pulling the wool over their eyes.,human,,middle,1.5,398,0.0344479868436068,44,111,243,11
+733_h06,733,data/cartoons/733.jpg,"Look, if a wool suit isn't sheep's clothing, then I don't know what is.",human,,middle,1.5,396,0.0347603996740626,45,108,243,14
+733_h07,733,data/cartoons/733.jpg,2020-Year-End-Bonus: Knit yourself a sweater!,human,,middle,1.5012285012285012,407,0.0376110118788942,66,72,269,5
+733_h08,733,data/cartoons/733.jpg,I know you don't like public speaking. Just picture them shorn.,human,,middle,1.5012285012285012,407,0.0349418495286835,50,104,253,11
+733_h09,733,data/cartoons/733.jpg,Better call Bo Peep.,human,,middle,1.5012345679012349,405,0.0347207927288624,48,107,250,4
+733_h10,733,data/cartoons/733.jpg,Some of them believe they weren't counted and demand a recount.,human,,bottom,1.0,28,0.0363696483726653,0,0,28,11
+733_h11,733,data/cartoons/733.jpg,They're demanding we maintain status quo!,human,,bottom,1.0,28,0.0363696483726653,0,0,27,6
+733_h12,733,data/cartoons/733.jpg,I told you wool suits don't count as sheep's clothing!,human,,bottom,1.0,28,0.0363696483726653,0,0,28,10
+733_h13,733,data/cartoons/733.jpg,You DID make a lot of promises,human,,bottom,1.0,28,0.0363696483726653,0,0,28,7
+738_h00,738,data/cartoons/738.jpg,Just to mess with him put them back on the tree.,human,,top,2.172655983634504,14665,0.0063263684275845,5788,5621,3256,11
+738_h01,738,data/cartoons/738.jpg,"Wait, did they say 'take the man and leave' or 'take the man and leaves?'",human,,top,2.0634424913000804,11207,0.0074625882133212,3875,4168,3164,15
+738_h02,738,data/cartoons/738.jpg,"This is your first abduction, isn't it?",human,,top,2.0287993617869966,12535,0.0070849695381435,4129,4638,3768,7
+738_h03,738,data/cartoons/738.jpg,"Must be valuable, they spend hours collecting them!",human,,top,2.0076876565604214,11577,0.0072098180256017,3528,4610,3439,8
+738_h04,738,data/cartoons/738.jpg,"Trust me - I know their language. If he's 'raking it in,' it's money.",human,,top,1.9210857973824529,10315,0.0079237793697846,2965,3571,3779,14
+738_h05,738,data/cartoons/738.jpg,"We found the missing ballots, Mr President.",human,,middle,1.5,480,0.0333681099033898,68,104,308,7
+738_h06,738,data/cartoons/738.jpg,He wants to know if we can come every Saturday.,human,,middle,1.4989858012170385,493,0.0314064972126868,58,130,305,10
+738_h07,738,data/cartoons/738.jpg,This is how to make friends with the earthlings!,human,,middle,1.4989690721649485,485,0.030561575590911,49,144,292,9
+738_h08,738,data/cartoons/738.jpg,"I'm telling you, based on how much time the earthlings spends tending to these, they must be its most valuable resource.",human,,middle,1.49800796812749,502,0.0304698887402056,54,142,306,21
+738_h09,738,data/cartoons/738.jpg,"Wow, a planet where it does grow on trees!",human,,middle,1.5028462998102468,527,0.0290384655632881,51,163,313,9
+738_h10,738,data/cartoons/738.jpg,They outlawed leaf blowers but it will be ages before they outlaw leaf collection,human,,bottom,1.0,31,0.0327912917891976,0,0,31,14
+738_h11,738,data/cartoons/738.jpg,They're already dead so you can send paul home.,human,,bottom,1.0,31,0.0327912917891976,0,0,31,9
+738_h12,738,data/cartoons/738.jpg,"Delicious autumn! My very soul is wedded to it, and if I were a bird I would fly about the earth seeking the successive autumns.",human,,bottom,1.0,31,0.0327912917891976,0,0,31,25
+748_h00,748,data/cartoons/748.jpg,I would prefer to go out the way we came in.,human,,top,1.868321513002364,4230,0.0120457671730291,1056,1561,1613,11
+748_h01,748,data/cartoons/748.jpg,I usually wake up at this point.,human,,top,1.866377874041986,3001,0.0144483419415372,766,1068,1167,7
+748_h02,748,data/cartoons/748.jpg,Talk about being consumed by your work.,human,,top,1.8617278522752247,4549,0.0114535171649789,1086,1748,1715,7
+748_h03,748,data/cartoons/748.jpg,I guess its just us for dinner,human,,top,1.8593598448108632,4124,0.0123239002636691,1042,1460,1622,7
+748_h04,748,data/cartoons/748.jpg,Not the return to inside dining I was expecting,human,,top,1.851590909090909,4400,0.0118328251346984,1077,1593,1730,9
+748_h05,748,data/cartoons/748.jpg,Know any good krill recipes?,human,,middle,1.5,184,0.0475086117163811,15,62,107,5
+748_h06,748,data/cartoons/748.jpg,I guess the special will be fresh-caught something.,human,,middle,1.5,180,0.0519633160964472,21,48,111,8
+748_h07,748,data/cartoons/748.jpg,We need a bigger pan.,human,,middle,1.5,168,0.0513573945883097,16,52,100,5
+748_h08,748,data/cartoons/748.jpg,The jonah party of 60 better show up,human,,middle,1.5,170,0.0516015687115336,17,51,102,8
+748_h09,748,data/cartoons/748.jpg,"Work on a ship they said, it will be fun!",human,,middle,1.5,164,0.0536697579168995,18,46,100,10
+748_h10,748,data/cartoons/748.jpg,"You're Jiminey Cricket and I want to be a real, live boy!",human,,bottom,1.0192307692307692,52,0.0194183909345154,0,1,51,12
+748_h11,748,data/cartoons/748.jpg,I don't know about Pinocchio. He seems a bit woodsy to pan fry,human,,bottom,1.032258064516129,62,0.0226221572038153,0,2,60,13
+748_h12,748,data/cartoons/748.jpg,You'd think we could find some bone marrow.,human,,bottom,1.032258064516129,62,0.0226221572038153,0,2,60,8
+748_h13,748,data/cartoons/748.jpg,"But chef, I thought you said serenade under the ribs?",human,,bottom,1.0338983050847457,59,0.0237621874345484,0,2,57,10
+748_h14,748,data/cartoons/748.jpg,Ribs or halibut for the special tonight?,human,,bottom,1.0338983050847457,59,0.0237621874345484,0,2,57,7
+784_h00,784,data/cartoons/784.jpg,George quickly realized he ordered from the wrong Amazon.,human,,top,1.8618405488526144,12681,0.0074196422672609,3671,3587,5423,9
+784_h01,784,data/cartoons/784.jpg,Looks like you ordered from the wrong Amazon.,human,,top,1.827852004110997,9730,0.0082638429944121,2539,2977,4214,8
+784_h02,784,data/cartoons/784.jpg,"From my angle, it says Digest Readers.",human,,top,1.8264416315049223,10665,0.0079287501291617,2810,3194,4661,7
+784_h03,784,data/cartoons/784.jpg,"I have something to tell you, but first I want to ask if you've noticed how pleasant it is without all the barking this morning?",human,,top,1.823433093786956,10993,0.0077992990914978,2876,3300,4817,25
+784_h04,784,data/cartoons/784.jpg,Experiencing reptile dysfunction?,human,,top,1.7994709533014548,9829,0.0083180799943488,2554,2750,4525,3
+784_h05,784,data/cartoons/784.jpg,"Come on, no ones reads Apple's terms and conditions",human,,middle,1.5007052186177716,709,0.0262256871059246,84,187,438,9
+784_h06,784,data/cartoons/784.jpg,You're not half as surprised as the taxidermist,human,,middle,1.4991974317817014,623,0.0279051354522786,73,165,385,8
+784_h07,784,data/cartoons/784.jpg,We've been trying to reach you about your car's extended warrantee.,human,,middle,1.5016722408026757,598,0.0298217389050942,84,132,382,11
+784_h08,784,data/cartoons/784.jpg,Feel like you need a hug?,human,,middle,1.497816593886463,687,0.0262905458180024,77,188,422,6
+784_h09,784,data/cartoons/784.jpg,The antlers were the hardest to digest.,human,,middle,1.502906976744186,688,0.0257743793192334,71,204,413,7
+784_h10,784,data/cartoons/784.jpg,"Darling, don't you feel it's time to light the fire?",human,,bottom,1.076335877862595,131,0.0232889395361737,0,10,121,10
+784_h11,784,data/cartoons/784.jpg,Ssssssssssssstop the steal...,human,,bottom,1.0939597315436242,149,0.0275063798466591,2,10,137,3
+784_h12,784,data/cartoons/784.jpg,"First. we burn all the apple wood...then, the reds.",human,,bottom,1.096551724137931,145,0.0264867094754089,1,12,132,9
+805_h00,805,data/cartoons/805.jpg,When we were dating he climbed a skyscraper for me - now I can't even get him to take out the garbage.,human,,top,1.7998385794995964,2478,0.0160070772779883,588,806,1084,22
+805_h01,805,data/cartoons/805.jpg,Your mom and I think it may be time for you to get your own place.,human,,top,1.7681441792498782,2053,0.0170985052217689,433,711,909,16
+805_h02,805,data/cartoons/805.jpg,I see... and is the gorilla with us in the room right now Ms. Johnson?,human,,top,1.764175940646529,1887,0.0182863624415456,425,592,870,15
+805_h03,805,data/cartoons/805.jpg,He said he had to drag you here kicking and screaming.,human,,top,1.756601056168987,2083,0.0170829423550682,441,694,948,11
+805_h04,805,data/cartoons/805.jpg,Let's end here. I know you have a plane to catch.,human,,top,1.742489270386266,3728,0.0130405193002364,825,1118,1785,11
+805_h05,805,data/cartoons/805.jpg,"Ok, maybe size does matter.",human,,middle,1.5,284,0.0403722784589124,30,82,172,5
+805_h06,805,data/cartoons/805.jpg,I just feel like his head is always in another place.,human,,middle,1.5015384615384617,325,0.0386438225535485,38,87,200,11
+805_h07,805,data/cartoons/805.jpg,You say you feel unsafe and insignificant in your relationship. Can you tell me why?,human,,middle,1.4984423676012462,321,0.0399874908866809,42,76,203,15
+805_h08,805,data/cartoons/805.jpg,"Well, Ms. Wray, there's no point in putting it off any longer. We have to talk about the 300-ton gorilla in the room.",human,,middle,1.5015974440894568,313,0.0402551359394642,40,77,196,23
+805_h09,805,data/cartoons/805.jpg,"Son, you're adopted.",human,,middle,1.5016722408026757,299,0.0435188177501198,47,56,196,3
+805_h10,805,data/cartoons/805.jpg,I really could have done without the demonstration when you said he pretends to be an ostrich...,human,,bottom,1.0,56,0.0180187492539111,0,0,56,17
+805_h11,805,data/cartoons/805.jpg,When they said you should buy a bored ape... I don't believe this is what they meant,human,,bottom,1.0,58,0.0173919619013491,0,0,58,17
+805_h12,805,data/cartoons/805.jpg,"At some point, we'll need to discuss planting that giant banana tree.",human,,bottom,1.0,55,0.0183493960854393,0,0,55,12
+805_h13,805,data/cartoons/805.jpg,"So, Nancy, you feel Don is projecting?",human,,bottom,1.0,48,0.0210537980266629,0,0,48,7
+805_h14,805,data/cartoons/805.jpg,Well--the forecast did call for a chance of unusually large monkeys.,human,,bottom,1.0,49,0.020619652471058,0,0,49,11
+838_h00,838,data/cartoons/838.jpg,"It's a win-win. He was delicious, and now we've got a flashlight.",human,,top,1.6697080291970805,1096,0.0244670266263651,238,258,600,12
+838_h01,838,data/cartoons/838.jpg,And all that was left was a giant carbon footprint,human,,top,1.6694829334234538,2959,0.0125780928173747,365,1251,1343,10
+838_h02,838,data/cartoons/838.jpg,And then he saw something that made his blood run warm.,human,,top,1.6613055818353832,3171,0.0123543303257693,412,1273,1486,11
+838_h03,838,data/cartoons/838.jpg,Why not just exhale and save the batteries?,human,,top,1.6241766757070903,2581,0.0135657617840561,310,991,1280,8
+838_h04,838,data/cartoons/838.jpg,And then you wake up in a museum naked.,human,,top,1.6036834924965893,1466,0.0201353172861,260,365,841,9
+838_h05,838,data/cartoons/838.jpg,Is this going to be the asteroid one again?,human,,middle,1.497055359246172,849,0.023400763371718,91,240,518,9
+838_h06,838,data/cartoons/838.jpg,Are we dinosaurs or dragons? I'm so high right now.,human,,middle,1.496617050067659,739,0.0274431471825117,113,141,485,10
+838_h07,838,data/cartoons/838.jpg,...and they'll use our liquified bones to fuel mid-size sedans,human,,middle,1.4963503649635037,822,0.0248126017234397,105,198,519,10
+838_h08,838,data/cartoons/838.jpg,So I guess this means you forgot the marshmallows.,human,,middle,1.503825136612022,915,0.023471601186367,116,229,570,9
+838_h09,838,data/cartoons/838.jpg,"Then suddenly, they heard a big BANG. The end.",human,,middle,1.503867403314917,905,0.0256017508314729,155,146,604,9
+838_h10,838,data/cartoons/838.jpg,Do I have any marshmallows in my teeth?,human,,bottom,1.0,67,0.0150380190579342,0,0,67,8
+838_h11,838,data/cartoons/838.jpg,"Well, if that isn't magical, what is?",human,,bottom,1.0,59,0.0170946414987839,0,0,59,7
+838_h12,838,data/cartoons/838.jpg,You slayed me with that one. Joe!,human,,bottom,1.0,66,0.0152676204138114,0,0,66,7
+838_h13,838,data/cartoons/838.jpg,And then the asteroid hits the earth and it's darkness.,human,,bottom,1.011904761904762,84,0.0119762626191325,0,1,83,10
+838_h14,838,data/cartoons/838.jpg,I love it when you read from your resume at night.,human,,bottom,1.0120481927710845,83,0.0121214347391377,0,1,82,11
+867_h00,867,data/cartoons/867.jpg,I heard I'm being considered for a cabinet post.,human,,top,1.7237880496054114,1774,0.0191433839237509,399,486,889,9
+867_h01,867,data/cartoons/867.jpg,Before we get married I should tell you I have a woodpecker.,human,,top,1.7222641509433962,2650,0.0163108441094017,668,578,1404,12
+867_h02,867,data/cartoons/867.jpg,I got the job after the other guy got the axe.,human,,top,1.705084745762712,1770,0.0186412367709522,360,528,882,11
+867_h03,867,data/cartoons/867.jpg,I'm the branch manager.,human,,top,1.6814159292035398,1695,0.019067832676838,338,479,878,4
+867_h04,867,data/cartoons/867.jpg,It's the dress code for branch managers.,human,,top,1.6811053024645255,1339,0.0206075342228329,235,442,662,7
+867_h05,867,data/cartoons/867.jpg,I'm going into the forest 2 days a week now.,human,,middle,1.4985994397759104,714,0.026239120418888,86,184,444,10
+867_h06,867,data/cartoons/867.jpg,Do you have the rings.,human,,middle,1.5021739130434784,1380,0.0197326547113868,198,297,885,5
+867_h07,867,data/cartoons/867.jpg,I'm interviewing for a forest.,human,,middle,1.4969853574504737,1161,0.0195405863017777,112,353,696,5
+867_h08,867,data/cartoons/867.jpg,I like it better than the yellow ribbon. What do you think?,human,,middle,1.5035897435897436,975,0.0220980673005792,110,271,594,12
+867_h09,867,data/cartoons/867.jpg,"Oh man, I didn't realize we were working from home today",human,,middle,1.503968253968254,1260,0.0193340102005034,139,357,764,11
+867_h10,867,data/cartoons/867.jpg,"Are you done Tree-ing for the day, dear Tree?",human,,bottom,1.0,69,0.0145989290618445,0,0,69,9
+867_h11,867,data/cartoons/867.jpg,"It's what trunks to, so I heart yestertay.",human,,bottom,1.0,71,0.014184753909066,0,0,71,8
+867_h12,867,data/cartoons/867.jpg,Just came out of zoom meeting and all that was on the agenda was blank paper.,human,,bottom,1.0135135135135136,74,0.0136057569974179,0,1,73,16
+867_h13,867,data/cartoons/867.jpg,Come fall I feel naked without a tie.,human,,bottom,1.0138888888888888,72,0.0139863559716114,0,1,71,8
+867_h14,867,data/cartoons/867.jpg,I'm not trying to make a tired punny word play joke. I just wear a tie to look good.,human,,bottom,1.0140845070422535,71,0.014184753909066,0,1,70,19
+870_h00,870,data/cartoons/870.jpg,It's attached to the debt ceiling.,human,,top,1.7821138211382117,1230,0.0229990375266613,295,372,563,6
+870_h01,870,data/cartoons/870.jpg,It's from Fisher Price Waterhouse.,human,,top,1.7312186978297162,1198,0.0231640983884145,267,342,589,5
+870_h02,870,data/cartoons/870.jpg,"It's the latest thing, cribtocurrency.",human,,top,1.6980830670926517,1252,0.0230184261478518,283,308,661,5
+870_h03,870,data/cartoons/870.jpg,"Great, now she'll just think it falls from the sky.",human,,top,1.687116564417178,1304,0.0221063940359273,275,346,683,10
+870_h04,870,data/cartoons/870.jpg,"Of course, we'll place it higher if it's a girl.",human,,top,1.672907488986784,1816,0.0191893692693594,407,408,1001,10
+870_h05,870,data/cartoons/870.jpg,The kid will need to know what makes the world go round.,human,,middle,1.4982078853046594,1116,0.0206574287648035,126,304,686,12
+870_h06,870,data/cartoons/870.jpg,"I look forward to bonding, especially over series EE.",human,,middle,1.5022877478393493,1967,0.0180630443497641,385,218,1364,9
+870_h07,870,data/cartoons/870.jpg,You told me to open a mobile account for him.,human,,middle,1.4967948717948718,936,0.0228762297870981,112,241,583,10
+870_h08,870,data/cartoons/870.jpg,I just want to provide an early start with mobile banking.,human,,middle,1.496,1000,0.021782067359607,112,272,616,11
+870_h09,870,data/cartoons/870.jpg,"This is New York, Brenda. Our child needs to be ready.",human,,middle,1.4943253467843631,793,0.0248623551032933,95,202,496,11
+870_h10,870,data/cartoons/870.jpg,"If he inherits my freak arm, he can spin this money mobile himself.",human,,bottom,1.0,62,0.0162607000121859,0,0,62,13
+870_h11,870,data/cartoons/870.jpg,"No, her name is going to be Ann not Ayn!",human,,bottom,1.0,69,0.0145989290618445,0,0,69,10
+870_h12,870,data/cartoons/870.jpg,"Listen, darling. The baby is a Buffett, and this mobile has been passed down for generations!",human,,bottom,1.0,62,0.0162607000121859,0,0,62,16
+870_h13,870,data/cartoons/870.jpg,I just didn't know which one to take.,human,,bottom,1.0,66,0.0152676204138114,0,0,66,8
+870_h14,870,data/cartoons/870.jpg,"mother, can you spare me a whine about my strict catholic upbringing",human,,bottom,1.0,62,0.0162607000121859,0,0,62,12
+876_h00,876,data/cartoons/876.jpg,The weird part is this one's on the placebo.,human,,top,1.743884892086331,2085,0.0174903669331883,466,619,1000,9
+876_h01,876,data/cartoons/876.jpg,The control group is doing Impressionism.,human,,top,1.742208135235077,1893,0.0175266723419833,369,667,857,6
+876_h02,876,data/cartoons/876.jpg,He found the cheese. Now he's searching for meaning.,human,,top,1.7299107142857142,896,0.0263936751601425,191,272,433,9
+876_h03,876,data/cartoons/876.jpg,My guess is that he didn't get the placebo.,human,,top,1.697742474916388,2392,0.0160563664735853,485,699,1208,9
+876_h04,876,data/cartoons/876.jpg,I don't think we'll have to rely on grants anymore.,human,,top,1.6968408262454435,1646,0.0186097076275573,295,557,794,10
+876_h05,876,data/cartoons/876.jpg,Who is going to tell him that the cage is upside down?,human,,middle,1.5,546,0.0297009322674932,63,147,336,12
+876_h06,876,data/cartoons/876.jpg,It's amazing what they're capable of when we take their smartphones away from them!,human,,middle,1.4960998439937598,641,0.0277644816822151,78,162,401,14
+876_h07,876,data/cartoons/876.jpg,Another useless side effect.,human,,middle,1.5042372881355932,708,0.0268546575532823,92,173,443,4
+876_h08,876,data/cartoons/876.jpg,Incredible! All any of the others could manage was abstract expressionism!,human,,middle,1.5049226441631505,711,0.0262457408195205,85,189,437,11
+876_h09,876,data/cartoons/876.jpg,He found an escape.,human,,middle,1.5050675675675675,592,0.0267301998151803,51,197,344,4
+876_h10,876,data/cartoons/876.jpg,It's the Michael-Angelo-gened mouse!,human,,bottom,1.0666666666666669,75,0.0346583496606691,1,3,71,4
+876_h11,876,data/cartoons/876.jpg,"Now we've got to find a way to ask the mouse about its roof masterpiece without it squeaking,""mouse secrets"".",human,,bottom,1.0808080808080809,99,0.0275307128836059,0,8,91,19
+876_h12,876,data/cartoons/876.jpg,"If animals really use tools, how then will we arrogate ourselves?",human,,bottom,1.086021505376344,93,0.0329899823947291,1,6,86,11
