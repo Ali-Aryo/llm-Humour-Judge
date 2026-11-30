@@ -1,2 +1,4 @@
-
+//DO NOT put real API keys here - 
+//Uplicate this file and call it .env
 GEMINI_API_KEY = "YOUR API KEY"
+OPENROUTER_API_KEY = "YOUR API KEY"
