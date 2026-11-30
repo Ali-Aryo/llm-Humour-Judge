@@ -1,0 +1,198 @@
+job_id,contest,image_path,model,prompt_version,temperature,caption,status,error,timestamp
+522_qwen_00,522,data/cartoons/522.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Specializing in rises from the dead since 1895!""",ok,,2026-11-29T22:40:03+00:00
+522_qwen_01,522,data/cartoons/522.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Quitting smoking? I'd rather go straight to the electric chair!""",ok,,2026-11-29T22:40:04+00:00
+522_qwen_02,522,data/cartoons/522.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you're trying to impress your first-ever customer.""",ok,,2026-11-29T22:40:05+00:00
+522_qwen_03,522,data/cartoons/522.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When science turns your spa day into a medical emergency!""",ok,,2026-11-29T22:40:06+00:00
+522_qwen_04,522,data/cartoons/522.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Scientists: Precision in testing every angle of hypnosis!""",ok,,2026-11-29T22:40:07+00:00
+522_qwen_05,522,data/cartoons/522.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you're Prometheus... and God is tired.""",ok,,2026-11-29T22:40:08+00:00
+522_qwen_06,522,data/cartoons/522.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When the scientists say ""One more try, like a charm.""",ok,,2026-11-29T22:40:09+00:00
+528_qwen_00,528,data/cartoons/528.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Warning: får av animationsfeils ugsam kunne dei kosast opp.""",ok,,2026-11-29T22:40:09+00:00
+528_qwen_01,528,data/cartoons/528.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the meeting agenda finally hits the floor.""",ok,,2026-11-29T22:40:10+00:00
+528_qwen_02,528,data/cartoons/528.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When your presentation plan goes sideways: ""Who said multitasking was a good thing?""",ok,,2026-11-29T22:40:11+00:00
+528_qwen_03,528,data/cartoons/528.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Switched from PowerPoint to Presentiment.""",ok,,2026-11-29T22:40:12+00:00
+528_qwen_04,528,data/cartoons/528.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Attention, orderlies: your services are not required today.""",ok,,2026-11-29T22:40:12+00:00
+528_qwen_05,528,data/cartoons/528.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Hit the 'no shows' button when you notice I'm not sitting in my spot.""",ok,,2026-11-29T22:40:13+00:00
+528_qwen_06,528,data/cartoons/528.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you finally understand PowerPoint, but you're never invited again.""",ok,,2026-11-29T22:40:14+00:00
+528_qwen_07,528,data/cartoons/528.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When presentations turn the spotlight to you, even the audience improves in class.",ok,,2026-11-29T22:40:15+00:00
+568_qwen_00,568,data/cartoons/568.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Who needs bar stools when you've got buckets?""",ok,,2026-11-29T22:40:16+00:00
+568_qwen_01,568,data/cartoons/568.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Switched at birth... or maybe just a naughty dress-up day?""",ok,,2026-11-29T22:40:17+00:00
+568_qwen_02,568,data/cartoons/568.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Meet the new recruits... they drank the wine and fell for it!""",ok,,2026-11-29T22:40:17+00:00
+568_qwen_03,568,data/cartoons/568.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you're trying to make conversation and your surround yourself with fabulous people but end up in the separates section.,ok,,2026-11-29T22:40:18+00:00
+568_qwen_04,568,data/cartoons/568.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you're at a cocktail party and your dad remembers he sold the alcohol.""",ok,,2026-11-29T22:40:19+00:00
+568_qwen_05,568,data/cartoons/568.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When the coast guard joins your networking event...,ok,,2026-11-29T22:40:20+00:00
+568_qwen_06,568,data/cartoons/568.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When they forget to bring the happy hour... WiFi only?""",ok,,2026-11-29T22:40:21+00:00
+583_qwen_00,583,data/cartoons/583.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Got the time, boss? I'm waiting for my appointment... with the plant!""",ok,,2026-11-29T22:40:22+00:00
+583_qwen_01,583,data/cartoons/583.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you realize your office isn't actually on the other side of the door.""",ok,,2026-11-29T22:40:23+00:00
+583_qwen_02,583,data/cartoons/583.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""I'm just here for a quick pop-in, not a full dis-info! 😮""",ok,,2026-11-29T22:40:24+00:00
+583_qwen_03,583,data/cartoons/583.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Office diversity: Don't even ask for a UBER CODE""",ok,,2026-11-29T22:40:25+00:00
+583_qwen_04,583,data/cartoons/583.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When your boss gets as excited about the office bulletin board as everyone else...,ok,,2026-11-29T22:40:26+00:00
+583_qwen_05,583,data/cartoons/583.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Building your career one door down at a time.""",ok,,2026-11-29T22:40:26+00:00
+583_qwen_06,583,data/cartoons/583.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Departures Overdue: The Wait for the Elevator Never Ends""",ok,,2026-11-29T22:40:27+00:00
+587_qwen_00,587,data/cartoons/587.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When a museum wants to make sure their deer aren't confused about the rules.,ok,,2026-11-29T22:40:28+00:00
+587_qwen_01,587,data/cartoons/587.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When deers learn about ""deer crossing"" signs...",ok,,2026-11-29T22:40:29+00:00
+587_qwen_02,587,data/cartoons/587.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you learn it's not just deer crossing these roads...,ok,,2026-11-29T22:40:30+00:00
+587_qwen_03,587,data/cartoons/587.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you realize it's deer season and all the signs are... deers.,ok,,2026-11-29T22:40:31+00:00
+587_qwen_04,587,data/cartoons/587.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When museums start warning visitors about animals drifting in...,ok,,2026-11-29T22:40:31+00:00
+587_qwen_05,587,data/cartoons/587.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When the wall of fame starts to look like a billboard for road signs.,ok,,2026-11-29T22:40:32+00:00
+587_qwen_06,587,data/cartoons/587.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When you realize you've surrounded yourself with too much ""deer consciousness.""",ok,,2026-11-29T22:40:33+00:00
+587_qwen_07,587,data/cartoons/587.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the deer arena turns into the Art Institute...""",ok,,2026-11-29T22:40:34+00:00
+616_qwen_00,616,data/cartoons/616.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you're trying to read an email and someone decides it's a good time to remind you they exist.""",ok,,2026-11-29T22:40:35+00:00
+616_qwen_01,616,data/cartoons/616.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When work gets the better of you, and you're left holding the baby.""",ok,,2026-11-29T22:40:36+00:00
+616_qwen_02,616,data/cartoons/616.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you give feedback, make sure it fits through the door!""",ok,,2026-11-29T22:40:37+00:00
+616_qwen_03,616,data/cartoons/616.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the boss asks what you're doing, and you wish he were much smaller.""",ok,,2026-11-29T22:40:38+00:00
+616_qwen_04,616,data/cartoons/616.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you realize why the boss is always out of control.""",ok,,2026-11-29T22:40:38+00:00
+616_qwen_05,616,data/cartoons/616.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Un Horsepower Genuino""",ok,,2026-11-29T22:40:39+00:00
+651_qwen_00,651,data/cartoons/651.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When your doctor finally learns to hold his own weight!""",ok,,2026-11-29T22:40:53+00:00
+651_qwen_01,651,data/cartoons/651.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the doctor orders you to cut down on burgers.""",ok,,2026-11-29T22:41:08+00:00
+651_qwen_02,651,data/cartoons/651.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When a few extra SUDOs don't agree to a diet.""",ok,,2026-11-29T22:41:22+00:00
+651_qwen_03,651,data/cartoons/651.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you finally get your supersized order, you get your doctor's advice, too.""",ok,,2026-11-29T22:41:36+00:00
+651_qwen_04,651,data/cartoons/651.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When a patient brings the DHL!""",ok,,2026-11-29T22:41:49+00:00
+651_qwen_05,651,data/cartoons/651.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the doctor suggests, 'Start eating smaller,' you don't just eat smaller... you forget about nutrition.""",ok,,2026-11-29T22:42:03+00:00
+684_qwen_00,684,data/cartoons/684.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When your meetings are more interesting than your presentations.""",ok,,2026-11-29T22:42:13+00:00
+684_qwen_01,684,data/cartoons/684.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the kids just can't focus on scales. Actually, they never can.""",ok,,2026-11-29T22:42:22+00:00
+684_qwen_02,684,data/cartoons/684.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When I asked 'Why does the dragon play chess?', he said it was for 'Battle of the Chords'.""",ok,,2026-11-29T22:42:32+00:00
+684_qwen_03,684,data/cartoons/684.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the piano lessons turn into a monster symphony!""",ok,,2026-11-29T22:42:41+00:00
+684_qwen_04,684,data/cartoons/684.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you forget to bring your class in to critique your homeroom teacher.,ok,,2026-11-29T22:42:51+00:00
+684_qwen_05,684,data/cartoons/684.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When dragons barge into a jazz bar, they just sit down and play.""",ok,,2026-11-29T22:43:00+00:00
+684_qwen_06,684,data/cartoons/684.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When your teacher realizes you've been practicing dragons on the xylophone all morning.""",ok,,2026-11-29T22:43:10+00:00
+684_qwen_07,684,data/cartoons/684.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When dragons have too much to talk about, they have a dragon DefaultValue.""",ok,,2026-11-29T22:43:19+00:00
+703_qwen_00,703,data/cartoons/703.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Your ex-skeleton got a job at the restaurant.""",ok,,2026-11-29T22:43:30+00:00
+703_qwen_01,703,data/cartoons/703.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Trying to have a quiet lunch, but looks like the neighborhood monitor lizard decided to join us.""",ok,,2026-11-29T22:43:41+00:00
+703_qwen_02,703,data/cartoons/703.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Old timers might just keep it in the dino.""",ok,,2026-11-29T22:43:52+00:00
+703_qwen_03,703,data/cartoons/703.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When your boss is just trying to order coffee, but the cat's got different ideas.",ok,,2026-11-29T22:44:03+00:00
+703_qwen_04,703,data/cartoons/703.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When the waiter asks if everything is okay.,ok,,2026-11-29T22:44:14+00:00
+703_qwen_05,703,data/cartoons/703.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When the server asks if your dishes are too big...,ok,,2026-11-29T22:44:25+00:00
+703_qwen_06,703,data/cartoons/703.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""borah, I think we have a little attention seeking problem on your plate.""",ok,,2026-11-29T22:44:36+00:00
+705_qwen_00,705,data/cartoons/705.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Lost in translation... or is it?""",ok,,2026-11-29T22:44:45+00:00
+705_qwen_01,705,data/cartoons/705.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""East of the sun, west of the moon, lawyers everywhere are out on horseback.""",ok,,2026-11-29T22:44:54+00:00
+705_qwen_02,705,data/cartoons/705.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Roping in the coffee guy for a ride!""",ok,,2026-11-29T22:45:02+00:00
+705_qwen_03,705,data/cartoons/705.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Looks like someone's coffee addiction is causing quite the dust storm!""",ok,,2026-11-29T22:45:11+00:00
+705_qwen_04,705,data/cartoons/705.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you realize your desert campsite doubles as your compost pile.,ok,,2026-11-29T22:45:20+00:00
+705_qwen_05,705,data/cartoons/705.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Espresso决战：在沙漠的篝火前，谁会笑到最后？""",ok,,2026-11-29T22:45:29+00:00
+709_qwen_00,709,data/cartoons/709.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the elevator really does feel like the staff conference room.""",ok,,2026-11-29T22:45:43+00:00
+709_qwen_01,709,data/cartoons/709.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the elevator stops, do zombies just jump out? Or is it just the elderly?""",ok,,2026-11-29T22:45:56+00:00
+709_qwen_02,709,data/cartoons/709.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the elevator timer reaches 30 seconds, it's showtime.""",ok,,2026-11-29T22:46:09+00:00
+709_qwen_03,709,data/cartoons/709.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Was it just a bad day, or a bad decade?""",ok,,2026-11-29T22:46:22+00:00
+709_qwen_04,709,data/cartoons/709.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the elevator takes the* d*vice to an* n*ew high.""",ok,,2026-11-29T22:46:36+00:00
+709_qwen_05,709,data/cartoons/709.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When your lift alarm sounds like a dude just got done explaining his trapeze escape attempt.""",ok,,2026-11-29T22:46:50+00:00
+709_qwen_06,709,data/cartoons/709.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you're late for work but still manage to be the most efficient person in the elevator.""",ok,,2026-11-29T22:47:03+00:00
+710_qwen_00,710,data/cartoons/710.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you finally find your suit... in a nest.""",ok,,2026-11-29T22:47:15+00:00
+710_qwen_01,710,data/cartoons/710.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you realize your nest is too close to the next unbanked turn.,ok,,2026-11-29T22:47:28+00:00
+710_qwen_02,710,data/cartoons/710.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When the office keyboard feels a bit too limiting...,ok,,2026-11-29T22:47:40+00:00
+710_qwen_03,710,data/cartoons/710.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you're trying to compose a haiku but your muse is way too high!,ok,,2026-11-29T22:47:52+00:00
+710_qwen_04,710,data/cartoons/710.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you see your business partner Forrester's nest is growing...""",ok,,2026-11-29T22:48:04+00:00
+710_qwen_05,710,data/cartoons/710.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you need a covert gig but can't break the contract.""",ok,,2026-11-29T22:48:16+00:00
+710_qwen_06,710,data/cartoons/710.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When in doubt, outwit the crowd with a bird's-eye view!",ok,,2026-11-29T22:48:29+00:00
+710_qwen_07,710,data/cartoons/710.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When you're trying to catch a crime, and there's no crime to be found...",ok,,2026-11-29T22:48:41+00:00
+713_qwen_00,713,data/cartoons/713.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When the clown car breaks down, it's time for some serious ""circus"" maintenance!",ok,,2026-11-29T22:48:52+00:00
+713_qwen_01,713,data/cartoons/713.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you realize it's the same group of clowns in every horror movie.,ok,,2026-11-29T22:49:03+00:00
+713_qwen_02,713,data/cartoons/713.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When your team starts getting eaten by bad waffles.,ok,,2026-11-29T22:49:14+00:00
+713_qwen_03,713,data/cartoons/713.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When Uncle Joe finally gets a drivers license, he decides to be a clown for every trip.""",ok,,2026-11-29T22:49:25+00:00
+713_qwen_04,713,data/cartoons/713.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the clown car overflows, you call a clown doctor?""",ok,,2026-11-29T22:49:36+00:00
+713_qwen_05,713,data/cartoons/713.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When your family starts swapping seats mid-driving...,ok,,2026-11-29T22:49:47+00:00
+713_qwen_06,713,data/cartoons/713.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you realize it's 11 o'clock and you still have to get the kids to school.""",ok,,2026-11-29T22:49:58+00:00
+714_qwen_00,714,data/cartoons/714.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Ships of delusion, dreams of a catnap in paradise!""",ok,,2026-11-29T22:50:09+00:00
+714_qwen_01,714,data/cartoons/714.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When your cat decides swimming isn't just for canines.,ok,,2026-11-29T22:50:20+00:00
+714_qwen_02,714,data/cartoons/714.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When a conversation turns to politics...,ok,,2026-11-29T22:50:30+00:00
+714_qwen_03,714,data/cartoons/714.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the cat least expects it, he becomes the captain!""",ok,,2026-11-29T22:50:41+00:00
+714_qwen_04,714,data/cartoons/714.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When your cat decides swimming isn't just for the fish.,ok,,2026-11-29T22:50:52+00:00
+714_qwen_05,714,data/cartoons/714.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the life preserver starts to look like... the other option!""",ok,,2026-11-29T22:51:03+00:00
+714_qwen_06,714,data/cartoons/714.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you're trying to impress your cat and it already has the best spot.""",ok,,2026-11-29T22:51:14+00:00
+714_qwen_07,714,data/cartoons/714.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When your cat decides swimming parties are overrated.""",ok,,2026-11-29T22:51:24+00:00
+731_qwen_00,731,data/cartoons/731.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the therapist asks you to describe your inner demons, don't say 'I'm just a person who's good at cleaning my own demons.'""",ok,,2026-11-29T22:51:34+00:00
+731_qwen_01,731,data/cartoons/731.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When your therapist recommends trying metaphorical dig deep.,ok,,2026-11-29T22:51:44+00:00
+731_qwen_02,731,data/cartoons/731.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When your therapist suggests you confront your deepest fears... with a rake.""",ok,,2026-11-29T22:51:55+00:00
+731_qwen_03,731,data/cartoons/731.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When you realize you're in the same room as your partner, but it's like 1950.",ok,,2026-11-29T22:52:06+00:00
+731_qwen_04,731,data/cartoons/731.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Romantic comedies can be tough when you're in a relationship with a mop.""",ok,,2026-11-29T22:52:16+00:00
+731_qwen_05,731,data/cartoons/731.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When therapy feels more like archaeology.,ok,,2026-11-29T22:52:25+00:00
+731_qwen_06,731,data/cartoons/731.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When your therapist suggests building a慧처堆, you take it literally.",ok,,2026-11-29T22:52:35+00:00
+732_qwen_00,732,data/cartoons/732.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When your kid asks if the stuffed bear can testify... """,ok,,2026-11-29T22:52:45+00:00
+732_qwen_01,732,data/cartoons/732.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you realize your sibling's testimony is softer than your teddy bear's conclusion.,ok,,2026-11-29T22:52:55+00:00
+732_qwen_02,732,data/cartoons/732.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When you finally get summoned, but they really need to hear your defense in person...",ok,,2026-11-29T22:53:06+00:00
+732_qwen_03,732,data/cartoons/732.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you realize your child's defense team needs a witness - and you can't remember the last time you saw a teddy bear in a courtroom.""",ok,,2026-11-29T22:53:16+00:00
+732_qwen_04,732,data/cartoons/732.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you can't find your child but you find your own teddy on trial.,ok,,2026-11-29T22:53:29+00:00
+732_qwen_05,732,data/cartoons/732.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Teddy's got the local law on a long, long leash.""",ok,,2026-11-29T22:53:41+00:00
+733_qwen_00,733,data/cartoons/733.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you realize the 'wall' is mostly sheep.""",ok,,2026-11-29T22:53:50+00:00
+733_qwen_01,733,data/cartoons/733.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you realize you've dressed up as the sheep last minute.,ok,,2026-11-29T22:53:59+00:00
+733_qwen_02,733,data/cartoons/733.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When the woolly mind really drags you down...,ok,,2026-11-29T22:54:08+00:00
+733_qwen_03,733,data/cartoons/733.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Wolfpacks: The new trend in fawn school fashion!""",ok,,2026-11-29T22:54:17+00:00
+733_qwen_04,733,data/cartoons/733.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the sheep get too smart, they can recognize their own faces.""",ok,,2026-11-29T22:54:26+00:00
+733_qwen_05,733,data/cartoons/733.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"Sheep: ""We've got a new manager, and he's… confidence inspiring.""",ok,,2026-11-29T22:54:35+00:00
+733_qwen_06,733,data/cartoons/733.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When the sheep decide it's time for a makeover...,ok,,2026-11-29T22:54:44+00:00
+738_qwen_00,738,data/cartoons/738.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Commuter's Dream: From the park to infinity and back!""",ok,,2026-11-29T22:54:55+00:00
+738_qwen_01,738,data/cartoons/738.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you realize the light at the end of the tunnel is not so bright...,ok,,2026-11-29T22:55:06+00:00
+738_qwen_02,738,data/cartoons/738.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Yo, I've been sweeping for the holidays since Halloween!""",ok,,2026-11-29T22:55:17+00:00
+738_qwen_03,738,data/cartoons/738.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Procrastination: When the deadline is your friend.""",ok,,2026-11-29T22:55:28+00:00
+738_qwen_04,738,data/cartoons/738.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you realize your leaf collection isn't just sloppy, it's V.E.Y.""",ok,,2026-11-29T22:55:39+00:00
+738_qwen_05,738,data/cartoons/738.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Life's like a garden: sometimes you water it, and sometimes you sweep it.""",ok,,2026-11-29T22:55:50+00:00
+748_qwen_00,748,data/cartoons/748.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When one door closes, we'll have plenty of frying pans to fry the smog.""",ok,,2026-11-29T22:56:01+00:00
+748_qwen_01,748,data/cartoons/748.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you realize it's Christmas, but your lead港区cleaning-slash-cooking orders got mixed up.""",ok,,2026-11-29T22:56:13+00:00
+748_qwen_02,748,data/cartoons/748.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Too hot to handle... or maybe just a bit too deep!""",ok,,2026-11-29T22:56:24+00:00
+748_qwen_03,748,data/cartoons/748.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Scalped by the commitment to culinary excellence.""",ok,,2026-11-29T22:56:35+00:00
+748_qwen_04,748,data/cartoons/748.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Exploring the kitchen of their dreams...""",ok,,2026-11-29T22:56:46+00:00
+748_qwen_05,748,data/cartoons/748.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""I found my kitchen sink, but not my kitchen!""",ok,,2026-11-29T22:56:58+00:00
+748_qwen_06,748,data/cartoons/748.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Try the new (only 20 degrees underground) Meteorological Stations Special!""",ok,,2026-11-29T22:57:09+00:00
+748_qwen_07,748,data/cartoons/748.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you realize the only way out of the kitchen is through the frying pan.""",ok,,2026-11-29T22:57:21+00:00
+784_qwen_00,784,data/cartoons/784.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you realize the monster behind you is actually just a fireplace decoration.,ok,,2026-11-29T22:57:32+00:00
+784_qwen_01,784,data/cartoons/784.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When your pet T-Rex decides to take the warm�",ok,,2026-11-29T22:57:44+00:00
+784_qwen_02,784,data/cartoons/784.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you finally get the all-clear after years of safety precautions, but your fireplace just won't go away.""",ok,,2026-11-29T22:57:55+00:00
+784_qwen_03,784,data/cartoons/784.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you finally find a book that won't be swallowed...,ok,,2026-11-29T22:58:07+00:00
+784_qwen_04,784,data/cartoons/784.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you're too old to play with dinosaurs, but you still feel like you need a Periscope.""",ok,,2026-11-29T22:58:18+00:00
+784_qwen_05,784,data/cartoons/784.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When the fight breaks out between your hobbies...,ok,,2026-11-29T22:58:30+00:00
+805_qwen_00,805,data/cartoons/805.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When your mental health isn't going as planned, but your therapist still thinks you're a little chicken.",ok,,2026-11-29T22:58:39+00:00
+805_qwen_01,805,data/cartoons/805.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you finally get out of therapy...,ok,,2026-11-29T22:58:48+00:00
+805_qwen_02,805,data/cartoons/805.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the therapy session takes an unexpected turn.""",ok,,2026-11-29T22:58:57+00:00
+805_qwen_03,805,data/cartoons/805.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you finally get a chance to talk to your psychologist about those giant feet…,ok,,2026-11-29T22:59:07+00:00
+805_qwen_04,805,data/cartoons/805.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you realize your therapist has a bigger problem than you.,ok,,2026-11-29T22:59:16+00:00
+805_qwen_05,805,data/cartoons/805.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When your therapist asks about your biggest fears...,ok,,2026-11-29T22:59:25+00:00
+805_qwen_06,805,data/cartoons/805.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you realize your therapist is serious about animal treatment.,ok,,2026-11-29T22:59:34+00:00
+805_qwen_07,805,data/cartoons/805.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When you finally confront your fear of spiders, but they're actually half your size.",ok,,2026-11-29T22:59:43+00:00
+838_qwen_00,838,data/cartoons/838.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""(logging joke not included)""",ok,,2026-11-29T22:59:52+00:00
+838_qwen_01,838,data/cartoons/838.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Campfire chat: 'So, how are you holding up?' 'I'm doing great, just missing my friends who can't make it.'""",ok,,2026-11-29T23:00:02+00:00
+838_qwen_02,838,data/cartoons/838.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you realize you’ve been camping longer than your degree.""",ok,,2026-11-29T23:00:12+00:00
+838_qwen_03,838,data/cartoons/838.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When dragon trailoring goes wrong.,ok,,2026-11-29T23:00:21+00:00
+838_qwen_04,838,data/cartoons/838.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Indoor/outdoor grillin' dragons: 'No spousal reimbursement? No problem, sweetie!'""",ok,,2026-11-29T23:00:31+00:00
+838_qwen_05,838,data/cartoons/838.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you're actually talking fire and history class is still over an hour away.,ok,,2026-11-29T23:00:40+00:00
+838_qwen_06,838,data/cartoons/838.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you realize your rival is just a fire-breathing version of your 'expectation'""",ok,,2026-11-29T23:00:50+00:00
+867_qwen_00,867,data/cartoons/867.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Whispering tall tales...and wearing suits on it!""",ok,,2026-11-29T23:01:00+00:00
+867_qwen_01,867,data/cartoons/867.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""First tree: 'What do you call a tree that wears a suit?' Second tree: 'A Scandinavically Adaptable Wearer of Ties.'""",ok,,2026-11-29T23:01:11+00:00
+867_qwen_02,867,data/cartoons/867.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Failed Big Brother?""",ok,,2026-11-29T23:01:21+00:00
+867_qwen_03,867,data/cartoons/867.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you realize it's déjà vu... you're tree.,ok,,2026-11-29T23:01:31+00:00
+867_qwen_04,867,data/cartoons/867.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Living the high life...literally!""",ok,,2026-11-29T23:01:41+00:00
+867_qwen_05,867,data/cartoons/867.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Planted - Is it actuallySpring yet?""",ok,,2026-11-29T23:01:51+00:00
+867_qwen_06,867,data/cartoons/867.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you meet your future married tree, you're alogn for each other.""",ok,,2026-11-29T23:02:02+00:00
+867_qwen_07,867,data/cartoons/867.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Nature's Mascots Hit The Hood! 🌳💧""",ok,,2026-11-29T23:02:12+00:00
+870_qwen_00,870,data/cartoons/870.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Praying for a baby that doesn't cost a fortune in pacifiers and bubble baths.""",ok,,2026-11-29T23:02:26+00:00
+870_qwen_01,870,data/cartoons/870.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When you're sleeping soundly, but your dreams are bursting with cash!",ok,,2026-11-29T23:02:39+00:00
+870_qwen_02,870,data/cartoons/870.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you tell your partner 'I don't want to open the crib before I get my ceiling upgrades.'""",ok,,2026-11-29T23:02:52+00:00
+870_qwen_03,870,data/cartoons/870.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When you tell your partner you're tired, but they secretly have money on the line.",ok,,2026-11-29T23:03:05+00:00
+870_qwen_04,870,data/cartoons/870.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""The dreams we thought would last...crib sterilizers!""",ok,,2026-11-29T23:03:19+00:00
+870_qwen_05,870,data/cartoons/870.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the baby chandelier breaks, it's not just a financial loss; it's a cradle to cradle cycle!""",ok,,2026-11-29T23:03:32+00:00
+870_qwen_06,870,data/cartoons/870.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Crib money, baby, it's raining from the sky!""",ok,,2026-11-29T23:03:45+00:00
+876_qwen_00,876,data/cartoons/876.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""I'm going to need a bigger spaceship.""",ok,,2026-11-29T23:03:54+00:00
+876_qwen_01,876,data/cartoons/876.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""Can't keep a dead mouse out of a typo!""",ok,,2026-11-29T23:04:04+00:00
+876_qwen_02,876,data/cartoons/876.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you realize your pet鼠 has started watching penguins in the wrong cage.""",ok,,2026-11-29T23:04:14+00:00
+876_qwen_03,876,data/cartoons/876.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you realize your taxidermy skills are a bit dated.""",ok,,2026-11-29T23:04:23+00:00
+876_qwen_04,876,data/cartoons/876.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""He always says he wants to do art, but his skeet-shooting range design ideas show he's really into 'murder animals.'""",ok,,2026-11-29T23:04:33+00:00
+876_qwen_05,876,data/cartoons/876.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When I asked for a pet, all they had was this.""",ok,,2026-11-29T23:04:43+00:00
+876_qwen_06,876,data/cartoons/876.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When I tell you the mouse escaped, I mean the rat's nest came down.""",ok,,2026-11-29T23:04:53+00:00
+528_qwen_00,528,data/cartoons/528.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,,,"""Warning: får av animationsfeils ugsam kunne dei kosast opp.""",rejected,non-English (Scandinavian-like gibberish),2026-11-29T23:58:48+00:00
+583_qwen_02,583,data/cartoons/583.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,,,"""I'm just here for a quick pop-in, not a full dis-info! 😮""",rejected,emoji / symbol,2026-11-29T23:58:48+00:00
+705_qwen_05,705,data/cartoons/705.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,,,"""Espresso决战：在沙漠的篝火前，谁会笑到最后？""",rejected,non-English characters (CJK),2026-11-29T23:58:48+00:00
+709_qwen_04,709,data/cartoons/709.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,,,"""When the elevator takes the* d*vice to an* n*ew high.""",rejected,markdown characters,2026-11-29T23:58:48+00:00
+731_qwen_06,731,data/cartoons/731.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,,,"When your therapist suggests building a慧처堆, you take it literally.",rejected,non-English characters (CJK),2026-11-29T23:58:48+00:00
+732_qwen_03,732,data/cartoons/732.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,,,"""When you realize your child's defense team needs a witness - and you can't remember the last time you saw a teddy bear in a courtroom.""",rejected,over 25 words,2026-11-29T23:58:48+00:00
+748_qwen_01,748,data/cartoons/748.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,,,"""When you realize it's Christmas, but your lead港区cleaning-slash-cooking orders got mixed up.""",rejected,non-English characters (CJK),2026-11-29T23:58:48+00:00
+784_qwen_01,784,data/cartoons/784.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,,,"""When your pet T-Rex decides to take the warm�",rejected,broken character (cut off mid-character),2026-11-29T23:58:48+00:00
+867_qwen_07,867,data/cartoons/867.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,,,"""Nature's Mascots Hit The Hood! 🌳💧""",rejected,emoji / symbol,2026-11-29T23:58:48+00:00
+876_qwen_02,876,data/cartoons/876.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,,,"""When you realize your pet鼠 has started watching penguins in the wrong cage.""",rejected,non-English characters (CJK),2026-11-29T23:58:48+00:00
+528_qwen_00,528,data/cartoons/528.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the remote control turns into a rollercoaster.""",ok,,2026-11-30T00:01:20+00:00
+583_qwen_02,583,data/cartoons/583.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the only way to stop awkward office greetings is to block them with a board.""",ok,,2026-11-30T00:01:21+00:00
+705_qwen_05,705,data/cartoons/705.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you try to make coffee in the desert but forget the water.""",ok,,2026-11-30T00:01:29+00:00
+709_qwen_04,709,data/cartoons/709.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When the elevator's brakes fail and the only exit is...,ok,,2026-11-30T00:01:41+00:00
+731_qwen_06,731,data/cartoons/731.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"When your therapist suggests you ""swim in the problem.""",ok,,2026-11-30T00:01:50+00:00
+732_qwen_03,732,data/cartoons/732.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When you're overruled by a 6-inch bear""",ok,,2026-11-30T00:01:59+00:00
+748_qwen_01,748,data/cartoons/748.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When your sous chef suggests a sausage-smoking adventure,ok,,2026-11-30T00:02:10+00:00
+784_qwen_01,784,data/cartoons/784.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When dealing with the extra arms problem, a fairy tale dinner sounds like a good strategy.""",ok,,2026-11-30T00:02:21+00:00
+867_qwen_07,867,data/cartoons/867.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,When you realize your trees are taller than you are.,ok,,2026-11-30T00:02:30+00:00
+876_qwen_02,876,data/cartoons/876.jpg,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,v2,1.0,"""When the curator mentions 'minuscule mammals,' you know it's the mammalian equivalent of a cosmictooltip.""",ok,,2026-11-30T00:02:40+00:00

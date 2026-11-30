@@ -105,7 +105,7 @@ caption_id,contest,image_path,caption,true_source,generator,tier,human_mean,vote
 684_h04,684,data/cartoons/684.jpg,Dr. Smith here will explain what went wrong with the clinical trial.,human,,top,2.0101719544683943,12387,0.0069217559740312,3745,5016,3626,12
 684_h05,684,data/cartoons/684.jpg,And now a word from the man who brought us genetic engineering,human,,middle,1.5,668,0.0265891300802058,74,186,408,12
 684_h06,684,data/cartoons/684.jpg,This is Bob. He saw our listing on Monster.com.,human,,middle,1.4993065187239945,721,0.0261965044380838,88,181,450,9
-684_h07,684,data/cartoons/684.jpg,"""He's from a small planet on a distant galaxy and he wants us to help his dad 'get something' on somebody named Joe Biden.""",human,,middle,1.4984126984126984,630,0.0290970953651009,89,136,405,24
+684_h07,684,data/cartoons/684.jpg,He's from a small planet on a distant galaxy and he wants us to help his dad 'get something' on somebody named Joe Biden.,human,,middle,1.4984126984126984,630,0.0290970953651009,89,136,405,24
 684_h08,684,data/cartoons/684.jpg,"He's not our usual kind of slimy, but he did work on Wall Street.",human,,middle,1.5017921146953406,558,0.0296641935019825,67,146,345,14
 684_h09,684,data/cartoons/684.jpg,I see lunch has arrived,human,,middle,1.4981992797118848,833,0.0241512380996709,98,219,516,5
 684_h10,684,data/cartoons/684.jpg,"he is tame, he just looks frightening",human,,bottom,1.0,37,0.0273998312175595,0,0,37,7
@@ -173,7 +173,7 @@ caption_id,contest,image_path,caption,true_source,generator,tier,human_mean,vote
 713_h01,713,data/cartoons/713.jpg,Is it wise for the entire presidential administration to ride in one car?,human,,top,2.10619365413886,8541,0.008907001501348,3397,2647,2497,13
 713_h02,713,data/cartoons/713.jpg,"On your way to the Republican National Convention, I see.",human,,top,2.027609108159393,10540,0.0080581793144624,3757,3307,3476,10
 713_h03,713,data/cartoons/713.jpg,No wonder it pulls to the right.,human,,top,1.99702712746191,8073,0.0090523153393049,2660,2720,2693,7
-713_h04,713,data/cartoons/713.jpg,"We had to replace one of the clowns with a politician, but you shouldn't see much of a difference in the ride.",human,,top,1.9951289057859087,8417,0.0086862877871902,2654,3063,2700,22
+713_h04,713,data/cartoons/713.jpg,"We had to replace one of the clowns with a politician, but you shouldn't see much of a difference in the ride.",human,,top,1.9951289057859092,8417,0.0086862877871902,2654,3063,2700,22
 713_h05,713,data/cartoons/713.jpg,There's your problem. Some clown has installed a nerd in here.,human,,middle,1.5,370,0.0383215567591421,54,77,239,11
 713_h06,713,data/cartoons/713.jpg,"Mr. President, it was never intended to fit your entire cabinet comfortably.",human,,middle,1.5,368,0.0375076503668036,49,86,233,12
 713_h07,713,data/cartoons/713.jpg,I see your problem - your dipstick's been swapped out for slapstick.,human,,middle,1.5,368,0.0358936548762033,41,102,225,12
@@ -228,7 +228,7 @@ caption_id,contest,image_path,caption,true_source,generator,tier,human_mean,vote
 733_h00,733,data/cartoons/733.jpg,"It seems you promised them herd immunity, Sir.",human,,top,2.2094096627707884,13433,0.0068222761113924,5900,4446,3087,8
 733_h01,733,data/cartoons/733.jpg,Every time we attempt a re-count we fall asleep.,human,,top,2.102526412494258,10885,0.0078171459091682,4235,3531,3119,9
 733_h02,733,data/cartoons/733.jpg,YOU unstick them. Breeding Velcro wool was your idea.,human,,top,1.9786826653050804,7834,0.0096018326343577,2747,2173,2914,9
-733_h03,733,data/cartoons/733.jpg,They don't like wolves in cheap clothing.,human,,top,1.972521246458924,3530,0.0132296509999931,1043,1347,1140,7
+733_h03,733,data/cartoons/733.jpg,They don't like wolves in cheap clothing.,human,,top,1.9725212464589237,3530,0.0132296509999931,1043,1347,1140,7
 733_h04,733,data/cartoons/733.jpg,They don't hate us because we're wolves; they hate us because we're lawyers.,human,,top,1.9596834563148329,9351,0.0085072963355519,2983,3008,3360,13
 733_h05,733,data/cartoons/733.jpg,I like your idea of pulling the wool over their eyes.,human,,middle,1.5,398,0.0344479868436068,44,111,243,11
 733_h06,733,data/cartoons/733.jpg,"Look, if a wool suit isn't sheep's clothing, then I don't know what is.",human,,middle,1.5,396,0.0347603996740626,45,108,243,14
@@ -254,7 +254,7 @@ caption_id,contest,image_path,caption,true_source,generator,tier,human_mean,vote
 738_h12,738,data/cartoons/738.jpg,"Delicious autumn! My very soul is wedded to it, and if I were a bird I would fly about the earth seeking the successive autumns.",human,,bottom,1.0,31,0.0327912917891976,0,0,31,25
 748_h00,748,data/cartoons/748.jpg,I would prefer to go out the way we came in.,human,,top,1.868321513002364,4230,0.0120457671730291,1056,1561,1613,11
 748_h01,748,data/cartoons/748.jpg,I usually wake up at this point.,human,,top,1.866377874041986,3001,0.0144483419415372,766,1068,1167,7
-748_h02,748,data/cartoons/748.jpg,Talk about being consumed by your work.,human,,top,1.8617278522752247,4549,0.0114535171649789,1086,1748,1715,7
+748_h02,748,data/cartoons/748.jpg,Talk about being consumed by your work.,human,,top,1.8617278522752252,4549,0.0114535171649789,1086,1748,1715,7
 748_h03,748,data/cartoons/748.jpg,I guess its just us for dinner,human,,top,1.8593598448108632,4124,0.0123239002636691,1042,1460,1622,7
 748_h04,748,data/cartoons/748.jpg,Not the return to inside dining I was expecting,human,,top,1.851590909090909,4400,0.0118328251346984,1077,1593,1730,9
 748_h05,748,data/cartoons/748.jpg,Know any good krill recipes?,human,,middle,1.5,184,0.0475086117163811,15,62,107,5
@@ -270,7 +270,7 @@ caption_id,contest,image_path,caption,true_source,generator,tier,human_mean,vote
 784_h00,784,data/cartoons/784.jpg,George quickly realized he ordered from the wrong Amazon.,human,,top,1.8618405488526144,12681,0.0074196422672609,3671,3587,5423,9
 784_h01,784,data/cartoons/784.jpg,Looks like you ordered from the wrong Amazon.,human,,top,1.827852004110997,9730,0.0082638429944121,2539,2977,4214,8
 784_h02,784,data/cartoons/784.jpg,"From my angle, it says Digest Readers.",human,,top,1.8264416315049223,10665,0.0079287501291617,2810,3194,4661,7
-784_h03,784,data/cartoons/784.jpg,"I have something to tell you, but first I want to ask if you've noticed how pleasant it is without all the barking this morning?",human,,top,1.823433093786956,10993,0.0077992990914978,2876,3300,4817,25
+784_h03,784,data/cartoons/784.jpg,"I have something to tell you, but first I want to ask if you've noticed how pleasant it is without all the barking this morning?",human,,top,1.8234330937869556,10993,0.0077992990914978,2876,3300,4817,25
 784_h04,784,data/cartoons/784.jpg,Experiencing reptile dysfunction?,human,,top,1.7994709533014548,9829,0.0083180799943488,2554,2750,4525,3
 784_h05,784,data/cartoons/784.jpg,"Come on, no ones reads Apple's terms and conditions",human,,middle,1.5007052186177716,709,0.0262256871059246,84,187,438,9
 784_h06,784,data/cartoons/784.jpg,You're not half as surprised as the taxidermist,human,,middle,1.4991974317817014,623,0.0279051354522786,73,165,385,8

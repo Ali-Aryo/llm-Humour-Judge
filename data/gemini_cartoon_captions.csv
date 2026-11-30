@@ -1,0 +1,194 @@
+job_id,contest,image_path,model,prompt_version,temperature,caption,status,error,timestamp
+522_gemini_00,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v2,1.0,He said he only wanted an appetizer.,ok,,2026-11-29T20:22:45+00:00
+522_gemini_01,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v2,1.0,"Well, Frankenstein, it looks like your table is ready.",ok,,2026-11-29T20:22:52+00:00
+522_gemini_02,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v2,1.0,"Now, Mr. Grote, I believe your party of four has arrived?",ok,,2026-11-29T20:22:59+00:00
+522_gemini_03,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v2,1.0,"I told him medium rare, Igor.",ok,,2026-11-29T20:23:06+00:00
+522_gemini_04,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v2,1.0,"I still prefer my old one, but he is a good listener.",ok,,2026-11-29T20:23:12+00:00
+522_gemini_05,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v2,1.0,He prefers his monsters room temperature.,ok,,2026-11-29T20:23:19+00:00
+522_gemini_06,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v2,1.0,"He is asking for an extra seat, just to be safe.",ok,,2026-11-29T20:23:26+00:00
+522_gemini_07,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v2,1.0,"Yes, Igor, but can we get him to make a dry martini?",ok,,2026-11-29T20:23:33+00:00
+528_gemini_00,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v2,1.0,"Frankly, Henderson, this distance is still not far enough.",ok,,2026-11-29T20:23:40+00:00
+528_gemini_01,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v2,1.0,"Due to budget cuts, the conference table is now a bowling lane.",ok,,2026-11-29T20:23:47+00:00
+528_gemini_02,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v2,1.0,Weve decided to flatten the management structure.,ok,,2026-11-29T20:23:54+00:00
+528_gemini_03,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v2,1.0,I think we can finally say that the perspective training is paying off.,ok,,2026-11-29T20:24:00+00:00
+528_gemini_04,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v2,1.0,I call this meeting to order because I am literally the only one in the room,ok,,2026-11-29T20:24:08+00:00
+528_gemini_05,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v2,1.0,"Next, we'll implement a flexible seating chart.",ok,,2026-11-29T20:24:15+00:00
+528_gemini_06,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v2,1.0,And that is why we are cutting the budget for linear perspective.,ok,,2026-11-29T20:24:22+00:00
+568_gemini_00,568,data/cartoons/568.jpg,gemini-3.5-flash-lite,v2,1.0,I knew we shouldn't have done the cement mixer's party.,ok,,2026-11-29T20:24:30+00:00
+568_gemini_01,568,data/cartoons/568.jpg,gemini-3.5-flash-lite,v2,1.0,I told them it was a concrete mixer.,ok,,2026-11-29T20:24:36+00:00
+568_gemini_02,568,data/cartoons/568.jpg,gemini-3.5-flash-lite,v2,1.0,So glad you could drop by.,ok,,2026-11-29T20:24:43+00:00
+568_gemini_03,568,data/cartoons/568.jpg,gemini-3.5-flash-lite,v2,1.0,They just love pouring their emotions into their art.,ok,,2026-11-29T20:24:50+00:00
+568_gemini_04,568,data/cartoons/568.jpg,gemini-3.5-flash-lite,v2,1.0,It's so wonderful you two finally planted roots,ok,,2026-11-29T20:24:57+00:00
+568_gemini_05,568,data/cartoons/568.jpg,gemini-3.5-flash-lite,v2,1.0,"I'm so glad you could make it, I wasn't sure if you guys were planted.",ok,,2026-11-29T20:25:04+00:00
+568_gemini_06,568,data/cartoons/568.jpg,gemini-3.5-flash-lite,v2,1.0,Cementing our relationship was surprisingly easy.,ok,,2026-11-29T20:25:11+00:00
+583_gemini_00,583,data/cartoons/583.jpg,gemini-3.5-flash-lite,v2,1.0,"I know it was a casual friday, but Gary took it too far.",ok,,2026-11-29T20:25:18+00:00
+583_gemini_01,583,data/cartoons/583.jpg,gemini-3.5-flash-lite,v2,1.0,I think the new HR policy is a bit much.,ok,,2026-11-29T20:25:25+00:00
+583_gemini_02,583,data/cartoons/583.jpg,gemini-3.5-flash-lite,v2,1.0,I still think it was a bold alternative to the wellness room.,ok,,2026-11-29T20:25:32+00:00
+583_gemini_03,583,data/cartoons/583.jpg,gemini-3.5-flash-lite,v2,1.0,It was either the stocks or another meeting with HR.,ok,,2026-11-29T20:25:38+00:00
+583_gemini_04,583,data/cartoons/583.jpg,gemini-3.5-flash-lite,v2,1.0,"I know, but HR says it's better for morale than termination.",ok,,2026-11-29T20:25:45+00:00
+583_gemini_05,583,data/cartoons/583.jpg,gemini-3.5-flash-lite,v2,1.0,He's still dealing with the consequences of that quarter-life crisis.,ok,,2026-11-29T20:25:52+00:00
+583_gemini_06,583,data/cartoons/583.jpg,gemini-3.5-flash-lite,v2,1.0,New HR policy for Friday afternoons.,ok,,2026-11-29T20:25:59+00:00
+583_gemini_07,583,data/cartoons/583.jpg,gemini-3.5-flash-lite,v2,1.0,"I know, but HR says it's better than laying people off.",ok,,2026-11-29T20:26:06+00:00
+587_gemini_00,587,data/cartoons/587.jpg,gemini-3.5-flash-lite,v2,1.0,I think the one on the left really captures the existential dread of headlights.,ok,,2026-11-29T20:26:13+00:00
+587_gemini_01,587,data/cartoons/587.jpg,gemini-3.5-flash-lite,v2,1.0,It speaks to me of our culture's endless fascination with headlights.,ok,,2026-11-29T20:26:20+00:00
+587_gemini_02,587,data/cartoons/587.jpg,gemini-3.5-flash-lite,v2,1.0,It captures our struggle with existential dread so well,ok,,2026-11-29T20:26:27+00:00
+587_gemini_03,587,data/cartoons/587.jpg,gemini-3.5-flash-lite,v2,1.0,"Personally, I find the blue period much more powerful.",ok,,2026-11-29T20:26:34+00:00
+587_gemini_04,587,data/cartoons/587.jpg,gemini-3.5-flash-lite,v2,1.0,They really captured the movement in this one.,ok,,2026-11-29T20:26:41+00:00
+587_gemini_05,587,data/cartoons/587.jpg,gemini-3.5-flash-lite,v2,1.0,"I don't know much about art, but I know what blinds me.",ok,,2026-11-29T20:26:47+00:00
+587_gemini_06,587,data/cartoons/587.jpg,gemini-3.5-flash-lite,v2,1.0,It really captures the existential dread of the commute.,ok,,2026-11-29T20:26:54+00:00
+616_gemini_00,616,data/cartoons/616.jpg,gemini-3.5-flash-lite,v2,1.0,"I don't care if he's your ventriloquist dummy, Henderson, he still needs to do his TPS reports.",ok,,2026-11-29T20:27:01+00:00
+616_gemini_01,616,data/cartoons/616.jpg,gemini-3.5-flash-lite,v2,1.0,Mr. Henderson has been doing this every time he wants a raise.,ok,,2026-11-29T20:27:08+00:00
+616_gemini_02,616,data/cartoons/616.jpg,gemini-3.5-flash-lite,v2,1.0,I think Jenkins needs to speak for himself.,ok,,2026-11-29T20:27:15+00:00
+616_gemini_03,616,data/cartoons/616.jpg,gemini-3.5-flash-lite,v2,1.0,I'm promoting the dummy who holds me.,ok,,2026-11-29T20:27:22+00:00
+616_gemini_04,616,data/cartoons/616.jpg,gemini-3.5-flash-lite,v2,1.0,He is taking over my job responsibilities one arm at a time.,ok,,2026-11-29T20:27:28+00:00
+616_gemini_05,616,data/cartoons/616.jpg,gemini-3.5-flash-lite,v2,1.0,My associate has a few questions about your proposal.,ok,,2026-11-29T20:27:35+00:00
+616_gemini_06,616,data/cartoons/616.jpg,gemini-3.5-flash-lite,v2,1.0,My puppet wants a word about your performance review,ok,,2026-11-29T20:27:42+00:00
+651_gemini_00,651,data/cartoons/651.jpg,gemini-3.5-flash-lite,v2,1.0,I'm going to need you to lose a few pounds.,ok,,2026-11-29T20:27:50+00:00
+651_gemini_01,651,data/cartoons/651.jpg,gemini-3.5-flash-lite,v2,1.0,Have you tried turning off and on again?,ok,,2026-11-29T20:27:57+00:00
+651_gemini_02,651,data/cartoons/651.jpg,gemini-3.5-flash-lite,v2,1.0,I understand you are having a hug issue.,ok,,2026-11-29T20:28:04+00:00
+651_gemini_03,651,data/cartoons/651.jpg,gemini-3.5-flash-lite,v2,1.0,"So, when did you first start feeling like you were being hugged to death?",ok,,2026-11-29T20:28:12+00:00
+651_gemini_04,651,data/cartoons/651.jpg,gemini-3.5-flash-lite,v2,1.0,It seems you ve been swallowed by your work,ok,,2026-11-29T20:28:19+00:00
+651_gemini_05,651,data/cartoons/651.jpg,gemini-3.5-flash-lite,v2,1.0,I'm going to put you on a heavier blanket.,ok,,2026-11-29T20:28:26+00:00
+684_gemini_00,684,data/cartoons/684.jpg,gemini-3.5-flash-lite,v2,1.0,"Before we begin, who ordered the human?",ok,,2026-11-29T20:28:34+00:00
+684_gemini_01,684,data/cartoons/684.jpg,gemini-3.5-flash-lite,v2,1.0,"Let us all welcome Gary, who is joining us from Human Resources.",ok,,2026-11-29T20:28:41+00:00
+684_gemini_02,684,data/cartoons/684.jpg,gemini-3.5-flash-lite,v2,1.0,"Welcome, Carl, our new Chief Diversity Officer.",ok,,2026-11-29T20:28:48+00:00
+684_gemini_03,684,data/cartoons/684.jpg,gemini-3.5-flash-lite,v2,1.0,"As you can see, Jim is our only regular human, but he has really adapted to the culture here.",ok,,2026-11-29T20:28:55+00:00
+684_gemini_04,684,data/cartoons/684.jpg,gemini-3.5-flash-lite,v2,1.0,"Before we get to the synergy report, Jenkins from human resources would like to say a few words.",ok,,2026-11-29T20:29:02+00:00
+684_gemini_05,684,data/cartoons/684.jpg,gemini-3.5-flash-lite,v2,1.0,"Look, I know none of us are from around here, but Gary's suit really is a bit much.",ok,,2026-11-29T20:29:10+00:00
+684_gemini_06,684,data/cartoons/684.jpg,gemini-3.5-flash-lite,v2,1.0,"I'd like to welcome our newest board member, Gary.",ok,,2026-11-29T20:29:17+00:00
+703_gemini_00,703,data/cartoons/703.jpg,gemini-3.5-flash-lite,v2,1.0,"Sir, he was here first.",ok,,2026-11-29T20:29:25+00:00
+703_gemini_01,703,data/cartoons/703.jpg,gemini-3.5-flash-lite,v2,1.0,"I don't care if there's a crocodile in your soup, you're not getting a refund.",ok,,2026-11-29T20:29:32+00:00
+703_gemini_02,703,data/cartoons/703.jpg,gemini-3.5-flash-lite,v2,1.0,"Look, lady, I don't care if it's his birthday, pets aren't allowed inside.",ok,,2026-11-29T20:29:40+00:00
+703_gemini_03,703,data/cartoons/703.jpg,gemini-3.5-flash-lite,v2,1.0,"That's what I'm trying to tell you, ma'am—we don't charge extra for the emotional support gator.",ok,,2026-11-29T20:29:47+00:00
+703_gemini_04,703,data/cartoons/703.jpg,gemini-3.5-flash-lite,v2,1.0,He was just pointing out that they don't allow outside food.,ok,,2026-11-29T20:29:54+00:00
+703_gemini_05,703,data/cartoons/703.jpg,gemini-3.5-flash-lite,v2,1.0,"I am sorry, but we have a strict no pets policy.",ok,,2026-11-29T20:30:01+00:00
+703_gemini_06,703,data/cartoons/703.jpg,gemini-3.5-flash-lite,v2,1.0,"I am sorry, madam, but the reptile section is self-seating.",ok,,2026-11-29T20:30:09+00:00
+705_gemini_00,705,data/cartoons/705.jpg,gemini-3.5-flash-lite,v2,1.0,"Well, the good news is the decaf wagon is finally gone.",ok,,2026-11-29T20:30:16+00:00
+705_gemini_01,705,data/cartoons/705.jpg,gemini-3.5-flash-lite,v2,1.0,Looks like some hipsters beat us to the watering hole.,ok,,2026-11-29T20:30:24+00:00
+705_gemini_02,705,data/cartoons/705.jpg,gemini-3.5-flash-lite,v2,1.0,Looks like the Starbucks wagon got waylaid by Apaches.,ok,,2026-11-29T20:30:31+00:00
+705_gemini_03,705,data/cartoons/705.jpg,gemini-3.5-flash-lite,v2,1.0,"Look out, Cookie—they found the artisanal roaster.",ok,,2026-11-29T20:30:38+00:00
+705_gemini_04,705,data/cartoons/705.jpg,gemini-3.5-flash-lite,v2,1.0,"it's still pretty warm, but the crema is ruined.",ok,,2026-11-29T20:30:45+00:00
+705_gemini_05,705,data/cartoons/705.jpg,gemini-3.5-flash-lite,v2,1.0,I think the wagon train got attacked by hipsters.,ok,,2026-11-29T20:30:52+00:00
+705_gemini_06,705,data/cartoons/705.jpg,gemini-3.5-flash-lite,v2,1.0,He shot the espresso machine because it didn't have enough foam.,ok,,2026-11-29T20:31:00+00:00
+709_gemini_00,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,v2,1.0,I'll take the stairs next time,ok,,2026-11-29T20:31:08+00:00
+709_gemini_01,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,v2,1.0,I think I'll take the stairs.,ok,,2026-11-29T20:31:15+00:00
+709_gemini_02,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,v2,1.0,I'm taking the stairs today.,ok,,2026-11-29T20:31:23+00:00
+709_gemini_03,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,v2,1.0,I think I'll take the stairs.,ok,,2026-11-29T20:31:31+00:00
+709_gemini_04,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,v2,1.0,I am taking the stairs from now on.,ok,,2026-11-29T20:31:38+00:00
+709_gemini_05,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,v2,1.0,I think I'll take the stairs.,ok,,2026-11-29T20:31:46+00:00
+709_gemini_06,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,v2,1.0,I'll take the stairs.,ok,,2026-11-29T20:31:53+00:00
+710_gemini_00,710,data/cartoons/710.jpg,gemini-3.5-flash-lite,v2,1.0,I've been working on this for ten years and no one’s ever thrown a worm.,ok,,2026-11-29T20:32:01+00:00
+710_gemini_01,710,data/cartoons/710.jpg,gemini-3.5-flash-lite,v2,1.0,"Anyway, here's Wonderwall.",ok,,2026-11-29T20:32:08+00:00
+710_gemini_02,710,data/cartoons/710.jpg,gemini-3.5-flash-lite,v2,1.0,"Anyway, here's Free Bird",ok,,2026-11-29T20:32:15+00:00
+710_gemini_03,710,data/cartoons/710.jpg,gemini-3.5-flash-lite,v2,1.0,"anyway, here's wonderwall",ok,,2026-11-29T20:32:22+00:00
+710_gemini_04,710,data/cartoons/710.jpg,gemini-3.5-flash-lite,v2,1.0,"Anyway, here's Freebird.",ok,,2026-11-29T20:32:32+00:00
+710_gemini_05,710,data/cartoons/710.jpg,gemini-3.5-flash-lite,v2,1.0,"Anyway, here is Wonderwall, chickadee.",ok,,2026-11-29T20:32:39+00:00
+710_gemini_06,710,data/cartoons/710.jpg,gemini-3.5-flash-lite,v2,1.0,He says he is doing it for the acoustics,ok,,2026-11-29T20:32:47+00:00
+713_gemini_00,713,data/cartoons/713.jpg,gemini-3.5-flash-lite,v2,1.0,"Well, there's your problem. Someone stuffed a bunch of clowns under the hood.",ok,,2026-11-29T20:32:54+00:00
+713_gemini_01,713,data/cartoons/713.jpg,gemini-3.5-flash-lite,v2,1.0,Turns out it was just a blown clown.,ok,,2026-11-29T20:33:01+00:00
+713_gemini_02,713,data/cartoons/713.jpg,gemini-3.5-flash-lite,v2,1.0,"I can fix it, but the back pressure is going to blow all of them into the next county.",ok,,2026-11-29T20:33:09+00:00
+713_gemini_03,713,data/cartoons/713.jpg,gemini-3.5-flash-lite,v2,1.0,"I found your problem, you have a normal guy under the hood.",ok,,2026-11-29T20:33:16+00:00
+713_gemini_04,713,data/cartoons/713.jpg,gemini-3.5-flash-lite,v2,1.0,It's the head gasket.,ok,,2026-11-29T20:33:23+00:00
+713_gemini_05,713,data/cartoons/713.jpg,gemini-3.5-flash-lite,v2,1.0,"I found your problem, it's infested with accountants.",ok,,2026-11-29T20:33:31+00:00
+713_gemini_06,713,data/cartoons/713.jpg,gemini-3.5-flash-lite,v2,1.0,I found the leak. Too many clowns.,ok,,2026-11-29T20:33:38+00:00
+713_gemini_07,713,data/cartoons/713.jpg,gemini-3.5-flash-lite,v2,1.0,"It's the head gasket, or possibly twenty-two more clowns.",ok,,2026-11-29T20:33:45+00:00
+714_gemini_00,714,data/cartoons/714.jpg,gemini-3.5-flash-lite,v2,1.0,Let us never speak of how this happened.,ok,,2026-11-29T20:33:53+00:00
+714_gemini_01,714,data/cartoons/714.jpg,gemini-3.5-flash-lite,v2,1.0,"Now, toss it to the apex predator.",ok,,2026-11-29T20:34:01+00:00
+714_gemini_02,714,data/cartoons/714.jpg,gemini-3.5-flash-lite,v2,1.0,"Play hard, judge harder.",ok,,2026-11-29T20:34:08+00:00
+714_gemini_03,714,data/cartoons/714.jpg,gemini-3.5-flash-lite,v2,1.0,He thinks he's riding a horse.,ok,,2026-11-29T20:34:16+00:00
+714_gemini_04,714,data/cartoons/714.jpg,gemini-3.5-flash-lite,v2,1.0,"The cat has chosen chaos, but we still have wine.",ok,,2026-11-29T20:34:24+00:00
+714_gemini_05,714,data/cartoons/714.jpg,gemini-3.5-flash-lite,v2,1.0,"No, I do not want to play Marco Polo.",ok,,2026-11-29T20:34:32+00:00
+714_gemini_06,714,data/cartoons/714.jpg,gemini-3.5-flash-lite,v2,1.0,I think he's trying to add a little extra excitement to our game of pool volleyball.,ok,,2026-11-29T20:34:39+00:00
+731_gemini_00,731,data/cartoons/731.jpg,gemini-3.5-flash-lite,v2,1.0,Let's unpack that.,ok,,2026-11-29T20:34:46+00:00
+731_gemini_01,731,data/cartoons/731.jpg,gemini-3.5-flash-lite,v2,1.0,I sense you are trying to get to the root of the problem.,ok,,2026-11-29T20:34:54+00:00
+731_gemini_02,731,data/cartoons/731.jpg,gemini-3.5-flash-lite,v2,1.0,"I meant digging deep, but this works too.",ok,,2026-11-29T20:35:00+00:00
+731_gemini_03,731,data/cartoons/731.jpg,gemini-3.5-flash-lite,v2,1.0,"I don't think ""digging deep"" is going to work.",ok,,2026-11-29T20:35:08+00:00
+731_gemini_04,731,data/cartoons/731.jpg,gemini-3.5-flash-lite,v2,1.0,When did you first start burying your feelings?,ok,,2026-11-29T20:35:15+00:00
+731_gemini_05,731,data/cartoons/731.jpg,gemini-3.5-flash-lite,v2,1.0,Let's unpack that.,ok,,2026-11-29T20:35:22+00:00
+731_gemini_06,731,data/cartoons/731.jpg,gemini-3.5-flash-lite,v2,1.0,I think we've reached bedrock.,ok,,2026-11-29T20:35:29+00:00
+731_gemini_07,731,data/cartoons/731.jpg,gemini-3.5-flash-lite,v2,1.0,I appreciate that you are really digging deep today.,ok,,2026-11-29T20:35:36+00:00
+732_gemini_00,732,data/cartoons/732.jpg,gemini-3.5-flash-lite,v2,1.0,"I can confirm, Your Honor, that this bear right here is indeed the one who sold my client down the river.",ok,,2026-11-29T20:35:45+00:00
+732_gemini_01,732,data/cartoons/732.jpg,gemini-3.5-flash-lite,v2,1.0,"He’s been uncooperative, Your Honor, but he did admit to pulling his own stuffing out.",ok,,2026-11-29T20:35:52+00:00
+732_gemini_02,732,data/cartoons/732.jpg,gemini-3.5-flash-lite,v2,1.0,"He said he wouldn't tell, but he lacks stuffing.",ok,,2026-11-29T20:36:00+00:00
+732_gemini_03,732,data/cartoons/732.jpg,gemini-3.5-flash-lite,v2,1.0,"And if the witness refuses to look me in the eye, that is entirely his right.",ok,,2026-11-29T20:36:07+00:00
+732_gemini_04,732,data/cartoons/732.jpg,gemini-3.5-flash-lite,v2,1.0,He promised he would always protect me.,ok,,2026-11-29T20:36:15+00:00
+733_gemini_00,733,data/cartoons/733.jpg,gemini-3.5-flash-lite,v2,1.0,"I told you, Gary, we should have dressed down.",ok,,2026-11-29T20:36:23+00:00
+733_gemini_01,733,data/cartoons/733.jpg,gemini-3.5-flash-lite,v2,1.0,"They're actually a really solid client, we just need to reframe how we pitch the quarterly cull.",ok,,2026-11-29T20:36:30+00:00
+733_gemini_02,733,data/cartoons/733.jpg,gemini-3.5-flash-lite,v2,1.0,"I hate to say it, Frank, but I think they're unionizing.",ok,,2026-11-29T20:36:39+00:00
+733_gemini_03,733,data/cartoons/733.jpg,gemini-3.5-flash-lite,v2,1.0,I am not eating any sheep that looks like it's about to ask to speak to my manager.,ok,,2026-11-29T20:36:46+00:00
+733_gemini_04,733,data/cartoons/733.jpg,gemini-3.5-flash-lite,v2,1.0,I told you we should have worn disguises.,ok,,2026-11-29T20:36:54+00:00
+733_gemini_05,733,data/cartoons/733.jpg,gemini-3.5-flash-lite,v2,1.0,"Well, technically, we do have a lot of synergy.",ok,,2026-11-29T20:37:01+00:00
+733_gemini_06,733,data/cartoons/733.jpg,gemini-3.5-flash-lite,v2,1.0,I knew we should have gone into crypto.,ok,,2026-11-29T20:37:08+00:00
+738_gemini_00,738,data/cartoons/738.jpg,gemini-3.5-flash-lite,v2,1.0,"Don't worry, they'll be right back with the rake.",ok,,2026-11-29T20:37:17+00:00
+738_gemini_01,738,data/cartoons/738.jpg,gemini-3.5-flash-lite,v2,1.0,"Hey, could you get the neighbor's yard next?",ok,,2026-11-29T20:37:24+00:00
+738_gemini_02,738,data/cartoons/738.jpg,gemini-3.5-flash-lite,v2,1.0,Mind if I drop these off?,ok,,2026-11-29T20:37:32+00:00
+738_gemini_03,738,data/cartoons/738.jpg,gemini-3.5-flash-lite,v2,1.0,"I was going to hire you, but I need my whole yard cleared, Gary.",ok,,2026-11-29T20:37:39+00:00
+738_gemini_04,738,data/cartoons/738.jpg,gemini-3.5-flash-lite,v2,1.0,I told you they had leaf blowers,ok,,2026-11-29T20:37:46+00:00
+738_gemini_05,738,data/cartoons/738.jpg,gemini-3.5-flash-lite,v2,1.0,Thanks. I missed a few.,ok,,2026-11-29T20:37:54+00:00
+738_gemini_06,738,data/cartoons/738.jpg,gemini-3.5-flash-lite,v2,1.0,So do we vaporize him or take him to our mothership?,ok,,2026-11-29T20:38:02+00:00
+748_gemini_00,748,data/cartoons/748.jpg,gemini-3.5-flash-lite,v2,1.0,I thought we were opening a seafood restaurant.,ok,,2026-11-29T20:38:10+00:00
+748_gemini_01,748,data/cartoons/748.jpg,gemini-3.5-flash-lite,v2,1.0,I told you we should have used Jonah as our supplier,ok,,2026-11-29T20:38:17+00:00
+748_gemini_02,748,data/cartoons/748.jpg,gemini-3.5-flash-lite,v2,1.0,I told you we should have used Jonah as the sous chef.,ok,,2026-11-29T20:38:24+00:00
+748_gemini_03,748,data/cartoons/748.jpg,gemini-3.5-flash-lite,v2,1.0,I told you we should have used the whalebone kitchen supplier.,ok,,2026-11-29T20:38:32+00:00
+748_gemini_04,748,data/cartoons/748.jpg,gemini-3.5-flash-lite,v2,1.0,I knew we shouldn't have catered the Jonah family reunion.,ok,,2026-11-29T20:38:39+00:00
+748_gemini_05,748,data/cartoons/748.jpg,gemini-3.5-flash-lite,v2,1.0,Do you think Jonah left a good review?,ok,,2026-11-29T20:38:46+00:00
+748_gemini_06,748,data/cartoons/748.jpg,gemini-3.5-flash-lite,v2,1.0,I think we just missed the Jonah special.,ok,,2026-11-29T20:38:54+00:00
+784_gemini_00,784,data/cartoons/784.jpg,gemini-3.5-flash-lite,v2,1.0,My taxidermist assured me he was a professional.,ok,,2026-11-29T20:39:01+00:00
+784_gemini_01,784,data/cartoons/784.jpg,gemini-3.5-flash-lite,v2,1.0,"Honestly, Gary, I just wanted to tell you how much I enjoy your reading posture.",ok,,2026-11-29T20:39:09+00:00
+784_gemini_02,784,data/cartoons/784.jpg,gemini-3.5-flash-lite,v2,1.0,"Oh, hello, Roger. I didn't see you slither in.",ok,,2026-11-29T20:39:16+00:00
+784_gemini_03,784,data/cartoons/784.jpg,gemini-3.5-flash-lite,v2,1.0,"I told you, Gary, we should have mounted the head with the rest of the body attached.",ok,,2026-11-29T20:39:24+00:00
+784_gemini_04,784,data/cartoons/784.jpg,gemini-3.5-flash-lite,v2,1.0,I thought I told you no nesting.,ok,,2026-11-29T20:39:32+00:00
+784_gemini_05,784,data/cartoons/784.jpg,gemini-3.5-flash-lite,v2,1.0,I told you we should have mounted him closer to the reading chair,ok,,2026-11-29T20:39:40+00:00
+784_gemini_06,784,data/cartoons/784.jpg,gemini-3.5-flash-lite,v2,1.0,"Yes, Arthur, I'm sure it's dead.",ok,,2026-11-29T20:39:47+00:00
+805_gemini_00,805,data/cartoons/805.jpg,gemini-3.5-flash-lite,v2,1.0,"He just really, really needs to vent.",ok,,2026-11-29T20:39:55+00:00
+805_gemini_01,805,data/cartoons/805.jpg,gemini-3.5-flash-lite,v2,1.0,I think the elephant in the room is getting too big to ignore.,ok,,2026-11-29T20:40:02+00:00
+805_gemini_02,805,data/cartoons/805.jpg,gemini-3.5-flash-lite,v2,1.0,I think we should talk about the giant monkey in the room.,ok,,2026-11-29T20:40:09+00:00
+805_gemini_03,805,data/cartoons/805.jpg,gemini-3.5-flash-lite,v2,1.0,We are here to talk about the elephant in the room,ok,,2026-11-29T20:40:17+00:00
+805_gemini_04,805,data/cartoons/805.jpg,gemini-3.5-flash-lite,v2,1.0,I think he’s finally ready to address the elephant in the room.,ok,,2026-11-29T20:40:24+00:00
+805_gemini_05,805,data/cartoons/805.jpg,gemini-3.5-flash-lite,v2,1.0,I think the elephant in the room is getting a bit defensive.,ok,,2026-11-29T20:40:31+00:00
+805_gemini_06,805,data/cartoons/805.jpg,gemini-3.5-flash-lite,v2,1.0,I think we need to talk about the elephant in the room.,ok,,2026-11-29T20:40:39+00:00
+838_gemini_00,838,data/cartoons/838.jpg,gemini-3.5-flash-lite,v2,1.0,And then the villagers came with pitchforks and torches!,ok,,2026-11-29T20:40:47+00:00
+838_gemini_01,838,data/cartoons/838.jpg,gemini-3.5-flash-lite,v2,1.0,I've heard enough about the fire-breathing monster from the third cave.,ok,,2026-11-29T20:40:55+00:00
+838_gemini_02,838,data/cartoons/838.jpg,gemini-3.5-flash-lite,v2,1.0,"And then the human whispered, ""I don't think they're coming back.""",ok,,2026-11-29T20:41:02+00:00
+838_gemini_03,838,data/cartoons/838.jpg,gemini-3.5-flash-lite,v2,1.0,"And then the knight opened his visor, and inside was... another knight!",ok,,2026-11-29T20:41:09+00:00
+838_gemini_04,838,data/cartoons/838.jpg,gemini-3.5-flash-lite,v2,1.0,"And then the human said, Wait, I have a family!",ok,,2026-11-29T20:41:16+00:00
+838_gemini_05,838,data/cartoons/838.jpg,gemini-3.5-flash-lite,v2,1.0,"and then she said, ""i don't date guys who burn down villages.""",ok,,2026-11-29T20:41:24+00:00
+838_gemini_06,838,data/cartoons/838.jpg,gemini-3.5-flash-lite,v2,1.0,And then the humans came down the mountain.,ok,,2026-11-29T20:41:31+00:00
+838_gemini_07,838,data/cartoons/838.jpg,gemini-3.5-flash-lite,v2,1.0,And then the humans opened the door and ran out into the street screaming,ok,,2026-11-29T20:41:38+00:00
+867_gemini_00,867,data/cartoons/867.jpg,gemini-3.5-flash-lite,v2,1.0,"It really helps to dress for the job you want, not the job you have",ok,,2026-11-29T20:41:45+00:00
+867_gemini_01,867,data/cartoons/867.jpg,gemini-3.5-flash-lite,v2,1.0,It was either this or a leafaf.,ok,,2026-11-29T20:41:52+00:00
+867_gemini_02,867,data/cartoons/867.jpg,gemini-3.5-flash-lite,v2,1.0,Casual Friday was a mistake.,ok,,2026-11-29T20:42:00+00:00
+867_gemini_03,867,data/cartoons/867.jpg,gemini-3.5-flash-lite,v2,1.0,I forgot it was casual Friday,ok,,2026-11-29T20:42:07+00:00
+867_gemini_04,867,data/cartoons/867.jpg,gemini-3.5-flash-lite,v2,1.0,"I know, I feel trapped too",ok,,2026-11-29T20:42:13+00:00
+867_gemini_05,867,data/cartoons/867.jpg,gemini-3.5-flash-lite,v2,1.0,Going corporate was your idea.,ok,,2026-11-29T20:42:21+00:00
+867_gemini_06,867,data/cartoons/867.jpg,gemini-3.5-flash-lite,v2,1.0,Casual Friday,ok,,2026-11-29T20:42:28+00:00
+870_gemini_00,870,data/cartoons/870.jpg,gemini-3.5-flash-lite,v2,1.0,i thought we agreed on a college fund,ok,,2026-11-29T20:42:37+00:00
+870_gemini_01,870,data/cartoons/870.jpg,gemini-3.5-flash-lite,v2,1.0,We thought it was best to just rip the band-aid off.,ok,,2026-11-29T20:42:44+00:00
+870_gemini_02,870,data/cartoons/870.jpg,gemini-3.5-flash-lite,v2,1.0,"I thought we were having a baby, not starting a hedge fund.",ok,,2026-11-29T20:42:51+00:00
+870_gemini_03,870,data/cartoons/870.jpg,gemini-3.5-flash-lite,v2,1.0,We thought it would prepare him for college.,ok,,2026-11-29T20:42:59+00:00
+870_gemini_04,870,data/cartoons/870.jpg,gemini-3.5-flash-lite,v2,1.0,We are saving for college.,ok,,2026-11-29T20:43:06+00:00
+870_gemini_05,870,data/cartoons/870.jpg,gemini-3.5-flash-lite,v2,1.0,"If we can not afford a second child, we should definitely look into getting a smaller mobile.",ok,,2026-11-29T20:43:13+00:00
+870_gemini_06,870,data/cartoons/870.jpg,gemini-3.5-flash-lite,v2,1.0,I think we should set realistic expectations for the baby shower.,ok,,2026-11-29T20:43:21+00:00
+870_gemini_07,870,data/cartoons/870.jpg,gemini-3.5-flash-lite,v2,1.0,We had to scale back after the first semester of daycare.,ok,,2026-11-29T20:43:28+00:00
+876_gemini_00,876,data/cartoons/876.jpg,gemini-3.5-flash-lite,v2,1.0,"Frankly, I think it's a bit derivative of Michelangelo.",ok,,2026-11-29T20:43:35+00:00
+876_gemini_01,876,data/cartoons/876.jpg,gemini-3.5-flash-lite,v2,1.0,I think he's painting the Sistine Cheese.,ok,,2026-11-29T20:43:43+00:00
+876_gemini_02,876,data/cartoons/876.jpg,gemini-3.5-flash-lite,v2,1.0,The good news is that we've finally proved that rats possess artistic genius.,ok,,2026-11-29T20:43:50+00:00
+876_gemini_03,876,data/cartoons/876.jpg,gemini-3.5-flash-lite,v2,1.0,I don't think he's dead; I think he's painting the ceiling.,ok,,2026-11-29T20:43:58+00:00
+876_gemini_04,876,data/cartoons/876.jpg,gemini-3.5-flash-lite,v2,1.0,I think he's painting the ceiling.,ok,,2026-11-29T20:44:05+00:00
+876_gemini_05,876,data/cartoons/876.jpg,gemini-3.5-flash-lite,v2,1.0,it seems he painted the ceiling of his cage,ok,,2026-11-29T20:44:12+00:00
+528_gemini_02,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,,,Weve decided to flatten the management structure.,rejected,typo ('Weve'),2026-11-29T23:58:48+00:00
+709_gemini_03,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,,,I think I'll take the stairs.,rejected,duplicate of another AI caption for this cartoon,2026-11-29T23:58:48+00:00
+709_gemini_05,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,,,I think I'll take the stairs.,rejected,duplicate of another AI caption for this cartoon,2026-11-29T23:58:48+00:00
+710_gemini_03,710,data/cartoons/710.jpg,gemini-3.5-flash-lite,,,"anyway, here's wonderwall",rejected,duplicate of another AI caption for this cartoon,2026-11-29T23:58:48+00:00
+731_gemini_05,731,data/cartoons/731.jpg,gemini-3.5-flash-lite,,,Let's unpack that.,rejected,duplicate of another AI caption for this cartoon,2026-11-29T23:58:48+00:00
+528_gemini_02,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v2,1.0,Let's implement a strict seating arrangement to keep everyone six feet apart.,ok,,2026-11-30T00:00:06+00:00
+709_gemini_03,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,v2,1.0,Let's take the stairs.,ok,,2026-11-30T00:00:16+00:00
+709_gemini_05,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,v2,1.0,I think I'll take the stairs,ok,,2026-11-30T00:00:23+00:00
+710_gemini_03,710,data/cartoons/710.jpg,gemini-3.5-flash-lite,v2,1.0,"Anyway, here is Wonderwall.",ok,,2026-11-30T00:00:31+00:00
+731_gemini_05,731,data/cartoons/731.jpg,gemini-3.5-flash-lite,v2,1.0,Sometimes you just need to dig deep.,ok,,2026-11-30T00:00:39+00:00
+709_gemini_05,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,,,I think I'll take the stairs,rejected,duplicate of another AI caption for this cartoon,2026-11-30T00:03:22+00:00
+709_gemini_05,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,v2,1.0,I'll take the stairs.,ok,,2026-11-30T00:03:58+00:00
+709_gemini_06,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,,,I'll take the stairs.,rejected,duplicate of another AI caption for this cartoon,2026-11-30T00:04:10+00:00
+709_gemini_06,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,v2,1.0,Let's take the stairs.,ok,,2026-11-30T00:05:10+00:00
+709_gemini_06,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,,,Let's take the stairs.,rejected,duplicate of another AI caption for this cartoon,2026-11-30T00:05:19+00:00
+709_gemini_06,709,data/cartoons/709.jpg,gemini-3.5-flash-lite,v2,1.0,I'm gonna take the stairs.,ok,,2026-11-30T00:05:24+00:00

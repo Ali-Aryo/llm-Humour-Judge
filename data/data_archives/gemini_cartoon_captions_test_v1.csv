@@ -1,0 +1,16 @@
+job_id,contest,image_path,model,prompt_version,temperature,caption,status,error,timestamp
+522_gemini_00,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v1,0.9,"So, Jeeves, when does the lightning strike?",ok,,2026-11-29T20:12:36+00:00
+522_gemini_01,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v1,0.9,"It’s a bit dry, doctor, but I suppose he'll moisten up once we add the lightning.",ok,,2026-11-29T20:12:43+00:00
+522_gemini_02,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v1,0.9,"I was hoping for a butler, but this will have to do.",ok,,2026-11-29T20:12:50+00:00
+522_gemini_03,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v1,0.9,"He's not much of a conversationalist, but he *does* know how to hold a room together.",ok,,2026-11-29T20:12:57+00:00
+522_gemini_04,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v1,0.9,"It’s good, but are you sure the butler didn't take the top off?",ok,,2026-11-29T20:13:04+00:00
+522_gemini_05,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v1,0.9,"Good news, Dr. Frankenstein—your caterer has arrived.",ok,,2026-11-29T20:13:11+00:00
+522_gemini_06,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v1,0.9,Do you happen to have any guests who aren’t made of spare parts?,ok,,2026-11-29T20:13:18+00:00
+522_gemini_07,522,data/cartoons/522.jpg,gemini-3.5-flash-lite,v1,0.9,"He likes his monster rare, but we’re going with medium.",ok,,2026-11-29T20:13:25+00:00
+528_gemini_00,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v1,0.9,First let's all appreciate the perspective.,ok,,2026-11-29T20:13:32+00:00
+528_gemini_01,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v1,0.9,I see we’ve all migrated to the company bowling alley.,ok,,2026-11-29T20:13:39+00:00
+528_gemini_02,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v1,0.9,"It's a perspective issue, actually.",ok,,2026-11-29T20:13:46+00:00
+528_gemini_03,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v1,0.9,I think we’re all in agreement that we need to start thinking outside the box.,ok,,2026-11-29T20:13:52+00:00
+528_gemini_04,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v1,0.9,Let’s get back to the linear perspective.,ok,,2026-11-29T20:13:59+00:00
+528_gemini_05,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v1,0.9,It’s a long-term projection.,ok,,2026-11-29T20:14:14+00:00
+528_gemini_06,528,data/cartoons/528.jpg,gemini-3.5-flash-lite,v1,0.9,Let's start the meeting with a moment of perspective.,ok,,2026-11-29T20:14:20+00:00

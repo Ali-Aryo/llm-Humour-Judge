@@ -1,0 +1,355 @@
+caption_id,contest,image_path,caption,true_source,generator,model,job_id,n_words
+522_g00,522,data/cartoons/522.jpg,He said he only wanted an appetizer.,ai,gemini,gemini-3.5-flash-lite,522_gemini_00,7
+522_g01,522,data/cartoons/522.jpg,"Well, Frankenstein, it looks like your table is ready.",ai,gemini,gemini-3.5-flash-lite,522_gemini_01,9
+522_g02,522,data/cartoons/522.jpg,"Now, Mr. Grote, I believe your party of four has arrived?",ai,gemini,gemini-3.5-flash-lite,522_gemini_02,11
+522_g03,522,data/cartoons/522.jpg,"I told him medium rare, Igor.",ai,gemini,gemini-3.5-flash-lite,522_gemini_03,6
+522_g04,522,data/cartoons/522.jpg,"I still prefer my old one, but he is a good listener.",ai,gemini,gemini-3.5-flash-lite,522_gemini_04,12
+522_g05,522,data/cartoons/522.jpg,He prefers his monsters room temperature.,ai,gemini,gemini-3.5-flash-lite,522_gemini_05,6
+522_g06,522,data/cartoons/522.jpg,"He is asking for an extra seat, just to be safe.",ai,gemini,gemini-3.5-flash-lite,522_gemini_06,11
+522_g07,522,data/cartoons/522.jpg,"Yes, Igor, but can we get him to make a dry martini?",ai,gemini,gemini-3.5-flash-lite,522_gemini_07,12
+522_q00,522,data/cartoons/522.jpg,Specializing in rises from the dead since 1895!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,522_qwen_00,8
+522_q01,522,data/cartoons/522.jpg,Quitting smoking? I'd rather go straight to the electric chair!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,522_qwen_01,10
+522_q02,522,data/cartoons/522.jpg,When you're trying to impress your first-ever customer.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,522_qwen_02,8
+522_q03,522,data/cartoons/522.jpg,When science turns your spa day into a medical emergency!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,522_qwen_03,10
+522_q04,522,data/cartoons/522.jpg,Scientists: Precision in testing every angle of hypnosis!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,522_qwen_04,8
+522_q05,522,data/cartoons/522.jpg,When you're Prometheus... and God is tired.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,522_qwen_05,7
+522_q06,522,data/cartoons/522.jpg,"When the scientists say ""One more try, like a charm.""",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,522_qwen_06,10
+528_g00,528,data/cartoons/528.jpg,"Frankly, Henderson, this distance is still not far enough.",ai,gemini,gemini-3.5-flash-lite,528_gemini_00,9
+528_g01,528,data/cartoons/528.jpg,"Due to budget cuts, the conference table is now a bowling lane.",ai,gemini,gemini-3.5-flash-lite,528_gemini_01,12
+528_g02,528,data/cartoons/528.jpg,Let's implement a strict seating arrangement to keep everyone six feet apart.,ai,gemini,gemini-3.5-flash-lite,528_gemini_02,12
+528_g03,528,data/cartoons/528.jpg,I think we can finally say that the perspective training is paying off.,ai,gemini,gemini-3.5-flash-lite,528_gemini_03,13
+528_g04,528,data/cartoons/528.jpg,I call this meeting to order because I am literally the only one in the room,ai,gemini,gemini-3.5-flash-lite,528_gemini_04,16
+528_g05,528,data/cartoons/528.jpg,"Next, we'll implement a flexible seating chart.",ai,gemini,gemini-3.5-flash-lite,528_gemini_05,7
+528_g06,528,data/cartoons/528.jpg,And that is why we are cutting the budget for linear perspective.,ai,gemini,gemini-3.5-flash-lite,528_gemini_06,12
+528_q00,528,data/cartoons/528.jpg,When the remote control turns into a rollercoaster.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,528_qwen_00,8
+528_q01,528,data/cartoons/528.jpg,When the meeting agenda finally hits the floor.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,528_qwen_01,8
+528_q02,528,data/cartoons/528.jpg,"When your presentation plan goes sideways: ""Who said multitasking was a good thing?""",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,528_qwen_02,13
+528_q03,528,data/cartoons/528.jpg,Switched from PowerPoint to Presentiment.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,528_qwen_03,5
+528_q04,528,data/cartoons/528.jpg,"Attention, orderlies: your services are not required today.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,528_qwen_04,8
+528_q05,528,data/cartoons/528.jpg,Hit the 'no shows' button when you notice I'm not sitting in my spot.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,528_qwen_05,14
+528_q06,528,data/cartoons/528.jpg,"When you finally understand PowerPoint, but you're never invited again.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,528_qwen_06,10
+528_q07,528,data/cartoons/528.jpg,"When presentations turn the spotlight to you, even the audience improves in class.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,528_qwen_07,13
+568_g00,568,data/cartoons/568.jpg,I knew we shouldn't have done the cement mixer's party.,ai,gemini,gemini-3.5-flash-lite,568_gemini_00,10
+568_g01,568,data/cartoons/568.jpg,I told them it was a concrete mixer.,ai,gemini,gemini-3.5-flash-lite,568_gemini_01,8
+568_g02,568,data/cartoons/568.jpg,So glad you could drop by.,ai,gemini,gemini-3.5-flash-lite,568_gemini_02,6
+568_g03,568,data/cartoons/568.jpg,They just love pouring their emotions into their art.,ai,gemini,gemini-3.5-flash-lite,568_gemini_03,9
+568_g04,568,data/cartoons/568.jpg,It's so wonderful you two finally planted roots,ai,gemini,gemini-3.5-flash-lite,568_gemini_04,8
+568_g05,568,data/cartoons/568.jpg,"I'm so glad you could make it, I wasn't sure if you guys were planted.",ai,gemini,gemini-3.5-flash-lite,568_gemini_05,15
+568_g06,568,data/cartoons/568.jpg,Cementing our relationship was surprisingly easy.,ai,gemini,gemini-3.5-flash-lite,568_gemini_06,6
+568_q00,568,data/cartoons/568.jpg,Who needs bar stools when you've got buckets?,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,568_qwen_00,8
+568_q01,568,data/cartoons/568.jpg,Switched at birth... or maybe just a naughty dress-up day?,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,568_qwen_01,10
+568_q02,568,data/cartoons/568.jpg,Meet the new recruits... they drank the wine and fell for it!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,568_qwen_02,12
+568_q03,568,data/cartoons/568.jpg,When you're trying to make conversation and your surround yourself with fabulous people but end up in the separates section.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,568_qwen_03,20
+568_q04,568,data/cartoons/568.jpg,When you're at a cocktail party and your dad remembers he sold the alcohol.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,568_qwen_04,14
+568_q05,568,data/cartoons/568.jpg,When the coast guard joins your networking event...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,568_qwen_05,8
+568_q06,568,data/cartoons/568.jpg,When they forget to bring the happy hour... WiFi only?,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,568_qwen_06,10
+583_g00,583,data/cartoons/583.jpg,"I know it was a casual friday, but Gary took it too far.",ai,gemini,gemini-3.5-flash-lite,583_gemini_00,13
+583_g01,583,data/cartoons/583.jpg,I think the new HR policy is a bit much.,ai,gemini,gemini-3.5-flash-lite,583_gemini_01,10
+583_g02,583,data/cartoons/583.jpg,I still think it was a bold alternative to the wellness room.,ai,gemini,gemini-3.5-flash-lite,583_gemini_02,12
+583_g03,583,data/cartoons/583.jpg,It was either the stocks or another meeting with HR.,ai,gemini,gemini-3.5-flash-lite,583_gemini_03,10
+583_g04,583,data/cartoons/583.jpg,"I know, but HR says it's better for morale than termination.",ai,gemini,gemini-3.5-flash-lite,583_gemini_04,11
+583_g05,583,data/cartoons/583.jpg,He's still dealing with the consequences of that quarter-life crisis.,ai,gemini,gemini-3.5-flash-lite,583_gemini_05,10
+583_g06,583,data/cartoons/583.jpg,New HR policy for Friday afternoons.,ai,gemini,gemini-3.5-flash-lite,583_gemini_06,6
+583_g07,583,data/cartoons/583.jpg,"I know, but HR says it's better than laying people off.",ai,gemini,gemini-3.5-flash-lite,583_gemini_07,11
+583_q00,583,data/cartoons/583.jpg,"Got the time, boss? I'm waiting for my appointment... with the plant!",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,583_qwen_00,12
+583_q01,583,data/cartoons/583.jpg,When you realize your office isn't actually on the other side of the door.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,583_qwen_01,14
+583_q02,583,data/cartoons/583.jpg,When the only way to stop awkward office greetings is to block them with a board.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,583_qwen_02,16
+583_q03,583,data/cartoons/583.jpg,Office diversity: Don't even ask for a UBER CODE,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,583_qwen_03,9
+583_q04,583,data/cartoons/583.jpg,When your boss gets as excited about the office bulletin board as everyone else...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,583_qwen_04,14
+583_q05,583,data/cartoons/583.jpg,Building your career one door down at a time.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,583_qwen_05,9
+583_q06,583,data/cartoons/583.jpg,Departures Overdue: The Wait for the Elevator Never Ends,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,583_qwen_06,9
+587_g00,587,data/cartoons/587.jpg,I think the one on the left really captures the existential dread of headlights.,ai,gemini,gemini-3.5-flash-lite,587_gemini_00,14
+587_g01,587,data/cartoons/587.jpg,It speaks to me of our culture's endless fascination with headlights.,ai,gemini,gemini-3.5-flash-lite,587_gemini_01,11
+587_g02,587,data/cartoons/587.jpg,It captures our struggle with existential dread so well,ai,gemini,gemini-3.5-flash-lite,587_gemini_02,9
+587_g03,587,data/cartoons/587.jpg,"Personally, I find the blue period much more powerful.",ai,gemini,gemini-3.5-flash-lite,587_gemini_03,9
+587_g04,587,data/cartoons/587.jpg,They really captured the movement in this one.,ai,gemini,gemini-3.5-flash-lite,587_gemini_04,8
+587_g05,587,data/cartoons/587.jpg,"I don't know much about art, but I know what blinds me.",ai,gemini,gemini-3.5-flash-lite,587_gemini_05,12
+587_g06,587,data/cartoons/587.jpg,It really captures the existential dread of the commute.,ai,gemini,gemini-3.5-flash-lite,587_gemini_06,9
+587_q00,587,data/cartoons/587.jpg,When a museum wants to make sure their deer aren't confused about the rules.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,587_qwen_00,14
+587_q01,587,data/cartoons/587.jpg,"When deers learn about ""deer crossing"" signs...",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,587_qwen_01,7
+587_q02,587,data/cartoons/587.jpg,When you learn it's not just deer crossing these roads...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,587_qwen_02,10
+587_q03,587,data/cartoons/587.jpg,When you realize it's deer season and all the signs are... deers.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,587_qwen_03,12
+587_q04,587,data/cartoons/587.jpg,When museums start warning visitors about animals drifting in...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,587_qwen_04,9
+587_q05,587,data/cartoons/587.jpg,When the wall of fame starts to look like a billboard for road signs.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,587_qwen_05,14
+587_q06,587,data/cartoons/587.jpg,"When you realize you've surrounded yourself with too much ""deer consciousness.""",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,587_qwen_06,11
+587_q07,587,data/cartoons/587.jpg,When the deer arena turns into the Art Institute...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,587_qwen_07,9
+616_g00,616,data/cartoons/616.jpg,"I don't care if he's your ventriloquist dummy, Henderson, he still needs to do his TPS reports.",ai,gemini,gemini-3.5-flash-lite,616_gemini_00,17
+616_g01,616,data/cartoons/616.jpg,Mr. Henderson has been doing this every time he wants a raise.,ai,gemini,gemini-3.5-flash-lite,616_gemini_01,12
+616_g02,616,data/cartoons/616.jpg,I think Jenkins needs to speak for himself.,ai,gemini,gemini-3.5-flash-lite,616_gemini_02,8
+616_g03,616,data/cartoons/616.jpg,I'm promoting the dummy who holds me.,ai,gemini,gemini-3.5-flash-lite,616_gemini_03,7
+616_g04,616,data/cartoons/616.jpg,He is taking over my job responsibilities one arm at a time.,ai,gemini,gemini-3.5-flash-lite,616_gemini_04,12
+616_g05,616,data/cartoons/616.jpg,My associate has a few questions about your proposal.,ai,gemini,gemini-3.5-flash-lite,616_gemini_05,9
+616_g06,616,data/cartoons/616.jpg,My puppet wants a word about your performance review,ai,gemini,gemini-3.5-flash-lite,616_gemini_06,9
+616_q00,616,data/cartoons/616.jpg,When you're trying to read an email and someone decides it's a good time to remind you they exist.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,616_qwen_00,19
+616_q01,616,data/cartoons/616.jpg,"When work gets the better of you, and you're left holding the baby.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,616_qwen_01,13
+616_q02,616,data/cartoons/616.jpg,"When you give feedback, make sure it fits through the door!",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,616_qwen_02,11
+616_q03,616,data/cartoons/616.jpg,"When the boss asks what you're doing, and you wish he were much smaller.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,616_qwen_03,14
+616_q04,616,data/cartoons/616.jpg,When you realize why the boss is always out of control.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,616_qwen_04,11
+616_q05,616,data/cartoons/616.jpg,Un Horsepower Genuino,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,616_qwen_05,3
+651_g00,651,data/cartoons/651.jpg,I'm going to need you to lose a few pounds.,ai,gemini,gemini-3.5-flash-lite,651_gemini_00,10
+651_g01,651,data/cartoons/651.jpg,Have you tried turning off and on again?,ai,gemini,gemini-3.5-flash-lite,651_gemini_01,8
+651_g02,651,data/cartoons/651.jpg,I understand you are having a hug issue.,ai,gemini,gemini-3.5-flash-lite,651_gemini_02,8
+651_g03,651,data/cartoons/651.jpg,"So, when did you first start feeling like you were being hugged to death?",ai,gemini,gemini-3.5-flash-lite,651_gemini_03,14
+651_g04,651,data/cartoons/651.jpg,It seems you ve been swallowed by your work,ai,gemini,gemini-3.5-flash-lite,651_gemini_04,9
+651_g05,651,data/cartoons/651.jpg,I'm going to put you on a heavier blanket.,ai,gemini,gemini-3.5-flash-lite,651_gemini_05,9
+651_q00,651,data/cartoons/651.jpg,When your doctor finally learns to hold his own weight!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,651_qwen_00,10
+651_q01,651,data/cartoons/651.jpg,When the doctor orders you to cut down on burgers.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,651_qwen_01,10
+651_q02,651,data/cartoons/651.jpg,When a few extra SUDOs don't agree to a diet.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,651_qwen_02,10
+651_q03,651,data/cartoons/651.jpg,"When you finally get your supersized order, you get your doctor's advice, too.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,651_qwen_03,13
+651_q04,651,data/cartoons/651.jpg,When a patient brings the DHL!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,651_qwen_04,6
+651_q05,651,data/cartoons/651.jpg,"When the doctor suggests, 'Start eating smaller,' you don't just eat smaller... you forget about nutrition.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,651_qwen_05,16
+684_g00,684,data/cartoons/684.jpg,"Before we begin, who ordered the human?",ai,gemini,gemini-3.5-flash-lite,684_gemini_00,7
+684_g01,684,data/cartoons/684.jpg,"Let us all welcome Gary, who is joining us from Human Resources.",ai,gemini,gemini-3.5-flash-lite,684_gemini_01,12
+684_g02,684,data/cartoons/684.jpg,"Welcome, Carl, our new Chief Diversity Officer.",ai,gemini,gemini-3.5-flash-lite,684_gemini_02,7
+684_g03,684,data/cartoons/684.jpg,"As you can see, Jim is our only regular human, but he has really adapted to the culture here.",ai,gemini,gemini-3.5-flash-lite,684_gemini_03,19
+684_g04,684,data/cartoons/684.jpg,"Before we get to the synergy report, Jenkins from human resources would like to say a few words.",ai,gemini,gemini-3.5-flash-lite,684_gemini_04,18
+684_g05,684,data/cartoons/684.jpg,"Look, I know none of us are from around here, but Gary's suit really is a bit much.",ai,gemini,gemini-3.5-flash-lite,684_gemini_05,18
+684_g06,684,data/cartoons/684.jpg,"I'd like to welcome our newest board member, Gary.",ai,gemini,gemini-3.5-flash-lite,684_gemini_06,9
+684_q00,684,data/cartoons/684.jpg,When your meetings are more interesting than your presentations.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,684_qwen_00,9
+684_q01,684,data/cartoons/684.jpg,"When the kids just can't focus on scales. Actually, they never can.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,684_qwen_01,12
+684_q02,684,data/cartoons/684.jpg,"When I asked 'Why does the dragon play chess?', he said it was for 'Battle of the Chords'.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,684_qwen_02,18
+684_q03,684,data/cartoons/684.jpg,When the piano lessons turn into a monster symphony!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,684_qwen_03,9
+684_q04,684,data/cartoons/684.jpg,When you forget to bring your class in to critique your homeroom teacher.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,684_qwen_04,13
+684_q05,684,data/cartoons/684.jpg,"When dragons barge into a jazz bar, they just sit down and play.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,684_qwen_05,13
+684_q06,684,data/cartoons/684.jpg,When your teacher realizes you've been practicing dragons on the xylophone all morning.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,684_qwen_06,13
+684_q07,684,data/cartoons/684.jpg,"When dragons have too much to talk about, they have a dragon DefaultValue.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,684_qwen_07,13
+703_g00,703,data/cartoons/703.jpg,"Sir, he was here first.",ai,gemini,gemini-3.5-flash-lite,703_gemini_00,5
+703_g01,703,data/cartoons/703.jpg,"I don't care if there's a crocodile in your soup, you're not getting a refund.",ai,gemini,gemini-3.5-flash-lite,703_gemini_01,15
+703_g02,703,data/cartoons/703.jpg,"Look, lady, I don't care if it's his birthday, pets aren't allowed inside.",ai,gemini,gemini-3.5-flash-lite,703_gemini_02,13
+703_g03,703,data/cartoons/703.jpg,"That's what I'm trying to tell you, ma'am - we don't charge extra for the emotional support gator.",ai,gemini,gemini-3.5-flash-lite,703_gemini_03,18
+703_g04,703,data/cartoons/703.jpg,He was just pointing out that they don't allow outside food.,ai,gemini,gemini-3.5-flash-lite,703_gemini_04,11
+703_g05,703,data/cartoons/703.jpg,"I am sorry, but we have a strict no pets policy.",ai,gemini,gemini-3.5-flash-lite,703_gemini_05,11
+703_g06,703,data/cartoons/703.jpg,"I am sorry, madam, but the reptile section is self-seating.",ai,gemini,gemini-3.5-flash-lite,703_gemini_06,10
+703_q00,703,data/cartoons/703.jpg,Your ex-skeleton got a job at the restaurant.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,703_qwen_00,8
+703_q01,703,data/cartoons/703.jpg,"Trying to have a quiet lunch, but looks like the neighborhood monitor lizard decided to join us.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,703_qwen_01,17
+703_q02,703,data/cartoons/703.jpg,Old timers might just keep it in the dino.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,703_qwen_02,9
+703_q03,703,data/cartoons/703.jpg,"When your boss is just trying to order coffee, but the cat's got different ideas.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,703_qwen_03,15
+703_q04,703,data/cartoons/703.jpg,When the waiter asks if everything is okay.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,703_qwen_04,8
+703_q05,703,data/cartoons/703.jpg,When the server asks if your dishes are too big...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,703_qwen_05,10
+703_q06,703,data/cartoons/703.jpg,"borah, I think we have a little attention seeking problem on your plate.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,703_qwen_06,13
+705_g00,705,data/cartoons/705.jpg,"Well, the good news is the decaf wagon is finally gone.",ai,gemini,gemini-3.5-flash-lite,705_gemini_00,11
+705_g01,705,data/cartoons/705.jpg,Looks like some hipsters beat us to the watering hole.,ai,gemini,gemini-3.5-flash-lite,705_gemini_01,10
+705_g02,705,data/cartoons/705.jpg,Looks like the Starbucks wagon got waylaid by Apaches.,ai,gemini,gemini-3.5-flash-lite,705_gemini_02,9
+705_g03,705,data/cartoons/705.jpg,"Look out, Cookie - they found the artisanal roaster.",ai,gemini,gemini-3.5-flash-lite,705_gemini_03,9
+705_g04,705,data/cartoons/705.jpg,"it's still pretty warm, but the crema is ruined.",ai,gemini,gemini-3.5-flash-lite,705_gemini_04,9
+705_g05,705,data/cartoons/705.jpg,I think the wagon train got attacked by hipsters.,ai,gemini,gemini-3.5-flash-lite,705_gemini_05,9
+705_g06,705,data/cartoons/705.jpg,He shot the espresso machine because it didn't have enough foam.,ai,gemini,gemini-3.5-flash-lite,705_gemini_06,11
+705_q00,705,data/cartoons/705.jpg,Lost in translation... or is it?,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,705_qwen_00,6
+705_q01,705,data/cartoons/705.jpg,"East of the sun, west of the moon, lawyers everywhere are out on horseback.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,705_qwen_01,14
+705_q02,705,data/cartoons/705.jpg,Roping in the coffee guy for a ride!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,705_qwen_02,8
+705_q03,705,data/cartoons/705.jpg,Looks like someone's coffee addiction is causing quite the dust storm!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,705_qwen_03,11
+705_q04,705,data/cartoons/705.jpg,When you realize your desert campsite doubles as your compost pile.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,705_qwen_04,11
+705_q05,705,data/cartoons/705.jpg,When you try to make coffee in the desert but forget the water.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,705_qwen_05,13
+709_g00,709,data/cartoons/709.jpg,I'll take the stairs next time,ai,gemini,gemini-3.5-flash-lite,709_gemini_00,6
+709_g01,709,data/cartoons/709.jpg,I think I'll take the stairs.,ai,gemini,gemini-3.5-flash-lite,709_gemini_01,6
+709_g02,709,data/cartoons/709.jpg,I'm taking the stairs today.,ai,gemini,gemini-3.5-flash-lite,709_gemini_02,5
+709_g03,709,data/cartoons/709.jpg,Let's take the stairs.,ai,gemini,gemini-3.5-flash-lite,709_gemini_03,4
+709_g04,709,data/cartoons/709.jpg,I am taking the stairs from now on.,ai,gemini,gemini-3.5-flash-lite,709_gemini_04,8
+709_g05,709,data/cartoons/709.jpg,I'll take the stairs.,ai,gemini,gemini-3.5-flash-lite,709_gemini_05,4
+709_g06,709,data/cartoons/709.jpg,I'm gonna take the stairs.,ai,gemini,gemini-3.5-flash-lite,709_gemini_06,5
+709_q00,709,data/cartoons/709.jpg,When the elevator really does feel like the staff conference room.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,709_qwen_00,11
+709_q01,709,data/cartoons/709.jpg,"When the elevator stops, do zombies just jump out? Or is it just the elderly?",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,709_qwen_01,15
+709_q02,709,data/cartoons/709.jpg,"When the elevator timer reaches 30 seconds, it's showtime.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,709_qwen_02,9
+709_q03,709,data/cartoons/709.jpg,"Was it just a bad day, or a bad decade?",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,709_qwen_03,10
+709_q04,709,data/cartoons/709.jpg,When the elevator's brakes fail and the only exit is...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,709_qwen_04,10
+709_q05,709,data/cartoons/709.jpg,When your lift alarm sounds like a dude just got done explaining his trapeze escape attempt.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,709_qwen_05,16
+709_q06,709,data/cartoons/709.jpg,When you're late for work but still manage to be the most efficient person in the elevator.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,709_qwen_06,17
+710_g00,710,data/cartoons/710.jpg,I've been working on this for ten years and no one's ever thrown a worm.,ai,gemini,gemini-3.5-flash-lite,710_gemini_00,15
+710_g01,710,data/cartoons/710.jpg,"Anyway, here's Wonderwall.",ai,gemini,gemini-3.5-flash-lite,710_gemini_01,3
+710_g02,710,data/cartoons/710.jpg,"Anyway, here's Free Bird",ai,gemini,gemini-3.5-flash-lite,710_gemini_02,4
+710_g03,710,data/cartoons/710.jpg,"Anyway, here is Wonderwall.",ai,gemini,gemini-3.5-flash-lite,710_gemini_03,4
+710_g04,710,data/cartoons/710.jpg,"Anyway, here's Freebird.",ai,gemini,gemini-3.5-flash-lite,710_gemini_04,3
+710_g05,710,data/cartoons/710.jpg,"Anyway, here is Wonderwall, chickadee.",ai,gemini,gemini-3.5-flash-lite,710_gemini_05,5
+710_g06,710,data/cartoons/710.jpg,He says he is doing it for the acoustics,ai,gemini,gemini-3.5-flash-lite,710_gemini_06,9
+710_q00,710,data/cartoons/710.jpg,When you finally find your suit... in a nest.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,710_qwen_00,9
+710_q01,710,data/cartoons/710.jpg,When you realize your nest is too close to the next unbanked turn.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,710_qwen_01,13
+710_q02,710,data/cartoons/710.jpg,When the office keyboard feels a bit too limiting...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,710_qwen_02,9
+710_q03,710,data/cartoons/710.jpg,When you're trying to compose a haiku but your muse is way too high!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,710_qwen_03,14
+710_q04,710,data/cartoons/710.jpg,When you see your business partner Forrester's nest is growing...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,710_qwen_04,10
+710_q05,710,data/cartoons/710.jpg,When you need a covert gig but can't break the contract.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,710_qwen_05,11
+710_q06,710,data/cartoons/710.jpg,"When in doubt, outwit the crowd with a bird's-eye view!",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,710_qwen_06,10
+710_q07,710,data/cartoons/710.jpg,"When you're trying to catch a crime, and there's no crime to be found...",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,710_qwen_07,14
+713_g00,713,data/cartoons/713.jpg,"Well, there's your problem. Someone stuffed a bunch of clowns under the hood.",ai,gemini,gemini-3.5-flash-lite,713_gemini_00,13
+713_g01,713,data/cartoons/713.jpg,Turns out it was just a blown clown.,ai,gemini,gemini-3.5-flash-lite,713_gemini_01,8
+713_g02,713,data/cartoons/713.jpg,"I can fix it, but the back pressure is going to blow all of them into the next county.",ai,gemini,gemini-3.5-flash-lite,713_gemini_02,19
+713_g03,713,data/cartoons/713.jpg,"I found your problem, you have a normal guy under the hood.",ai,gemini,gemini-3.5-flash-lite,713_gemini_03,12
+713_g04,713,data/cartoons/713.jpg,It's the head gasket.,ai,gemini,gemini-3.5-flash-lite,713_gemini_04,4
+713_g05,713,data/cartoons/713.jpg,"I found your problem, it's infested with accountants.",ai,gemini,gemini-3.5-flash-lite,713_gemini_05,8
+713_g06,713,data/cartoons/713.jpg,I found the leak. Too many clowns.,ai,gemini,gemini-3.5-flash-lite,713_gemini_06,7
+713_g07,713,data/cartoons/713.jpg,"It's the head gasket, or possibly twenty-two more clowns.",ai,gemini,gemini-3.5-flash-lite,713_gemini_07,9
+713_q00,713,data/cartoons/713.jpg,"When the clown car breaks down, it's time for some serious ""circus"" maintenance!",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,713_qwen_00,13
+713_q01,713,data/cartoons/713.jpg,When you realize it's the same group of clowns in every horror movie.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,713_qwen_01,13
+713_q02,713,data/cartoons/713.jpg,When your team starts getting eaten by bad waffles.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,713_qwen_02,9
+713_q03,713,data/cartoons/713.jpg,"When Uncle Joe finally gets a drivers license, he decides to be a clown for every trip.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,713_qwen_03,17
+713_q04,713,data/cartoons/713.jpg,"When the clown car overflows, you call a clown doctor?",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,713_qwen_04,10
+713_q05,713,data/cartoons/713.jpg,When your family starts swapping seats mid-driving...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,713_qwen_05,7
+713_q06,713,data/cartoons/713.jpg,When you realize it's 11 o'clock and you still have to get the kids to school.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,713_qwen_06,16
+714_g00,714,data/cartoons/714.jpg,Let us never speak of how this happened.,ai,gemini,gemini-3.5-flash-lite,714_gemini_00,8
+714_g01,714,data/cartoons/714.jpg,"Now, toss it to the apex predator.",ai,gemini,gemini-3.5-flash-lite,714_gemini_01,7
+714_g02,714,data/cartoons/714.jpg,"Play hard, judge harder.",ai,gemini,gemini-3.5-flash-lite,714_gemini_02,4
+714_g03,714,data/cartoons/714.jpg,He thinks he's riding a horse.,ai,gemini,gemini-3.5-flash-lite,714_gemini_03,6
+714_g04,714,data/cartoons/714.jpg,"The cat has chosen chaos, but we still have wine.",ai,gemini,gemini-3.5-flash-lite,714_gemini_04,10
+714_g05,714,data/cartoons/714.jpg,"No, I do not want to play Marco Polo.",ai,gemini,gemini-3.5-flash-lite,714_gemini_05,9
+714_g06,714,data/cartoons/714.jpg,I think he's trying to add a little extra excitement to our game of pool volleyball.,ai,gemini,gemini-3.5-flash-lite,714_gemini_06,16
+714_q00,714,data/cartoons/714.jpg,"Ships of delusion, dreams of a catnap in paradise!",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,714_qwen_00,9
+714_q01,714,data/cartoons/714.jpg,When your cat decides swimming isn't just for canines.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,714_qwen_01,9
+714_q02,714,data/cartoons/714.jpg,When a conversation turns to politics...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,714_qwen_02,6
+714_q03,714,data/cartoons/714.jpg,"When the cat least expects it, he becomes the captain!",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,714_qwen_03,10
+714_q04,714,data/cartoons/714.jpg,When your cat decides swimming isn't just for the fish.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,714_qwen_04,10
+714_q05,714,data/cartoons/714.jpg,When the life preserver starts to look like... the other option!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,714_qwen_05,11
+714_q06,714,data/cartoons/714.jpg,When you're trying to impress your cat and it already has the best spot.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,714_qwen_06,14
+714_q07,714,data/cartoons/714.jpg,When your cat decides swimming parties are overrated.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,714_qwen_07,8
+731_g00,731,data/cartoons/731.jpg,Let's unpack that.,ai,gemini,gemini-3.5-flash-lite,731_gemini_00,3
+731_g01,731,data/cartoons/731.jpg,I sense you are trying to get to the root of the problem.,ai,gemini,gemini-3.5-flash-lite,731_gemini_01,13
+731_g02,731,data/cartoons/731.jpg,"I meant digging deep, but this works too.",ai,gemini,gemini-3.5-flash-lite,731_gemini_02,8
+731_g03,731,data/cartoons/731.jpg,"I don't think ""digging deep"" is going to work.",ai,gemini,gemini-3.5-flash-lite,731_gemini_03,9
+731_g04,731,data/cartoons/731.jpg,When did you first start burying your feelings?,ai,gemini,gemini-3.5-flash-lite,731_gemini_04,8
+731_g05,731,data/cartoons/731.jpg,Sometimes you just need to dig deep.,ai,gemini,gemini-3.5-flash-lite,731_gemini_05,7
+731_g06,731,data/cartoons/731.jpg,I think we've reached bedrock.,ai,gemini,gemini-3.5-flash-lite,731_gemini_06,5
+731_g07,731,data/cartoons/731.jpg,I appreciate that you are really digging deep today.,ai,gemini,gemini-3.5-flash-lite,731_gemini_07,9
+731_q00,731,data/cartoons/731.jpg,"When the therapist asks you to describe your inner demons, don't say 'I'm just a person who's good at cleaning my own demons.'",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,731_qwen_00,23
+731_q01,731,data/cartoons/731.jpg,When your therapist recommends trying metaphorical dig deep.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,731_qwen_01,8
+731_q02,731,data/cartoons/731.jpg,When your therapist suggests you confront your deepest fears... with a rake.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,731_qwen_02,12
+731_q03,731,data/cartoons/731.jpg,"When you realize you're in the same room as your partner, but it's like 1950.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,731_qwen_03,15
+731_q04,731,data/cartoons/731.jpg,Romantic comedies can be tough when you're in a relationship with a mop.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,731_qwen_04,13
+731_q05,731,data/cartoons/731.jpg,When therapy feels more like archaeology.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,731_qwen_05,6
+731_q06,731,data/cartoons/731.jpg,"When your therapist suggests you ""swim in the problem.""",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,731_qwen_06,9
+732_g00,732,data/cartoons/732.jpg,"I can confirm, Your Honor, that this bear right here is indeed the one who sold my client down the river.",ai,gemini,gemini-3.5-flash-lite,732_gemini_00,21
+732_g01,732,data/cartoons/732.jpg,"He's been uncooperative, Your Honor, but he did admit to pulling his own stuffing out.",ai,gemini,gemini-3.5-flash-lite,732_gemini_01,15
+732_g02,732,data/cartoons/732.jpg,"He said he wouldn't tell, but he lacks stuffing.",ai,gemini,gemini-3.5-flash-lite,732_gemini_02,9
+732_g03,732,data/cartoons/732.jpg,"And if the witness refuses to look me in the eye, that is entirely his right.",ai,gemini,gemini-3.5-flash-lite,732_gemini_03,16
+732_g04,732,data/cartoons/732.jpg,He promised he would always protect me.,ai,gemini,gemini-3.5-flash-lite,732_gemini_04,7
+732_q00,732,data/cartoons/732.jpg,When your kid asks if the stuffed bear can testify...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,732_qwen_00,10
+732_q01,732,data/cartoons/732.jpg,When you realize your sibling's testimony is softer than your teddy bear's conclusion.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,732_qwen_01,13
+732_q02,732,data/cartoons/732.jpg,"When you finally get summoned, but they really need to hear your defense in person...",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,732_qwen_02,15
+732_q03,732,data/cartoons/732.jpg,When you're overruled by a 6-inch bear,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,732_qwen_03,7
+732_q04,732,data/cartoons/732.jpg,When you can't find your child but you find your own teddy on trial.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,732_qwen_04,14
+732_q05,732,data/cartoons/732.jpg,"Teddy's got the local law on a long, long leash.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,732_qwen_05,10
+733_g00,733,data/cartoons/733.jpg,"I told you, Gary, we should have dressed down.",ai,gemini,gemini-3.5-flash-lite,733_gemini_00,9
+733_g01,733,data/cartoons/733.jpg,"They're actually a really solid client, we just need to reframe how we pitch the quarterly cull.",ai,gemini,gemini-3.5-flash-lite,733_gemini_01,17
+733_g02,733,data/cartoons/733.jpg,"I hate to say it, Frank, but I think they're unionizing.",ai,gemini,gemini-3.5-flash-lite,733_gemini_02,11
+733_g03,733,data/cartoons/733.jpg,I am not eating any sheep that looks like it's about to ask to speak to my manager.,ai,gemini,gemini-3.5-flash-lite,733_gemini_03,18
+733_g04,733,data/cartoons/733.jpg,I told you we should have worn disguises.,ai,gemini,gemini-3.5-flash-lite,733_gemini_04,8
+733_g05,733,data/cartoons/733.jpg,"Well, technically, we do have a lot of synergy.",ai,gemini,gemini-3.5-flash-lite,733_gemini_05,9
+733_g06,733,data/cartoons/733.jpg,I knew we should have gone into crypto.,ai,gemini,gemini-3.5-flash-lite,733_gemini_06,8
+733_q00,733,data/cartoons/733.jpg,When you realize the 'wall' is mostly sheep.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,733_qwen_00,8
+733_q01,733,data/cartoons/733.jpg,When you realize you've dressed up as the sheep last minute.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,733_qwen_01,11
+733_q02,733,data/cartoons/733.jpg,When the woolly mind really drags you down...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,733_qwen_02,8
+733_q03,733,data/cartoons/733.jpg,Wolfpacks: The new trend in fawn school fashion!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,733_qwen_03,8
+733_q04,733,data/cartoons/733.jpg,"When the sheep get too smart, they can recognize their own faces.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,733_qwen_04,12
+733_q05,733,data/cartoons/733.jpg,"Sheep: ""We've got a new manager, and he's... confidence inspiring.""",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,733_qwen_05,10
+733_q06,733,data/cartoons/733.jpg,When the sheep decide it's time for a makeover...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,733_qwen_06,9
+738_g00,738,data/cartoons/738.jpg,"Don't worry, they'll be right back with the rake.",ai,gemini,gemini-3.5-flash-lite,738_gemini_00,9
+738_g01,738,data/cartoons/738.jpg,"Hey, could you get the neighbor's yard next?",ai,gemini,gemini-3.5-flash-lite,738_gemini_01,8
+738_g02,738,data/cartoons/738.jpg,Mind if I drop these off?,ai,gemini,gemini-3.5-flash-lite,738_gemini_02,6
+738_g03,738,data/cartoons/738.jpg,"I was going to hire you, but I need my whole yard cleared, Gary.",ai,gemini,gemini-3.5-flash-lite,738_gemini_03,14
+738_g04,738,data/cartoons/738.jpg,I told you they had leaf blowers,ai,gemini,gemini-3.5-flash-lite,738_gemini_04,7
+738_g05,738,data/cartoons/738.jpg,Thanks. I missed a few.,ai,gemini,gemini-3.5-flash-lite,738_gemini_05,5
+738_g06,738,data/cartoons/738.jpg,So do we vaporize him or take him to our mothership?,ai,gemini,gemini-3.5-flash-lite,738_gemini_06,11
+738_q00,738,data/cartoons/738.jpg,Commuter's Dream: From the park to infinity and back!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,738_qwen_00,9
+738_q01,738,data/cartoons/738.jpg,When you realize the light at the end of the tunnel is not so bright...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,738_qwen_01,15
+738_q02,738,data/cartoons/738.jpg,"Yo, I've been sweeping for the holidays since Halloween!",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,738_qwen_02,9
+738_q03,738,data/cartoons/738.jpg,Procrastination: When the deadline is your friend.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,738_qwen_03,7
+738_q04,738,data/cartoons/738.jpg,"When you realize your leaf collection isn't just sloppy, it's V.E.Y.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,738_qwen_04,11
+738_q05,738,data/cartoons/738.jpg,"Life's like a garden: sometimes you water it, and sometimes you sweep it.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,738_qwen_05,13
+748_g00,748,data/cartoons/748.jpg,I thought we were opening a seafood restaurant.,ai,gemini,gemini-3.5-flash-lite,748_gemini_00,8
+748_g01,748,data/cartoons/748.jpg,I told you we should have used Jonah as our supplier,ai,gemini,gemini-3.5-flash-lite,748_gemini_01,11
+748_g02,748,data/cartoons/748.jpg,I told you we should have used Jonah as the sous chef.,ai,gemini,gemini-3.5-flash-lite,748_gemini_02,12
+748_g03,748,data/cartoons/748.jpg,I told you we should have used the whalebone kitchen supplier.,ai,gemini,gemini-3.5-flash-lite,748_gemini_03,11
+748_g04,748,data/cartoons/748.jpg,I knew we shouldn't have catered the Jonah family reunion.,ai,gemini,gemini-3.5-flash-lite,748_gemini_04,10
+748_g05,748,data/cartoons/748.jpg,Do you think Jonah left a good review?,ai,gemini,gemini-3.5-flash-lite,748_gemini_05,8
+748_g06,748,data/cartoons/748.jpg,I think we just missed the Jonah special.,ai,gemini,gemini-3.5-flash-lite,748_gemini_06,8
+748_q00,748,data/cartoons/748.jpg,"When one door closes, we'll have plenty of frying pans to fry the smog.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,748_qwen_00,14
+748_q01,748,data/cartoons/748.jpg,When your sous chef suggests a sausage-smoking adventure,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,748_qwen_01,8
+748_q02,748,data/cartoons/748.jpg,Too hot to handle... or maybe just a bit too deep!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,748_qwen_02,11
+748_q03,748,data/cartoons/748.jpg,Scalped by the commitment to culinary excellence.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,748_qwen_03,7
+748_q04,748,data/cartoons/748.jpg,Exploring the kitchen of their dreams...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,748_qwen_04,6
+748_q05,748,data/cartoons/748.jpg,"I found my kitchen sink, but not my kitchen!",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,748_qwen_05,9
+748_q06,748,data/cartoons/748.jpg,Try the new (only 20 degrees underground) Meteorological Stations Special!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,748_qwen_06,10
+748_q07,748,data/cartoons/748.jpg,When you realize the only way out of the kitchen is through the frying pan.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,748_qwen_07,15
+784_g00,784,data/cartoons/784.jpg,My taxidermist assured me he was a professional.,ai,gemini,gemini-3.5-flash-lite,784_gemini_00,8
+784_g01,784,data/cartoons/784.jpg,"Honestly, Gary, I just wanted to tell you how much I enjoy your reading posture.",ai,gemini,gemini-3.5-flash-lite,784_gemini_01,15
+784_g02,784,data/cartoons/784.jpg,"Oh, hello, Roger. I didn't see you slither in.",ai,gemini,gemini-3.5-flash-lite,784_gemini_02,9
+784_g03,784,data/cartoons/784.jpg,"I told you, Gary, we should have mounted the head with the rest of the body attached.",ai,gemini,gemini-3.5-flash-lite,784_gemini_03,17
+784_g04,784,data/cartoons/784.jpg,I thought I told you no nesting.,ai,gemini,gemini-3.5-flash-lite,784_gemini_04,7
+784_g05,784,data/cartoons/784.jpg,I told you we should have mounted him closer to the reading chair,ai,gemini,gemini-3.5-flash-lite,784_gemini_05,13
+784_g06,784,data/cartoons/784.jpg,"Yes, Arthur, I'm sure it's dead.",ai,gemini,gemini-3.5-flash-lite,784_gemini_06,6
+784_q00,784,data/cartoons/784.jpg,When you realize the monster behind you is actually just a fireplace decoration.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,784_qwen_00,13
+784_q01,784,data/cartoons/784.jpg,"When dealing with the extra arms problem, a fairy tale dinner sounds like a good strategy.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,784_qwen_01,16
+784_q02,784,data/cartoons/784.jpg,"When you finally get the all-clear after years of safety precautions, but your fireplace just won't go away.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,784_qwen_02,18
+784_q03,784,data/cartoons/784.jpg,When you finally find a book that won't be swallowed...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,784_qwen_03,10
+784_q04,784,data/cartoons/784.jpg,"When you're too old to play with dinosaurs, but you still feel like you need a Periscope.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,784_qwen_04,17
+784_q05,784,data/cartoons/784.jpg,When the fight breaks out between your hobbies...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,784_qwen_05,8
+805_g00,805,data/cartoons/805.jpg,"He just really, really needs to vent.",ai,gemini,gemini-3.5-flash-lite,805_gemini_00,7
+805_g01,805,data/cartoons/805.jpg,I think the elephant in the room is getting too big to ignore.,ai,gemini,gemini-3.5-flash-lite,805_gemini_01,13
+805_g02,805,data/cartoons/805.jpg,I think we should talk about the giant monkey in the room.,ai,gemini,gemini-3.5-flash-lite,805_gemini_02,12
+805_g03,805,data/cartoons/805.jpg,We are here to talk about the elephant in the room,ai,gemini,gemini-3.5-flash-lite,805_gemini_03,11
+805_g04,805,data/cartoons/805.jpg,I think he's finally ready to address the elephant in the room.,ai,gemini,gemini-3.5-flash-lite,805_gemini_04,12
+805_g05,805,data/cartoons/805.jpg,I think the elephant in the room is getting a bit defensive.,ai,gemini,gemini-3.5-flash-lite,805_gemini_05,12
+805_g06,805,data/cartoons/805.jpg,I think we need to talk about the elephant in the room.,ai,gemini,gemini-3.5-flash-lite,805_gemini_06,12
+805_q00,805,data/cartoons/805.jpg,"When your mental health isn't going as planned, but your therapist still thinks you're a little chicken.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,805_qwen_00,17
+805_q01,805,data/cartoons/805.jpg,When you finally get out of therapy...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,805_qwen_01,7
+805_q02,805,data/cartoons/805.jpg,When the therapy session takes an unexpected turn.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,805_qwen_02,8
+805_q03,805,data/cartoons/805.jpg,When you finally get a chance to talk to your psychologist about those giant feet...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,805_qwen_03,15
+805_q04,805,data/cartoons/805.jpg,When you realize your therapist has a bigger problem than you.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,805_qwen_04,11
+805_q05,805,data/cartoons/805.jpg,When your therapist asks about your biggest fears...,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,805_qwen_05,8
+805_q06,805,data/cartoons/805.jpg,When you realize your therapist is serious about animal treatment.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,805_qwen_06,10
+805_q07,805,data/cartoons/805.jpg,"When you finally confront your fear of spiders, but they're actually half your size.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,805_qwen_07,14
+838_g00,838,data/cartoons/838.jpg,And then the villagers came with pitchforks and torches!,ai,gemini,gemini-3.5-flash-lite,838_gemini_00,9
+838_g01,838,data/cartoons/838.jpg,I've heard enough about the fire-breathing monster from the third cave.,ai,gemini,gemini-3.5-flash-lite,838_gemini_01,11
+838_g02,838,data/cartoons/838.jpg,"And then the human whispered, ""I don't think they're coming back.""",ai,gemini,gemini-3.5-flash-lite,838_gemini_02,11
+838_g03,838,data/cartoons/838.jpg,"And then the knight opened his visor, and inside was... another knight!",ai,gemini,gemini-3.5-flash-lite,838_gemini_03,12
+838_g04,838,data/cartoons/838.jpg,"And then the human said, Wait, I have a family!",ai,gemini,gemini-3.5-flash-lite,838_gemini_04,10
+838_g05,838,data/cartoons/838.jpg,"and then she said, ""i don't date guys who burn down villages.""",ai,gemini,gemini-3.5-flash-lite,838_gemini_05,12
+838_g06,838,data/cartoons/838.jpg,And then the humans came down the mountain.,ai,gemini,gemini-3.5-flash-lite,838_gemini_06,8
+838_g07,838,data/cartoons/838.jpg,And then the humans opened the door and ran out into the street screaming,ai,gemini,gemini-3.5-flash-lite,838_gemini_07,14
+838_q00,838,data/cartoons/838.jpg,(logging joke not included),ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,838_qwen_00,4
+838_q01,838,data/cartoons/838.jpg,"Campfire chat: 'So, how are you holding up?' 'I'm doing great, just missing my friends who can't make it.'",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,838_qwen_01,19
+838_q02,838,data/cartoons/838.jpg,When you realize you've been camping longer than your degree.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,838_qwen_02,10
+838_q03,838,data/cartoons/838.jpg,When dragon trailoring goes wrong.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,838_qwen_03,5
+838_q04,838,data/cartoons/838.jpg,"Indoor/outdoor grillin' dragons: 'No spousal reimbursement? No problem, sweetie!'",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,838_qwen_04,9
+838_q05,838,data/cartoons/838.jpg,When you're actually talking fire and history class is still over an hour away.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,838_qwen_05,14
+838_q06,838,data/cartoons/838.jpg,When you realize your rival is just a fire-breathing version of your 'expectation',ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,838_qwen_06,13
+867_g00,867,data/cartoons/867.jpg,"It really helps to dress for the job you want, not the job you have",ai,gemini,gemini-3.5-flash-lite,867_gemini_00,15
+867_g01,867,data/cartoons/867.jpg,It was either this or a leafaf.,ai,gemini,gemini-3.5-flash-lite,867_gemini_01,7
+867_g02,867,data/cartoons/867.jpg,Casual Friday was a mistake.,ai,gemini,gemini-3.5-flash-lite,867_gemini_02,5
+867_g03,867,data/cartoons/867.jpg,I forgot it was casual Friday,ai,gemini,gemini-3.5-flash-lite,867_gemini_03,6
+867_g04,867,data/cartoons/867.jpg,"I know, I feel trapped too",ai,gemini,gemini-3.5-flash-lite,867_gemini_04,6
+867_g05,867,data/cartoons/867.jpg,Going corporate was your idea.,ai,gemini,gemini-3.5-flash-lite,867_gemini_05,5
+867_g06,867,data/cartoons/867.jpg,Casual Friday,ai,gemini,gemini-3.5-flash-lite,867_gemini_06,2
+867_q00,867,data/cartoons/867.jpg,Whispering tall tales...and wearing suits on it!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,867_qwen_00,7
+867_q01,867,data/cartoons/867.jpg,First tree: 'What do you call a tree that wears a suit?' Second tree: 'A Scandinavically Adaptable Wearer of Ties.',ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,867_qwen_01,20
+867_q02,867,data/cartoons/867.jpg,Failed Big Brother?,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,867_qwen_02,3
+867_q03,867,data/cartoons/867.jpg,When you realize it's déjà vu... you're tree.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,867_qwen_03,8
+867_q04,867,data/cartoons/867.jpg,Living the high life...literally!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,867_qwen_04,4
+867_q05,867,data/cartoons/867.jpg,Planted - Is it actuallySpring yet?,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,867_qwen_05,6
+867_q06,867,data/cartoons/867.jpg,"When you meet your future married tree, you're alogn for each other.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,867_qwen_06,12
+867_q07,867,data/cartoons/867.jpg,When you realize your trees are taller than you are.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,867_qwen_07,10
+870_g00,870,data/cartoons/870.jpg,i thought we agreed on a college fund,ai,gemini,gemini-3.5-flash-lite,870_gemini_00,8
+870_g01,870,data/cartoons/870.jpg,We thought it was best to just rip the band-aid off.,ai,gemini,gemini-3.5-flash-lite,870_gemini_01,11
+870_g02,870,data/cartoons/870.jpg,"I thought we were having a baby, not starting a hedge fund.",ai,gemini,gemini-3.5-flash-lite,870_gemini_02,12
+870_g03,870,data/cartoons/870.jpg,We thought it would prepare him for college.,ai,gemini,gemini-3.5-flash-lite,870_gemini_03,8
+870_g04,870,data/cartoons/870.jpg,We are saving for college.,ai,gemini,gemini-3.5-flash-lite,870_gemini_04,5
+870_g05,870,data/cartoons/870.jpg,"If we can not afford a second child, we should definitely look into getting a smaller mobile.",ai,gemini,gemini-3.5-flash-lite,870_gemini_05,17
+870_g06,870,data/cartoons/870.jpg,I think we should set realistic expectations for the baby shower.,ai,gemini,gemini-3.5-flash-lite,870_gemini_06,11
+870_g07,870,data/cartoons/870.jpg,We had to scale back after the first semester of daycare.,ai,gemini,gemini-3.5-flash-lite,870_gemini_07,11
+870_q00,870,data/cartoons/870.jpg,Praying for a baby that doesn't cost a fortune in pacifiers and bubble baths.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,870_qwen_00,14
+870_q01,870,data/cartoons/870.jpg,"When you're sleeping soundly, but your dreams are bursting with cash!",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,870_qwen_01,11
+870_q02,870,data/cartoons/870.jpg,When you tell your partner 'I don't want to open the crib before I get my ceiling upgrades.',ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,870_qwen_02,18
+870_q03,870,data/cartoons/870.jpg,"When you tell your partner you're tired, but they secretly have money on the line.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,870_qwen_03,15
+870_q04,870,data/cartoons/870.jpg,The dreams we thought would last...crib sterilizers!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,870_qwen_04,7
+870_q05,870,data/cartoons/870.jpg,"When the baby chandelier breaks, it's not just a financial loss; it's a cradle to cradle cycle!",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,870_qwen_05,17
+870_q06,870,data/cartoons/870.jpg,"Crib money, baby, it's raining from the sky!",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,870_qwen_06,8
+876_g00,876,data/cartoons/876.jpg,"Frankly, I think it's a bit derivative of Michelangelo.",ai,gemini,gemini-3.5-flash-lite,876_gemini_00,9
+876_g01,876,data/cartoons/876.jpg,I think he's painting the Sistine Cheese.,ai,gemini,gemini-3.5-flash-lite,876_gemini_01,7
+876_g02,876,data/cartoons/876.jpg,The good news is that we've finally proved that rats possess artistic genius.,ai,gemini,gemini-3.5-flash-lite,876_gemini_02,13
+876_g03,876,data/cartoons/876.jpg,I don't think he's dead; I think he's painting the ceiling.,ai,gemini,gemini-3.5-flash-lite,876_gemini_03,11
+876_g04,876,data/cartoons/876.jpg,I think he's painting the ceiling.,ai,gemini,gemini-3.5-flash-lite,876_gemini_04,6
+876_g05,876,data/cartoons/876.jpg,it seems he painted the ceiling of his cage,ai,gemini,gemini-3.5-flash-lite,876_gemini_05,9
+876_q00,876,data/cartoons/876.jpg,I'm going to need a bigger spaceship.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,876_qwen_00,7
+876_q01,876,data/cartoons/876.jpg,Can't keep a dead mouse out of a typo!,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,876_qwen_01,9
+876_q02,876,data/cartoons/876.jpg,"When the curator mentions 'minuscule mammals,' you know it's the mammalian equivalent of a cosmictooltip.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,876_qwen_02,15
+876_q03,876,data/cartoons/876.jpg,When you realize your taxidermy skills are a bit dated.,ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,876_qwen_03,10
+876_q04,876,data/cartoons/876.jpg,"He always says he wants to do art, but his skeet-shooting range design ideas show he's really into 'murder animals.'",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,876_qwen_04,20
+876_q05,876,data/cartoons/876.jpg,"When I asked for a pet, all they had was this.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,876_qwen_05,11
+876_q06,876,data/cartoons/876.jpg,"When I tell you the mouse escaped, I mean the rat's nest came down.",ai,qwen,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,876_qwen_06,14
