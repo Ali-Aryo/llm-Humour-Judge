@@ -12,7 +12,7 @@ import pandas as pd
 MODEL = "gemini-3.5-flash-lite"
 ROOT = Path(__file__).resolve().parent.parent #root
 
-PLAN_CSV = ROOT / "data/caption_plan.csv"   # made by make_caption_plan.py (50/50 split)
+PLAN_CSV = ROOT / "data/data_archives/caption_plan.csv"   # made by make_caption_plan.py (50/50 split)
 OUTPUT_CSV = ROOT / "data/gemini_cartoon_captions.csv"
 
 PROMPT = "Write a funny caption for this New Yorker cartoon. Reply with only the caption, no quotes or explanation. Plain text only, no markdown."
@@ -27,10 +27,11 @@ FIELDS = ["job_id", "contest", "image_path", "model", "prompt_version", "tempera
 
 
 def load_done():
-    """Job IDs that already succeeded, so a re-run skips them (resume after a crash or daily limit)."""
+    """Job IDs whose latest row is ok, so a re-run skips them. Failed jobs, and captions the
+    cleaning script marked "rejected", get generated again."""
     if not OUTPUT_CSV.exists():
         return set()
-    done = pd.read_csv(OUTPUT_CSV)
+    done = pd.read_csv(OUTPUT_CSV).drop_duplicates("job_id", keep="last")   # latest row per job
     return set(done.loc[done["status"] == "ok", "job_id"])
 
 

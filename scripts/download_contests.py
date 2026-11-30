@@ -1,6 +1,6 @@
 """Download the New Yorker ranking CSVs for the benchmark contests.
 
-Run from the repo root:  python scripts/download_contests.py
+Run from anywhere:  python scripts/download_contests.py
 Writes data/raw/<contest>.csv (one file per contest, all captions + crowd ratings).
 """
 from pathlib import Path
@@ -12,7 +12,8 @@ REPO_ID = "yguooo/newyorker_caption_ranking"
 # The 25 contests Misha sampled (images in data/cartoons/).
 CONTESTS = [522, 528, 568, 583, 587, 616, 651, 684, 703, 705, 709, 710, 713,
             714, 731, 732, 733, 738, 748, 784, 805, 838, 867, 870, 876]
-OUT = Path("data/raw")
+ROOT = Path(__file__).resolve().parent.parent #root
+OUT = ROOT / "data/raw"
 
 
 def main() -> None:

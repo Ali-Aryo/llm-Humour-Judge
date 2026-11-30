@@ -1,9 +1,9 @@
 """Build the cleaned human-caption half of the benchmark.
 
-Input:  data/full_sample_misha.csv  (25 contests x 15 captions: 5 top / 5 middle / 5 bottom)
+Input:  data/data_archives/full_sample_misha.csv  (25 contests x 15 captions: 5 top / 5 middle / 5 bottom)
 Output: data/benchmark_human.csv
 
-Run from the repo root:  python scripts/build_human_set.py
+Run from anywhere:  python scripts/build_human_set.py
 
 Steps
 1. Normalise text (curly quotes, stray unmatched quotes, ellipsis, spacing).
@@ -16,8 +16,9 @@ import re
 
 import pandas as pd
 
-SRC = Path("data/full_sample_misha.csv")
-OUT = Path("data/benchmark_human.csv")
+ROOT = Path(__file__).resolve().parent.parent #root
+SRC = ROOT / "data/data_archives/full_sample_misha.csv"
+OUT = ROOT / "data/benchmark_human.csv"
 MAX_WORDS = 25
 
 # Row index in full_sample_misha.csv -> reason. Reviewed by hand, 2026-11-29.
@@ -61,6 +62,8 @@ def clean(text: str) -> str:
     s = re.sub(r"\s+([,!?.;:])", r"\1", s)      # "Ann ,"  -> "Ann,"
     s = re.sub(r"\s+", " ", s).strip()
     s = re.sub(r"(?<!\.)\.\.$", ".", s)          # "you. ." -> "you.." -> "you." (keeps "...")
+    if len(s) > 1 and s[0] == s[-1] == '"' and s.count('"') == 2:
+        s = s[1:-1]                              # caption wrapped in double quotes
     if s.count('"') % 2:                         # unmatched quote -> drop quotes
         s = s.replace('"', "")
     if len(s) > 1 and s[0] == s[-1] == "'":      # caption wrapped in single quotes
@@ -92,7 +95,7 @@ def main() -> None:
             "not_funny", "n_words"]
     keep[cols].to_csv(OUT, index=False)
     dropped[["contest", "level", "caption", "drop_reason"]].to_csv(
-        OUT.with_name("benchmark_human_dropped.csv"), index_label="src_row")
+        ROOT / "data/data_archives/benchmark_human_dropped.csv", index_label="src_row")
 
     print(f"Kept {len(keep)} / {len(df)}  ->  {OUT}")
     print(keep["tier"].value_counts().to_string())
