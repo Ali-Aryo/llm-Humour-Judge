@@ -4,3 +4,4 @@ google-genai
 python-dotenv
 mlx-vlm; sys_platform == "darwin" and platform_machine == "arm64"   # local model, Apple Silicon only
 requests
+matplotlib
