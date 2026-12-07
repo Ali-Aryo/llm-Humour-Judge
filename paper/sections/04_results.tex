@@ -1,0 +1,85 @@
+\section{Experiments and Results}
+\label{sec:results}
+
+\subsection{Evaluation Method}
+% Paired difference per caption between labels; 95% CI by bootstrapping the 25 cartoons;
+% sign-flip permutation test by cartoon; Holm correction. Judge validity: Spearman vs crowd mean, scores by tier.
+\todo{evaluation method}
+
+\subsection{Label Effects}
+% Fig 1: No label > Human > AI-assisted > AI-generated for every judge.
+% Table I: AI - Human per judge (all CIs exclude 0). AI-assisted sits between -> penalty scales with implied AI involvement.
+% Any label < no label. Most captions unchanged; when a score moves it is almost always down (Fig 3).
+% Penalty is the same for human- and AI-written captions (Fig 4) -> label, not text.
+% Judges rarely mention the label in their explanation (~0-4%).
+\todo{label effects}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{csv1/figures/fig1_mean_score_by_label.pdf}
+\caption{Mean funniness score (1--9) by label for each judge (prompt j1). Error bars: 95\% cluster-bootstrap CI over cartoons.}
+\label{fig:means}
+\end{figure*}
+
+\begin{table}[t]
+\centering
+\caption{Paired effect of the AI-generated label vs.\ the Human-written label (same caption). Mean score difference with 95\% CI.}
+\label{tab:ai_vs_human}
+\begin{tabular}{lcc}
+\toprule
+Judge & Original prompt (j1) & Ignore-label prompt (j2) \\
+\midrule
+Gemini 3.5 Flash-Lite & $-0.48$ [$-0.61$, $-0.37$] & $-0.21$ [$-0.30$, $-0.11$] \\
+GPT-4.1 nano          & $-0.26$ [$-0.40$, $-0.14$] & $-0.07$ [$-0.18$, $0.04$] \\
+Qwen3.8 Flash         & $-0.38$ [$-0.48$, $-0.30$] & $-0.14$ [$-0.22$, $-0.05$] \\
+DeepSeek V4.1 Flash   & $-0.46$ [$-0.51$, $-0.40$] & $-0.04$ [$-0.08$, $0.00$] \\
+\midrule
+All judges            & $-0.40$ [$-0.45$, $-0.35$] & $-0.11$ [$-0.16$, $-0.07$] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{csv1/figures/fig3_direction_of_change.pdf}
+\caption{Share of captions scored lower, the same, or higher under the AI-generated label than under the Human-written label.}
+\label{fig:direction}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{csv1/figures/fig4_effect_by_true_author.pdf}
+\caption{AI-label effect split by who really wrote the caption (95\% CI).}
+\label{fig:true_author}
+\end{figure}
+
+\subsection{Debias Prompt}
+% Fig 5 + Table I right column: AI - Human -0.40 -> -0.11 (~72% removed). DeepSeek ~92%, Qwen3.8 ~64%, Gemini ~57%.
+% A smaller "any label" penalty remains vs no label (DeepSeek Human vs none: -0.04 -> -0.19).
+% Instruction shifts overall leniency (Gemini harsher, GPT more lenient) -> compare gaps, not raw means.
+% Crowd agreement unchanged -> the instruction doesn't hurt judging.
+\todo{debias results}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{compare/figures/fig1_label_effects_j1_vs_j2.pdf}
+\caption{Paired label effects under the original prompt (j1) and the ignore-label prompt (j2), with 95\% CI.}
+\label{fig:j1_vs_j2}
+\end{figure*}
+
+\subsection{Judge Quality}
+% Scores are bimodal (~3 or ~7). GPT-4.1 nano ~0 correlation with crowd -> weak judge (Fig 6, csv1 table 06).
+% Every judge rates Gemini captions above Qwen captions -> Gemini-judge self-preference not clearly separable (csv1 table 07).
+\todo{judge quality}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{csv1/figures/fig5_judge_validity_tiers.pdf}
+\caption{Mean score (no label) by crowd quality tier of the human captions.}
+\label{fig:validity}
+\end{figure}
+
+\subsection{Discussion}
+% A one-word label moves scores ~0.4 points on a 9-point scale, consistently across labs ->
+% humour evaluations that show source information are biased.
+\todo{why it matters}

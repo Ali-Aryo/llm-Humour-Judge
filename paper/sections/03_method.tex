@@ -1,0 +1,28 @@
+\section{Method}
+\label{sec:method}
+
+\subsection{Data}
+% 25 New Yorker cartoons; 15 crowd-rated captions each (5 top / 5 middle / 5 bottom) from \cite{zhang2024humor}, cleaned -> 354 human captions.
+% AI captions matched 1:1 per cartoon, 50/50: Gemini 3.5 Flash-Lite (API) and Qwen2.5-VL 7B (local, MLX), same prompt (v2).
+% Same cleaning rules for both halves; rejected AI captions regenerated (non-English, emoji, markdown, duplicates, >25 words).
+% Why: matched length/topic; crowd ratings give a quality reference.
+\todo{data}
+
+\subsection{Judges}
+% Gemini 3.5 Flash-Lite, GPT-4.1 nano, Qwen3.8 Flash, DeepSeek V4.1 Flash (4 labs, vision-capable, affordable).
+% Temperature 0, independent calls, reasoning off, host pinned. Local Qwen2.5-VL judge dropped (too slow).
+\todo{judges}
+
+\subsection{Label Manipulation}
+% Caption shown as a social media post; only the label line changes. 708 captions x 4 labels = 2,832 jobs per judge, shuffled.
+% Full j1 prompt in Appendix~\ref{app:prompts}.
+\todo{label manipulation}
+
+\subsection{Debias Prompt}
+% j2 = j1 + one instruction to ignore the label, shown in every condition. Same jobs, same settings.
+\todo{debias prompt}
+
+\subsection{Why This Design}
+% Paired (within-caption) design: caption quality cancels out. Several judges from different labs.
+% Crowd ratings let us check the judges actually measure funniness.
+\todo{design rationale}

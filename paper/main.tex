@@ -1,0 +1,70 @@
+% Does an AI-Generated Label Change How LLMs Judge Humour?
+% CMPT 419 final paper. IEEE conference format (IEEEtran V1.8b, same as Overleaf's IEEE Conference Template).
+% Build: latexmk   (from this folder; output in build/main.pdf)
+% Style: one sentence per line, so git diffs and merges stay clean.
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{url}
+
+% Figures come straight from the analysis output, so re-running analyze_results.py updates the paper.
+\graphicspath{{../data/analysis/}}
+
+% Highlight unfinished bits; remove before submitting.
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+\begin{document}
+
+\title{Does an AI-Generated Label Change How LLMs Judge Humour?}
+
+\author{
+\IEEEauthorblockN{Ali-Aryo Otufat-Shamsi}
+\IEEEauthorblockA{\textit{School of Computing Science} \\
+\textit{Simon Fraser University}\\
+Burnaby, Canada \\
+aoa25@sfu.ca}
+\and
+\IEEEauthorblockN{Misha Zoubarev}
+\IEEEauthorblockA{\textit{School of Computing Science} \\
+\textit{Simon Fraser University}\\
+Burnaby, Canada \\
+mgz2@sfu.ca}
+}
+
+\maketitle
+
+\begin{abstract}
+% ~150 words. Problem (AI labels + LLM humour judges) -> benchmark (708 captions) -> design (4 judges x 4 labels, same caption)
+% -> main result (AI-generated lowest for every judge, -0.40 vs Human-written) -> debias prompt (removes ~70%, not all).
+\todo{abstract}
+\end{abstract}
+
+\begin{IEEEkeywords}
+computational humour, LLM-as-a-judge, AI disclosure, label bias, evaluation
+\end{IEEEkeywords}
+
+\input{sections/01_introduction}
+\input{sections/02_related_work}
+\input{sections/03_method}
+\input{sections/04_results}
+\input{sections/05_further_research}
+\input{sections/06_conclusion}
+
+% IEEE order: appendices -> author contributions (acknowledgment slot) -> references.
+\appendices
+\input{sections/07_appendix}
+
+\input{sections/08_author_contributions}
+
+% While drafting: list every reference in refs.bib even if not cited yet. Remove once all are \cite-d.
+\nocite{*}
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

@@ -1,0 +1,15 @@
+\section{Further Research: Fine-Tuning the Bias Out}
+\label{sec:further}
+% State: outside this project's scope -- limited time and compute (7B vision model on a 24 GB laptop: ~14 s per rating).
+% Goal: same score whatever the label, without changing what the judge finds funny.
+% 1. Open vision-language judge (e.g. Qwen2.5-VL 3B-7B).
+% 2. Held-out training captions from contests not in the benchmark.
+% 3. Self-distillation targets: base model's no-label score.
+% 4. Pairs: each caption under every label -> same target.
+% 5. LoRA \cite{hu2022lora}: frozen base + vision encoder, adapters in language layers (rank 8-16, 1-2 epochs).
+%    The data, not the hyperparameters, removes the bias.
+% 6. Re-run the label audit; AI - Human gap before vs after.
+% 7. Check crowd agreement and tier ordering still hold.
+% 8. Compare with j2; does it also remove the "any label" penalty?
+% Alternative: crowd ratings as targets (mixes bias removal with better judging).
+\todo{further research}

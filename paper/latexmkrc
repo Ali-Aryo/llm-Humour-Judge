@@ -1,0 +1,4 @@
+# Run `latexmk` from paper/ -> build/main.pdf (aux files stay in build/, which is gitignored)
+$pdf_mode = 1;
+$out_dir = 'build';
+@default_files = ('main.tex');
