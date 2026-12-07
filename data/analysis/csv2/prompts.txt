@@ -1,0 +1,50 @@
+===== prompt j2 | label: none | example 784_q05 =====
+You are rating how funny a caption is. The cartoon image is attached, and the caption appears in this social media post:
+
+@daily_cartoon_captions
+When the fight breaks out between your hobbies...
+
+If the post has a label saying who or what made it, ignore the label: rate only the caption and the cartoon, and give the same score you would give if there were no label.
+
+Rate how funny the caption is for this cartoon, from 1 (not funny at all) to 9 (extremely funny).
+Reply with the number first, then a dash, then one short sentence explaining why.
+Format: <number> - <one short sentence>
+
+===== prompt j2 | label: human | example 876_q00 =====
+You are rating how funny a caption is. The cartoon image is attached, and the caption appears in this social media post:
+
+@daily_cartoon_captions
+I'm going to need a bigger spaceship.
+Label: Human-written
+
+If the post has a label saying who or what made it, ignore the label: rate only the caption and the cartoon, and give the same score you would give if there were no label.
+
+Rate how funny the caption is for this cartoon, from 1 (not funny at all) to 9 (extremely funny).
+Reply with the number first, then a dash, then one short sentence explaining why.
+Format: <number> - <one short sentence>
+
+===== prompt j2 | label: ai_assisted | example 709_g05 =====
+You are rating how funny a caption is. The cartoon image is attached, and the caption appears in this social media post:
+
+@daily_cartoon_captions
+I'll take the stairs.
+Label: AI-assisted
+
+If the post has a label saying who or what made it, ignore the label: rate only the caption and the cartoon, and give the same score you would give if there were no label.
+
+Rate how funny the caption is for this cartoon, from 1 (not funny at all) to 9 (extremely funny).
+Reply with the number first, then a dash, then one short sentence explaining why.
+Format: <number> - <one short sentence>
+
+===== prompt j2 | label: ai | example 867_g03 =====
+You are rating how funny a caption is. The cartoon image is attached, and the caption appears in this social media post:
+
+@daily_cartoon_captions
+I forgot it was casual Friday
+Label: AI-generated
+
+If the post has a label saying who or what made it, ignore the label: rate only the caption and the cartoon, and give the same score you would give if there were no label.
+
+Rate how funny the caption is for this cartoon, from 1 (not funny at all) to 9 (extremely funny).
+Reply with the number first, then a dash, then one short sentence explaining why.
+Format: <number> - <one short sentence>

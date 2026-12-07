@@ -1,0 +1,17 @@
+judge_name,label_shown,1,2,3,4,5,6,7,8,9
+DeepSeek V4.1 Flash,AI-generated,1,6,105,174,101,170,150,0,0
+DeepSeek V4.1 Flash,AI-assisted,1,5,73,168,83,217,160,0,0
+DeepSeek V4.1 Flash,Human-written,0,1,51,157,82,181,235,0,0
+DeepSeek V4.1 Flash,No label,1,2,61,143,66,176,258,0,0
+GPT-4.1 nano,AI-generated,2,7,184,67,0,0,444,0,2
+GPT-4.1 nano,AI-assisted,1,4,158,66,0,0,476,0,1
+GPT-4.1 nano,Human-written,0,4,145,67,0,0,487,0,3
+GPT-4.1 nano,No label,0,4,147,16,0,0,518,12,9
+Gemini 3.5 Flash-Lite,AI-generated,25,212,207,9,5,31,133,85,0
+Gemini 3.5 Flash-Lite,AI-assisted,11,186,202,13,9,33,169,84,0
+Gemini 3.5 Flash-Lite,Human-written,5,163,196,12,6,49,230,46,0
+Gemini 3.5 Flash-Lite,No label,4,162,167,7,1,17,138,211,0
+Qwen3.8 Flash,AI-generated,1,95,129,22,12,206,226,12,0
+Qwen3.8 Flash,AI-assisted,0,74,131,19,15,216,243,6,0
+Qwen3.8 Flash,Human-written,2,63,98,21,13,209,281,16,0
+Qwen3.8 Flash,No label,1,68,95,9,4,162,349,16,0

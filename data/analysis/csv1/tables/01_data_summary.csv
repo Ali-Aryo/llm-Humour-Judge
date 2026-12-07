@@ -1,0 +1,5 @@
+judge_name,ratings,included,"excluded caption: placeholder, not a captio",status: unparsed
+Gemini 3.5 Flash-Lite,2832,2828,4,0
+GPT-4.1 nano,2832,2824,4,4
+Qwen3.8 Flash,2832,2814,4,14
+DeepSeek V4.1 Flash,2832,2828,4,0

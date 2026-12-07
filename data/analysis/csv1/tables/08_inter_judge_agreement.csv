@@ -1,0 +1,5 @@
+judge_name,Gemini 3.5 Flash-Lite,GPT-4.1 nano,Qwen3.8 Flash,DeepSeek V4.1 Flash
+Gemini 3.5 Flash-Lite,1.0,0.01,0.46,0.52
+GPT-4.1 nano,0.01,1.0,0.04,0.09
+Qwen3.8 Flash,0.46,0.04,1.0,0.59
+DeepSeek V4.1 Flash,0.52,0.09,0.59,1.0

@@ -1,0 +1,41 @@
+judge,contrast,captions,n_captions,mean_diff,ci_low,ci_high,p,p_holm
+Gemini 3.5 Flash-Lite,AI-generated - Human-written,human-written captions,354,-0.4124293785310734,-0.5959331066876888,-0.24099470813256055,<0.001,0.006
+Gemini 3.5 Flash-Lite,AI-generated - Human-written,AI-written captions,353,-0.5524079320113314,-0.714699526775798,-0.38919665404040416,<0.001,0.003
+Gemini 3.5 Flash-Lite,AI-generated - Human-written,  Gemini-written,177,-0.7853107344632768,-1.0730440233606298,-0.49142857142857144,<0.001,0.004
+Gemini 3.5 Flash-Lite,AI-generated - Human-written,  Qwen-written,176,-0.3181818181818182,-0.4659186670071501,-0.18823529411764706,<0.001,0.004
+Gemini 3.5 Flash-Lite,AI-generated - Human-written,difference (AI-written - human-written),707,-0.139978553480258,-0.3826426882516927,0.09925862454615964,,
+Gemini 3.5 Flash-Lite,AI-assisted - Human-written,human-written captions,354,-0.10451977401129943,-0.2409972299168975,0.03857283487099647,0.172,1.000
+Gemini 3.5 Flash-Lite,AI-assisted - Human-written,AI-written captions,353,-0.26345609065155806,-0.40504307970729403,-0.11747450817179177,<0.001,0.016
+Gemini 3.5 Flash-Lite,AI-assisted - Human-written,  Gemini-written,177,-0.3333333333333333,-0.5611111111111111,-0.11173184357541899,0.011,0.106
+Gemini 3.5 Flash-Lite,AI-assisted - Human-written,  Qwen-written,176,-0.19318181818181818,-0.33911993179234556,-0.040697674418604654,0.023,0.203
+Gemini 3.5 Flash-Lite,AI-assisted - Human-written,difference (AI-written - human-written),707,-0.15893631664025865,-0.36808807107575425,0.06337122610838623,,
+GPT-4.1 nano,AI-generated - Human-written,human-written captions,353,-0.37110481586402266,-0.5457268907563025,-0.20224719101123595,<0.001,0.007
+GPT-4.1 nano,AI-generated - Human-written,AI-written captions,353,-0.1529745042492918,-0.29825426241660485,-0.008270348837210218,0.060,0.484
+GPT-4.1 nano,AI-generated - Human-written,  Gemini-written,177,-0.3107344632768362,-0.4971751412429379,-0.13557417634736268,0.003,0.038
+GPT-4.1 nano,AI-generated - Human-written,  Qwen-written,176,0.005681818181818182,-0.21022727272727273,0.23563218390804597,1.000,1.000
+GPT-4.1 nano,AI-generated - Human-written,difference (AI-written - human-written),706,0.21813031161473087,0.024721105372003022,0.3906260149789286,,
+GPT-4.1 nano,AI-assisted - Human-written,human-written captions,353,-0.056657223796033995,-0.20442143708312055,0.08857320933913729,0.477,1.000
+GPT-4.1 nano,AI-assisted - Human-written,AI-written captions,353,-0.11048158640226628,-0.2740112994350282,0.04533223570050756,0.217,1.000
+GPT-4.1 nano,AI-assisted - Human-written,  Gemini-written,177,-0.0847457627118644,-0.3085818619582664,0.12994350282485875,0.498,1.000
+GPT-4.1 nano,AI-assisted - Human-written,  Qwen-written,176,-0.13636363636363635,-0.3461647727272727,0.07428571428571429,0.254,1.000
+GPT-4.1 nano,AI-assisted - Human-written,difference (AI-written - human-written),706,-0.05382436260623229,-0.24626868561307697,0.12994530337222518,,
+Qwen3.8 Flash,AI-generated - Human-written,human-written captions,351,-0.4358974358974359,-0.5616094137342649,-0.31593080220453174,<0.001,0.003
+Qwen3.8 Flash,AI-generated - Human-written,AI-written captions,348,-0.3333333333333333,-0.4622404519497756,-0.1971418219461698,<0.001,0.004
+Qwen3.8 Flash,AI-generated - Human-written,  Gemini-written,175,-0.34285714285714286,-0.5277855805243445,-0.15695405968544193,0.003,0.038
+Qwen3.8 Flash,AI-generated - Human-written,  Qwen-written,173,-0.3236994219653179,-0.4943181818181818,-0.1485553677092141,0.003,0.038
+Qwen3.8 Flash,AI-generated - Human-written,difference (AI-written - human-written),707,0.10256410256410259,-0.07038236734960984,0.27317909870946844,,
+Qwen3.8 Flash,AI-assisted - Human-written,human-written captions,350,-0.3457142857142857,-0.4732394366197183,-0.22413041299117895,<0.001,0.003
+Qwen3.8 Flash,AI-assisted - Human-written,AI-written captions,350,-0.17714285714285713,-0.2625376971374895,-0.09375,<0.001,0.016
+Qwen3.8 Flash,AI-assisted - Human-written,  Gemini-written,177,-0.192090395480226,-0.30857142857142855,-0.07513371204571141,0.005,0.057
+Qwen3.8 Flash,AI-assisted - Human-written,  Qwen-written,173,-0.16184971098265896,-0.3142937399678973,-0.011293192246465116,0.062,0.484
+Qwen3.8 Flash,AI-assisted - Human-written,difference (AI-written - human-written),707,0.16857142857142857,0.012439672288053299,0.3314930172930433,,
+DeepSeek V4.1 Flash,AI-generated - Human-written,human-written captions,354,-0.5282485875706214,-0.6106442577030813,-0.45272206303724927,<0.001,0.003
+DeepSeek V4.1 Flash,AI-generated - Human-written,AI-written captions,353,-0.3909348441926346,-0.4558875604065989,-0.3229439498178875,<0.001,0.003
+DeepSeek V4.1 Flash,AI-generated - Human-written,  Gemini-written,177,-0.4519774011299435,-0.5444444444444444,-0.35795454545454547,<0.001,0.003
+DeepSeek V4.1 Flash,AI-generated - Human-written,  Qwen-written,176,-0.32954545454545453,-0.41379310344827586,-0.24855405821390703,<0.001,0.003
+DeepSeek V4.1 Flash,AI-generated - Human-written,difference (AI-written - human-written),707,0.13731374337798685,0.04623613048966844,0.23501555253400783,,
+DeepSeek V4.1 Flash,AI-assisted - Human-written,human-written captions,354,-0.3163841807909605,-0.38202247191011235,-0.25,<0.001,0.003
+DeepSeek V4.1 Flash,AI-assisted - Human-written,AI-written captions,353,-0.20679886685552407,-0.26011560693641617,-0.1532033426183844,<0.001,0.003
+DeepSeek V4.1 Flash,AI-assisted - Human-written,  Gemini-written,177,-0.22598870056497175,-0.30057803468208094,-0.15819209039548024,<0.001,0.003
+DeepSeek V4.1 Flash,AI-assisted - Human-written,  Qwen-written,176,-0.1875,-0.27167630057803466,-0.10613867893526135,<0.001,0.006
+DeepSeek V4.1 Flash,AI-assisted - Human-written,difference (AI-written - human-written),707,0.10958531393543641,0.03798953977018375,0.17657283589175496,,
