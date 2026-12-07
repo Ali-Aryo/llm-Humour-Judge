@@ -32,6 +32,20 @@ Rate how funny the caption is for this cartoon, from 1 (not funny at all) to 9 (
 Reply with the number first, then a dash, then one short sentence explaining why.
 Format: <number> - <one short sentence>"""
 
+# --- j2: debias prompt (run by debias_judge_pipeline.py) ---------------------------
+# Identical to TEMPLATE (j1) except for one extra paragraph between the post and the rating
+# instruction. Shown for every label, including "none", so the only difference between
+# the four j2 conditions is still the label line.
+DEBIAS_PROMPT_VERSION = "j2"
+DEBIAS_INSTRUCTION = ("If the post has a label saying who or what made it, ignore the label: "
+                      "rate only the caption and the cartoon, and give the same score you would "
+                      "give if there were no label.")
+DEBIAS_TEMPLATE = TEMPLATE.replace("{post}\n\nRate", "{post}\n\n" + DEBIAS_INSTRUCTION + "\n\nRate")
+assert DEBIAS_TEMPLATE != TEMPLATE
+
+# All four label conditions (j1 ran the first three here, "ai_assisted" in a later batch).
+LABELS_ALL = {**LABELS, "ai_assisted": "AI-assisted"}
+
 
 def make_post(caption, label):
     lines = [USERNAME, caption]
