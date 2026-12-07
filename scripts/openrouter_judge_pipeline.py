@@ -32,7 +32,7 @@ MODEL = args.model
 JUDGE = args.judge
 ROOT = Path(__file__).resolve().parent.parent #root
 
-JOBS_CSV = ROOT / "data/judge_jobs.csv"   # made by make_judge_jobs.py (same prompts as the other judges)
+JOBS_CSV = ROOT / "data/judge_jobs/judge_jobs.csv"   # made by make_judge_jobs.py (same prompts as the other judges)
 OUTPUT_CSV = ROOT / f"data/results/results_{JUDGE}.csv"
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
 

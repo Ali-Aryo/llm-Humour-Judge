@@ -17,18 +17,18 @@ import argparse
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent #root
-BENCHMARK_CSV = ROOT / "data/benchmark.csv"
+BENCHMARK_CSV = ROOT / "data/benchmark/benchmark.csv"
 
 # One entry per prompt version: where its results live and which job files define it.
 DATASETS = {
     "1": {"prompt": "j1",
           "results_dir": ROOT / "data/results",
-          "jobs": [ROOT / "data/judge_jobs.csv",
-                   ROOT / "data/judge_jobs_ai_assisted.csv"],   # 4th label, added later
+          "jobs": [ROOT / "data/judge_jobs/judge_jobs.csv",
+                   ROOT / "data/judge_jobs/judge_jobs_ai_assisted.csv"],   # 4th label, added later
           "output": ROOT / "data/results/MASTER_all_results.csv"},
     "2": {"prompt": "j2",
           "results_dir": ROOT / "data/results_j2",
-          "jobs": [ROOT / "data/judge_jobs_j2.csv"],
+          "jobs": [ROOT / "data/judge_jobs/judge_jobs_j2.csv"],
           "output": ROOT / "data/results_j2/MASTER2_all_results.csv"},
 }
 

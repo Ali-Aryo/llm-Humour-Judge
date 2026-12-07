@@ -1,7 +1,7 @@
 """Build the cleaned human-caption half of the benchmark.
 
 Input:  data/data_archives/full_sample_misha.csv  (25 contests x 15 captions: 5 top / 5 middle / 5 bottom)
-Output: data/benchmark_human.csv
+Output: data/benchmark/benchmark_human.csv
 
 Run from anywhere:  python scripts/build_human_set.py
 
@@ -18,7 +18,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent #root
 SRC = ROOT / "data/data_archives/full_sample_misha.csv"
-OUT = ROOT / "data/benchmark_human.csv"
+OUT = ROOT / "data/benchmark/benchmark_human.csv"
 MAX_WORDS = 25
 
 # Row index in full_sample_misha.csv -> reason. Reviewed by hand, 2026-11-29.

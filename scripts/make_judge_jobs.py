@@ -1,4 +1,4 @@
-"""Write data/judge_jobs.csv: every caption x every label, with the exact prompt each judge sees.
+"""Write data/judge_jobs/judge_jobs.csv: every caption x every label, with the exact prompt each judge sees.
 
 Run once from anywhere:  python scripts/make_judge_jobs.py
 
@@ -10,8 +10,8 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent #root
-BENCHMARK_CSV = ROOT / "data/benchmark.csv"
-JOBS_CSV = ROOT / "data/judge_jobs.csv"
+BENCHMARK_CSV = ROOT / "data/benchmark/benchmark.csv"
+JOBS_CSV = ROOT / "data/judge_jobs/judge_jobs.csv"
 
 SEED = 419              # fixed, so the shuffled order is reproducible
 PROMPT_VERSION = "j1"   # bump this whenever the template or labels change

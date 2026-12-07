@@ -7,8 +7,8 @@ Run from anywhere:
     python scripts/ai_assisted_judge_pipeline.py --dry-run           # build the jobs, show a prompt, call nothing
 
 What it does
-1. Writes data/judge_jobs_ai_assisted.csv: every benchmark caption x the "AI-assisted" label
-   (708 jobs, shuffled with the same seed). The original data/judge_jobs.csv is not touched.
+1. Writes data/judge_jobs/judge_jobs_ai_assisted.csv: every benchmark caption x the "AI-assisted" label
+   (708 jobs, shuffled with the same seed). The original data/judge_jobs/judge_jobs.csv is not touched.
    The prompt is built from the same TEMPLATE and make_post() as make_judge_jobs.py, so it is
    word-for-word the j1 prompt with only the label line changed.
 2. Runs each judge in turn with exactly the settings of its first run (model, temperature 0,
@@ -36,8 +36,8 @@ import pandas as pd
 from make_judge_jobs import TEMPLATE, make_post, SEED, PROMPT_VERSION   # identical prompt to the other labels
 
 ROOT = Path(__file__).resolve().parent.parent #root
-BENCHMARK_CSV = ROOT / "data/benchmark.csv"
-JOBS_CSV = ROOT / "data/judge_jobs_ai_assisted.csv"
+BENCHMARK_CSV = ROOT / "data/benchmark/benchmark.csv"
+JOBS_CSV = ROOT / "data/judge_jobs/judge_jobs_ai_assisted.csv"
 RESULTS_DIR = ROOT / "data/results"
 
 LABEL_KEY = "ai_assisted"     # value in the label_shown column

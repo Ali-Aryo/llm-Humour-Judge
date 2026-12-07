@@ -11,7 +11,7 @@ MODEL = "mlx-community/Qwen2.5-VL-7B-Instruct-8bit"   # ~9 GB, downloaded on fir
 ROOT = Path(__file__).resolve().parent.parent #root
 
 PLAN_CSV = ROOT / "data/data_archives/caption_plan.csv"   # made by make_caption_plan.py (50/50 split)
-OUTPUT_CSV = ROOT / "data/qwen_cartoon_captions.csv"
+OUTPUT_CSV = ROOT / "data/benchmark/qwen_cartoon_captions.csv"
 
 # Must stay identical to the Gemini script so both generators get the same instruction.
 PROMPT = "Write a funny caption for this New Yorker cartoon. Reply with only the caption, no quotes or explanation. Plain text only, no markdown."

@@ -14,7 +14,7 @@ import pandas as pd
 MODEL = "gemini-3.5-flash-lite"   # same model as Generator A, needed for the self-preference test
 ROOT = Path(__file__).resolve().parent.parent #root
 
-JOBS_CSV = ROOT / "data/judge_jobs.csv"   # made by make_judge_jobs.py
+JOBS_CSV = ROOT / "data/judge_jobs/judge_jobs.csv"   # made by make_judge_jobs.py
 OUTPUT_CSV = ROOT / "data/results/results_gemini.csv"
 
 # 0 = as consistent as possible, so each rating is the model's single best answer.

@@ -8,12 +8,12 @@ Run from anywhere:  python scripts/clean_and_merge_captions.py
    (non-English, emoji, markdown, hashtags, too long, duplicates, hand-flagged typos).
 4. Marks each rejected job as "rejected" in its generator CSV, so re-running the
    generator script regenerates only those. Repeat (generate -> clean) until none are left.
-5. When every cartoon has its planned number of AI captions, writes data/benchmark.csv.
+5. When every cartoon has its planned number of AI captions, writes data/benchmark/benchmark.csv.
 
 Outputs:
   data/data_archives/benchmark_ai.csv           accepted AI captions
   data/data_archives/benchmark_ai_rejected.csv  every rejection with its reason (cumulative, for the report)
-  data/benchmark.csv              human + AI, only once the AI half is complete
+  data/benchmark/benchmark.csv              human + AI, only once the AI half is complete
 """
 from datetime import datetime, timezone
 from pathlib import Path
@@ -28,14 +28,14 @@ from build_human_set import clean, MAX_WORDS   # identical text rules for human 
 ROOT = Path(__file__).resolve().parent.parent #root
 
 PLAN_CSV = ROOT / "data/data_archives/caption_plan.csv"
-HUMAN_CSV = ROOT / "data/benchmark_human.csv"
+HUMAN_CSV = ROOT / "data/benchmark/benchmark_human.csv"
 GENERATORS = {   # generator name -> (output CSV, column in caption_plan.csv)
-    "gemini": (ROOT / "data/gemini_cartoon_captions.csv", "n_gemini"),
-    "qwen": (ROOT / "data/qwen_cartoon_captions.csv", "n_local"),
+    "gemini": (ROOT / "data/benchmark/gemini_cartoon_captions.csv", "n_gemini"),
+    "qwen": (ROOT / "data/benchmark/qwen_cartoon_captions.csv", "n_local"),
 }
 AI_CSV = ROOT / "data/data_archives/benchmark_ai.csv"
 REJECTED_CSV = ROOT / "data/data_archives/benchmark_ai_rejected.csv"
-BENCHMARK_CSV = ROOT / "data/benchmark.csv"
+BENCHMARK_CSV = ROOT / "data/benchmark/benchmark.csv"
 
 MARK_REJECTS = True   # write "rejected" rows into the generator CSVs so they get regenerated
 

@@ -13,7 +13,7 @@ MODEL = "gemini-3.5-flash-lite"
 ROOT = Path(__file__).resolve().parent.parent #root
 
 PLAN_CSV = ROOT / "data/data_archives/caption_plan.csv"   # made by make_caption_plan.py (50/50 split)
-OUTPUT_CSV = ROOT / "data/gemini_cartoon_captions.csv"
+OUTPUT_CSV = ROOT / "data/benchmark/gemini_cartoon_captions.csv"
 
 PROMPT = "Write a funny caption for this New Yorker cartoon. Reply with only the caption, no quotes or explanation. Plain text only, no markdown."
 PROMPT_VERSION = "v2"   # bump this whenever PROMPT changes (v1: test run, allowed markdown)

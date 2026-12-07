@@ -14,7 +14,7 @@ MODEL = "mlx-community/Qwen2.5-VL-7B-Instruct-8bit"   # same model as Generator 
 JUDGE = "qwen"
 ROOT = Path(__file__).resolve().parent.parent #root
 
-JOBS_CSV = ROOT / "data/judge_jobs.csv"   # made by make_judge_jobs.py
+JOBS_CSV = ROOT / "data/judge_jobs/judge_jobs.csv"   # made by make_judge_jobs.py
 OUTPUT_CSV = ROOT / "data/results/results_qwen.csv"
 
 TEMPERATURE = 0.0   # greedy: the written reply is the model's single most likely answer

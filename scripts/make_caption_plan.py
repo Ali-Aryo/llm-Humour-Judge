@@ -12,7 +12,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent #root
-HUMAN_CSV = ROOT / "data/benchmark_human.csv"
+HUMAN_CSV = ROOT / "data/benchmark/benchmark_human.csv"
 PLAN_CSV = ROOT / "data/data_archives/caption_plan.csv"
 
 human = pd.read_csv(HUMAN_CSV)
