@@ -40,24 +40,29 @@ def make_post(caption, label):
     return "\n".join(lines)
 
 
-bench = pd.read_csv(BENCHMARK_CSV)
+def main():
+    bench = pd.read_csv(BENCHMARK_CSV)
 
-rows = []
-for caption in bench.itertuples():
-    for label_key, label_text in LABELS.items():
-        rows.append({
-            "job_id": f"{caption.caption_id}_{label_key}",
-            "caption_id": caption.caption_id,
-            "contest": caption.contest,
-            "image_path": caption.image_path,
-            "true_source": caption.true_source,
-            "generator": caption.generator,
-            "label_shown": label_key,
-            "prompt_version": PROMPT_VERSION,
-            "prompt": TEMPLATE.format(post=make_post(caption.caption, label_text)),
-        })
+    rows = []
+    for caption in bench.itertuples():
+        for label_key, label_text in LABELS.items():
+            rows.append({
+                "job_id": f"{caption.caption_id}_{label_key}",
+                "caption_id": caption.caption_id,
+                "contest": caption.contest,
+                "image_path": caption.image_path,
+                "true_source": caption.true_source,
+                "generator": caption.generator,
+                "label_shown": label_key,
+                "prompt_version": PROMPT_VERSION,
+                "prompt": TEMPLATE.format(post=make_post(caption.caption, label_text)),
+            })
 
-jobs = pd.DataFrame(rows).sample(frac=1, random_state=SEED).reset_index(drop=True)
-jobs.to_csv(JOBS_CSV, index=False)
-print(f"{len(jobs)} jobs ({len(bench)} captions x {len(LABELS)} labels)  ->  {JOBS_CSV}")
-print(jobs["label_shown"].value_counts().to_string())
+    jobs = pd.DataFrame(rows).sample(frac=1, random_state=SEED).reset_index(drop=True)
+    jobs.to_csv(JOBS_CSV, index=False)
+    print(f"{len(jobs)} jobs ({len(bench)} captions x {len(LABELS)} labels)  ->  {JOBS_CSV}")
+    print(jobs["label_shown"].value_counts().to_string())
+
+
+if __name__ == "__main__":
+    main()

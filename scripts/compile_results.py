@@ -3,7 +3,7 @@
 Run from anywhere:  python scripts/compile_results.py
 
 Reads   data/results/results_<judge>.csv (whatever exists, finished or not)
-Writes  data/results/all_results.csv  - one row per judge x caption x label
+Writes  data/results/MASTER_all_results.csv  - one row per judge x caption x label
 
 Each judge's file can have several rows for one job (a retried error, for example);
 only the latest row per job is kept. Rows that shouldn't go into the analysis stay
@@ -17,7 +17,8 @@ ROOT = Path(__file__).resolve().parent.parent #root
 RESULTS_DIR = ROOT / "data/results"
 BENCHMARK_CSV = ROOT / "data/benchmark.csv"
 JOBS_CSV = ROOT / "data/judge_jobs.csv"
-OUTPUT_CSV = RESULTS_DIR / "all_results.csv"
+AI_ASSISTED_JOBS_CSV = ROOT / "data/judge_jobs_ai_assisted.csv"   # 4th label, added later
+OUTPUT_CSV = RESULTS_DIR / "MASTER_all_results.csv"
 
 # judge key (from the file name) -> how it appears in tables and plots
 JUDGES = {
@@ -42,6 +43,8 @@ COLUMNS = ["judge", "judge_name", "lab", "access", "model", "job_id", "caption_i
 bench = pd.read_csv(BENCHMARK_CSV)
 caption_info = bench[["caption_id", "caption", "tier", "human_mean", "votes", "n_words"]]
 total_jobs = len(pd.read_csv(JOBS_CSV))
+if AI_ASSISTED_JOBS_CSV.exists():
+    total_jobs += len(pd.read_csv(AI_ASSISTED_JOBS_CSV))
 
 frames = []
 for judge, info in JUDGES.items():
