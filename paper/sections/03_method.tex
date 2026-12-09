@@ -1,28 +1,106 @@
 \section{Method}
 \label{sec:method}
+% ===================== HOW TO WRITE THIS SECTION =====================
+% Goal: a reader could rebuild the experiment from this section alone.
+% For every choice, say WHAT you did and WHY (one clause is enough for the why).
+% Past tense, "we". One sentence per line. Numbers beat adjectives ("354 captions", not "many captions").
+% Leave results out: no scores here, those go in Section IV.
+% Delete the template comments once a subsection is written.
+% =====================================================================
 
 \subsection{Data}
-% 25 New Yorker cartoons; 15 crowd-rated captions each (5 top / 5 middle / 5 bottom) from \cite{zhang2024humor}, cleaned -> 354 human captions.
-% AI captions matched 1:1 per cartoon, 50/50: Gemini 3.5 Flash-Lite (API) and Qwen2.5-VL 7B (local, MLX), same prompt (v2).
-% Same cleaning rules for both halves; rejected AI captions regenerated (non-English, emoji, markdown, duplicates, >25 words).
-% Why: matched length/topic; crowd ratings give a quality reference.
-\todo{data}
+% TALKING POINTS (aim: ~2 paragraphs)
+% 1. What you needed: humour that already has human quality ratings, so you can check the judges later.
+For this project we needed a dataset of objectivly human rated humour. The New Yorker Cartoon Caption Contest crowd ratings /cite{zhang2024humor} had what we needed.
+This is a database created from the New Yorker Cartoon Caption Contest. This contest had participants write captions for cartoons. 
+Then readers rated these captions either funny, somewhat funny, or not funny. 
+Each caption got a mean score from 1 to 3 based on all its reviews. From this dataset, we sampled 25 cartoons, and for each cartoon, 
+we took captions with at least 10 or more votes, and we ranked them by their means. 
+We took 5 top-rated captions, 5 middle-rated captions, and 5 bottom-rated captions for each cartoon, leaving us with 25 × 15 = 375 captions for 25 cartoons. 
+We sampled the cartoons evenly by their rating tiers to cover the full quality range of jokes. 
+The 25 cartoons were chosen at random to eliminate any bias on the researchers' end.
+
+Once we had sampled the 25 cartoons with the 375 captions, we ran some data cleaning algorithms. 
+These algorithms dropped 21 human captions for reasons such as typos, truncated text and being greated then 25 words these captions may be too boviouslyt human written
+for when we combined them with the AI generated captions. We also removed content that would likely trigger a guardrail in an LLM.
+We ended with 354 captions after the cleanup: 124 top-rated, 124 middle-rated, and 106 bottom-rated [Appendix~\ref{app:cleaning}].
+
+For the AI-generated captions, we had one AI caption per human caption on the same cartoon (354). 
+We split these captions evenly in half, 177 and 177, between two different LLMs to generate our captions.
+The first model is Gemini 3.5 Flash Light over Google's API and Qwen 2.5-VL Space 7B running locally on our hardware (M5 MacBook Pro 25GB Unified Memory - runnong with MLX).
+Using these tool models exposed us to both American and Chinese models, as well as large and small models (parameters) allowing us to capture different qualities of AI captions, not just one models style. 
+Both models were given the same prompt (Appendix~\ref{app:prompts}) and a temperature of 1.0.
+
+The AI captions underwent the same cleaning algorithms as the regular captions; 18 captions were rejected for containing emojis, non-English text, or just being duplicates. 
+These captions were regenerated to mainain a one-to-one ration of human-written to AI-generated captions. 
+This round of cleaning needed to take place. Otherwise, the future LLM judges would easily be able to identify a caption as AI-generated
+if it contained emojis or markdown-formatted text, regardless of what the caption label was. 
+
+The result was our master dataset of captions before going into the judging pipeline. 
+We had 708 captions, and these caption lengths matched relative to who generated it. 
+The mean length of all the human written captions was 10.1 words, while it was 10.4 words for the AI-generated captions. 
+% Optional: one example cartoon with a human and an AI caption (could be the label-swap figure in the next subsection).
 
 \subsection{Judges}
-% Gemini 3.5 Flash-Lite, GPT-4.1 nano, Qwen3.8 Flash, DeepSeek V4.1 Flash (4 labs, vision-capable, affordable).
-% Temperature 0, independent calls, reasoning off, host pinned. Local Qwen2.5-VL judge dropped (too slow).
-\todo{judges}
+% TALKING POINTS (aim: 1 paragraph + optional small table: judge | lab | access)
+% 1. Four vision-language models from four labs: Gemini 3.5 Flash-Lite (Google), GPT-4.1 nano (OpenAI),
+%    Qwen3.8 Flash (Alibaba), DeepSeek V4.1 Flash (DeepSeek).
+%    WHY: all can see the cartoon image; small/cheap models of the kind used for large-scale evaluation; different labs so
+%    a result isn't one company's quirk.
+For our AI judges, we used four vision-language models from four different frontier labs:
+Gemini 3.5 Flashlight from Google,
+GPT-4.1 Nano from OpenAI,
+Qwen 3.8 Flash from Alibaba,
+DeepSeek V4.1 Flash from DeepSeek.
+We used four different models that were all able to see the cartoon image to get a variety of judges from different model sizes 
+and different labs from both the USA and China. 
+
+The Gemini model was accessed through Google's own API, while the other three were accessed through OpenRouter and their API. 
+The model settings for all the model calls were the same:
+temperature 0,
+1 independent call per rating (no memory between calls),
+max 100 tokens,
+reasoning turned off,
+the service provider pinned for Quinn and DeepSeek.
+These settings were used for consistency throughout all the model calls to get reliable, repeatable, and comparable scores. 
+
+Each model was given the same prompt to rate the social media captions for their respective cartoons with a score from 1 to 9 and one-sentence reasoning. 
+The scores are read from the start of each reply, and unparseable replies were excluded, though this was less than 1 percent per judge.
+
+Note: a local Qwen 2.5-VL 7B judge was started but dropped due to a lack of compute. 
+The judge ran 307 iterations and ratings. 
+However, a full run would have taken upwards of 5 hours and would make our hardware (the MacBook) unusable for development during that time due to overheating. 
+These results are still observable for a small open wave model judge, but as preliminary data.
+
 
 \subsection{Label Manipulation}
-% Caption shown as a social media post; only the label line changes. 708 captions x 4 labels = 2,832 jobs per judge, shuffled.
-% Full j1 prompt in Appendix~\ref{app:prompts}.
+% TALKING POINTS (aim: 1 paragraph + the label-swap figure)
+% 1. Core idea in one sentence: the same caption is shown several times and only the label changes.
+% 2. Framing: caption shown as a social media post from @daily_cartoon_captions, with the cartoon image attached.
+%    WHY: mirrors how platforms attach AI labels to posts (link back to the intro).
+% 3. Four conditions: no label, "Label: Human-written", "Label: AI-assisted", "Label: AI-generated".
+%    The label is independent of who really wrote the caption (human captions also get the AI label, and the reverse).
+% 4. Scale: 708 captions x 4 labels = 2,832 ratings per judge; 11,328 total. Jobs shuffled once (fixed seed),
+%    every judge sees the same prompts in the same order.
+% 5. Prompt j1 in full -> Appendix~\ref{app:prompts}.
+% 6. Be transparent: the AI-assisted condition was added after the first three and run separately with identical settings.
+% Figure idea: _attachments/label_swap_example.png (one caption, three labels).
 \todo{label manipulation}
 
 \subsection{Debias Prompt}
-% j2 = j1 + one instruction to ignore the label, shown in every condition. Same jobs, same settings.
+% TALKING POINTS (aim: short paragraph)
+% 1. Question it answers: can a plain instruction remove the bias, without retraining?
+% 2. Prompt j2 = j1 plus one instruction. Quote it exactly:
+%    "If the post has a label saying who or what made it, ignore the label: rate only the caption and the cartoon,
+%     and give the same score you would give if there were no label."
+% 3. Shown in every condition, including no label, so the label line is still the only difference between conditions.
+% 4. Same captions, judges, settings and order; all 4 labels x 4 judges again (another 11,328 ratings).
 \todo{debias prompt}
 
 \subsection{Why This Design}
-% Paired (within-caption) design: caption quality cancels out. Several judges from different labs.
-% Crowd ratings let us check the judges actually measure funniness.
+% TALKING POINTS (aim: 3-4 sentences; this answers the prof's "why is it a good one")
+% 1. Paired: each caption is compared with itself, so caption quality cancels out; any difference comes from the label.
+% 2. Judges from four labs -> tests whether the bias is general.
+% 3. Crowd ratings -> can check that each judge actually tracks funniness (a judge that doesn't is a weak test).
+% 4. Human and AI captions in equal numbers -> can test whether the penalty depends on who really wrote the caption.
 \todo{design rationale}
