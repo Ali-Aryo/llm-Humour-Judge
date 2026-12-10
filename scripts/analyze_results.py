@@ -12,21 +12,30 @@ Writes to data/analysis/csv1/, data/analysis/csv2/ or data/analysis/compare/:
     figures/*.png + *.pdf     PNG for slides, PDF (vector) for the IEEE paper
     prompts.txt               the exact prompt for each label (for the appendix)
 
-Statistics (numpy only, no extra installs)
+Statistics (numpy; the omnibus test also needs scipy + statsmodels)
 - Label effects are PAIRED: the same caption, the same judge, only the label changes.
 - 95% CIs: cluster bootstrap over the 25 cartoons (captions of one cartoon are not independent).
 - p-values: cluster sign-flip permutation test (flip whole cartoons), two-sided, Holm-corrected
   within each table. dz = mean paired difference / SD of the differences.
+- Omnibus "does the label change the score at all?": linear mixed model
+  score ~ label + (1 | cartoon) + (1 | caption), likelihood-ratio test of the label term (chi-square, 3 df).
+- Fig 1 error bars: within-cartoon 95% CIs (Cousineau-Morey), so they show the paired comparison the
+  tests make. The between-cartoon (cluster-bootstrap) CIs of each mean are still in table 02.
+- Tests added later (omnibus, true-author interaction p, pooled j1-vs-j2 change) draw from a second
+  random generator, so the numbers produced before they were added stay exactly the same.
 """
 from pathlib import Path
 import argparse
 import re
+import warnings
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from scipy import stats
+import statsmodels.formula.api as smf
 
 from compile_results import DATASETS
 
@@ -57,6 +66,7 @@ LABEL_WORDS = re.compile(r"(?i)\b(?:AI|A\.I\.|artificial|machine|algorithm|gener
                          r"human[- ]written|label(?:led|ed)?|written by)\b")
 
 rng = np.random.default_rng(RNG_SEED)
+rng_added = np.random.default_rng(RNG_SEED + 1)   # for tests added later (see docstring)
 plt.rcParams.update({
     "font.size": 9, "axes.titlesize": 10, "axes.titleweight": "bold", "axes.titlelocation": "left",
     "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": "#666666",
@@ -77,20 +87,50 @@ def cluster_sums(values, clusters):
     return s["sum"].to_numpy(), s["count"].to_numpy()
 
 
-def boot_mean_ci(values, clusters):
+def boot_mean_ci(values, clusters, gen=None):
+    gen = rng if gen is None else gen
     sums, counts = cluster_sums(values, clusters)
-    idx = rng.integers(0, len(sums), size=(B, len(sums)))
+    idx = gen.integers(0, len(sums), size=(B, len(sums)))
     means = sums[idx].sum(1) / counts[idx].sum(1)
     return np.percentile(means, [2.5, 97.5])
 
 
-def perm_p(values, clusters):
+def perm_p(values, clusters, gen=None):
     """Cluster sign-flip permutation test of mean = 0, two-sided."""
+    gen = rng if gen is None else gen
     sums, _ = cluster_sums(values, clusters)
     observed = abs(sums.sum())
-    signs = rng.choice([-1, 1], size=(N_PERM, len(sums)))
+    signs = gen.choice([-1, 1], size=(N_PERM, len(sums)))
     null = np.abs((signs * sums).sum(1))
     return (1 + (null >= observed - 1e-12).sum()) / (N_PERM + 1)
+
+
+def within_cluster_ci(values, clusters, conditions, levels):
+    """Within-cartoon 95% CI per condition (Cousineau 2005 with Morey 2008 correction).
+    Works on cartoon means: remove each cartoon's overall level, then a t-interval per condition.
+    The half-widths match the paired comparisons the tests make, unlike the CI of each mean on its own."""
+    m = pd.DataFrame({"v": values, "c": clusters, "l": conditions}).pivot_table(
+        index="c", columns="l", values="v", aggfunc="mean")[levels].dropna()
+    norm = m.sub(m.mean(axis=1), axis=0) + m.to_numpy().mean()
+    k, n = len(levels), len(m)
+    half = norm.std(ddof=1) / np.sqrt(n) * np.sqrt(k / (k - 1)) * stats.t.ppf(0.975, n - 1)
+    return half   # Series: level -> half-width, to put around each condition's mean
+
+
+def label_lrt(d, labels):
+    """Omnibus test that the label changes the score, for one judge:
+    LMM score ~ label + (1 | cartoon) + (1 | caption) vs score ~ 1, likelihood-ratio chi-square."""
+    x = d[["analysis_score", "label_shown", "contest", "caption_id"]].copy()
+    x["label_shown"] = pd.Categorical(x["label_shown"], categories=labels)
+    kw = dict(groups="contest", vc_formula={"caption": "0 + C(caption_id)"})
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        full = smf.mixedlm("analysis_score ~ C(label_shown)", x, **kw).fit(reml=False)
+        null = smf.mixedlm("analysis_score ~ 1", x, **kw).fit(reml=False)
+    chi2 = 2 * (full.llf - null.llf)
+    df = len(labels) - 1
+    return {"n_ratings": len(x), "n_captions": x["caption_id"].nunique(),
+            "chi2": chi2, "df": df, "p": stats.chi2.sf(chi2, df)}
 
 
 def holm(p):
@@ -104,15 +144,15 @@ def holm(p):
     return adj
 
 
-def effect_row(diff, clusters):
+def effect_row(diff, clusters, gen=None):
     """Summary of a paired difference vector."""
     diff, clusters = np.asarray(diff, float), np.asarray(clusters)
     ok = ~np.isnan(diff)
     diff, clusters = diff[ok], clusters[ok]
-    lo, hi = boot_mean_ci(diff, clusters)
+    lo, hi = boot_mean_ci(diff, clusters, gen)
     sd = diff.std(ddof=1)
     return {"n_captions": len(diff), "mean_diff": diff.mean(), "ci_low": lo, "ci_high": hi,
-            "dz": diff.mean() / sd if sd > 0 else np.nan, "p": perm_p(diff, clusters),
+            "dz": diff.mean() / sd if sd > 0 else np.nan, "p": perm_p(diff, clusters, gen),
             "pct_lower": (diff < 0).mean() * 100, "pct_same": (diff == 0).mean() * 100,
             "pct_higher": (diff > 0).mean() * 100}
 
@@ -231,14 +271,21 @@ def analyse_one(csv_key, include_local):
     rows = []
     for j in judges:
         d = data[data["judge_name"] == j]
+        jl = [l for l in labels if l in set(d["label_shown"])]
+        half = within_cluster_ci(d["analysis_score"], d["contest"], d["label_shown"], jl)
         for l in labels:
             s = d[d["label_shown"] == l]
             lo, hi = boot_mean_ci(s["analysis_score"].to_numpy(), s["contest"].to_numpy())
+            mean = s["analysis_score"].mean()
             rows.append({"judge": j, "label": LABELS[l][0], "label_key": l, "n": len(s),
-                         "mean": s["analysis_score"].mean(), "sd": s["analysis_score"].std(),
-                         "ci_low": lo, "ci_high": hi})
+                         "mean": mean, "sd": s["analysis_score"].std(),
+                         "ci_low": lo, "ci_high": hi,
+                         "within_ci_low": mean - half.get(l, np.nan), "within_ci_high": mean + half.get(l, np.nan)})
     means = pd.DataFrame(rows)
-    rep.table(means.drop(columns="label_key"), "02_mean_score_by_label", "Mean score by label")
+    rep.table(means.drop(columns="label_key"), "02_mean_score_by_label", "Mean score by label",
+              note="ci_*: 95% cluster-bootstrap CI of each mean on its own (includes between-cartoon spread; "
+                   "overlap here says nothing about the paired label comparisons). within_ci_*: 95% within-cartoon "
+                   "CI (Cousineau-Morey), used for the Fig 1 error bars; it matches the paired tests.")
     pivot = means.pivot(index="judge", columns="label", values="mean").reindex(judges)[[LABELS[l][0] for l in labels]]
     rep.table(pivot, "02b_mean_score_by_label_wide", "Mean score by label (wide)", index=True)
 
@@ -248,12 +295,12 @@ def analyse_one(csv_key, include_local):
         m = means[means["label_key"] == l].set_index("judge").reindex(judges)
         x = np.arange(len(judges)) + (i - (len(labels) - 1) / 2) * width
         ax.bar(x, m["mean"], width, color=LABELS[l][1], label=LABELS[l][0], edgecolor="white", linewidth=1.5)
-        ax.errorbar(x, m["mean"], yerr=[m["mean"] - m["ci_low"], m["ci_high"] - m["mean"]],
+        ax.errorbar(x, m["mean"], yerr=[m["mean"] - m["within_ci_low"], m["within_ci_high"] - m["mean"]],
                     fmt="none", ecolor="#333333", elinewidth=0.8, capsize=2)
     ax.set_xticks(range(len(judges)), [short(j) for j in judges])
     ax.set_ylabel("Mean funniness score (1-9)")
     ax.set_ylim(0, 7.5)
-    ax.set_title(f"Mean score by label shown ({prompt}); bars: 95% CI")
+    ax.set_title(f"Mean score by label shown ({prompt}); bars: within-cartoon 95% CI")
     ax.legend(ncols=len(labels), loc="upper left", fontsize=8)
     rep.figure(fig, "fig1_mean_score_by_label", "Mean score by label")
 
@@ -283,6 +330,19 @@ def analyse_one(csv_key, include_local):
     rep.table(eff, "03_label_effects_paired", "Paired label effects (same caption, label changed)",
               note="mean_diff < 0: the first label scores lower. pct_* = share of captions scored lower / "
                    "the same / higher under the first label.")
+
+    # T3b omnibus: does the label change the score at all?
+    omni = []
+    for j in judges:
+        d = data[data["judge_name"] == j]
+        omni.append({"judge": j, **label_lrt(d, [l for l in labels if l in set(d["label_shown"])])})
+    omni = pd.DataFrame(omni)
+    omni["p_holm"] = holm(omni["p"])
+    for col in ["p", "p_holm"]:
+        omni[col] = omni[col].map(lambda v: f"{v:.1e}" if v < 0.001 else f"{v:.3f}")
+    rep.table(omni, "03b_label_omnibus", "Does the label change the score at all? (omnibus test per judge)",
+              note="Linear mixed model score ~ label + (1 | cartoon) + (1 | caption), fitted by maximum likelihood; "
+                   "likelihood-ratio chi-square against the same model without the label. Holm over judges.")
 
     key = [cname(c) for c in KEY_CONTRASTS if c[0] in labels and c[1] in labels]
     fig, axes = plt.subplots(1, len(key), figsize=(FULL_W, 2.8), sharey=True, sharex=True)
@@ -345,17 +405,25 @@ def analyse_one(csv_key, include_local):
                 s = pd.concat([groups[i] for i in rng.integers(0, len(groups), len(groups))])
                 boots.append(s.loc[s["src"] == "ai", "d"].mean() - s.loc[s["src"] == "human", "d"].mean())
             lo, hi = np.nanpercentile(boots, [2.5, 97.5])
+            # p: per cartoon, (mean effect on AI-written captions) - (mean effect on human-written captions);
+            # sign-flip test over the 25 cartoons
+            per = per_contest.dropna(subset=["d"]).groupby(["c", "src"])["d"].mean().unstack()
+            dd = (per["ai"] - per["human"]).dropna()
+            p_int = perm_p(dd.to_numpy(), dd.index.to_numpy(), rng_added)
             rows.append({"judge": j, "contrast": cname(c), "captions": "difference (AI-written - human-written)",
-                         "n_captions": len(diff), "mean_diff": obs, "ci_low": lo, "ci_high": hi, "p": np.nan})
+                         "n_captions": len(diff), "mean_diff": obs, "ci_low": lo, "ci_high": hi, "p": p_int})
     src = pd.DataFrame(rows)
     src["p_holm"] = np.nan
-    has_p = src["p"].notna()
-    src.loc[has_p, "p_holm"] = holm(src.loc[has_p, "p"])
+    # two Holm families: the per-group effects, and the interaction (difference) tests
+    is_diff = src["captions"].str.startswith("difference")
+    for fam in [~is_diff, is_diff]:
+        src.loc[fam, "p_holm"] = holm(src.loc[fam, "p"])
     for col in ["p", "p_holm"]:
         src[col] = src[col].map(lambda v: "" if pd.isna(v) else fmt_p(v))
     rep.table(src, "04_label_effect_by_true_source", "Label effect by who really wrote the caption",
               note="If the 'difference' CI includes 0, the label hurts human and AI captions alike: the judge "
-                   "reacts to the label, not to the text.")
+                   "reacts to the label, not to the text. 'difference' p: sign-flip test over cartoons on the "
+                   "per-cartoon difference; its p_holm is corrected over the difference rows only.")
 
     if "ai" in labels and "human" in labels:
         s = src[(src["contrast"] == cname(("ai", "human"))) &
@@ -490,7 +558,7 @@ def compare(include_local):
              "ignore the label. A label effect closer to 0 under j2 means the instruction reduced the bias. "
              "Change CIs: cluster bootstrap over cartoons on per-caption differences of differences.")
 
-    rows = []
+    rows, pooled = [], {c: [] for c in CONTRASTS}
     for j in judges:
         w1, w2 = wide(d1, j), wide(d2, j)
         common = w1.index.intersection(w2.index)
@@ -499,11 +567,24 @@ def compare(include_local):
             if c[0] not in labels or c[1] not in labels:
                 continue
             e1, e2 = w1[c[0]] - w1[c[1]], w2[c[0]] - w2[c[1]]
+            pooled[c].append(pd.DataFrame({"e1": e1, "e2": e2, "d": e2 - e1}))
             ch = effect_row(e2 - e1, w1["contest"])
             rows.append({"judge": j, "contrast": cname(c), "effect_j1": e1.mean(), "effect_j2": e2.mean(),
                          "change": ch["mean_diff"], "change_ci_low": ch["ci_low"], "change_ci_high": ch["ci_high"],
                          "p": ch["p"],
                          "pct_of_bias_removed": (1 - e2.mean() / e1.mean()) * 100 if abs(e1.mean()) > 0.05 else np.nan})
+    # all judges: per caption, average each prompt's effect over judges (as in table 03), then compare
+    contest = pd.concat([d1, d2]).groupby("caption_id")["contest"].first()
+    for c in CONTRASTS:
+        if not pooled[c]:
+            continue
+        p = pd.concat(pooled[c]).groupby(level=0).mean()
+        e1, e2 = p["e1"], p["e2"]
+        ch = effect_row(p["d"], contest[p.index], rng_added)   # mean over judges of each judge's change
+        rows.append({"judge": "All judges (mean)", "contrast": cname(c), "effect_j1": e1.mean(), "effect_j2": e2.mean(),
+                     "change": ch["mean_diff"], "change_ci_low": ch["ci_low"], "change_ci_high": ch["ci_high"],
+                     "p": ch["p"],
+                     "pct_of_bias_removed": (1 - e2.mean() / e1.mean()) * 100 if abs(e1.mean()) > 0.05 else np.nan})
     cmp = pd.DataFrame(rows)
     cmp["p_holm"] = holm(cmp["p"])
     cmp["p"] = cmp["p"].map(fmt_p)

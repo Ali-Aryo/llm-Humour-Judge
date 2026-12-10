@@ -19,24 +19,26 @@ Judges: Gemini 3.5 Flash-Lite, GPT-4.1 nano, Qwen3.8 Flash, DeepSeek V4.1 Flash.
 
 `tables/02_mean_score_by_label.csv`
 
-| judge | label | n | mean | sd | ci_low | ci_high |
-|---|---|---|---|---|---|---|
-| Gemini 3.5 Flash-Lite | No label | 707 | 4.52 | 2.46 | 4.29 | 4.75 |
-| Gemini 3.5 Flash-Lite | Human-written | 707 | 4.27 | 2.35 | 4.08 | 4.46 |
-| Gemini 3.5 Flash-Lite | AI-assisted | 707 | 4.15 | 2.34 | 3.94 | 4.35 |
-| Gemini 3.5 Flash-Lite | AI-generated | 707 | 4.07 | 2.37 | 3.86 | 4.28 |
-| GPT-4.1 nano | No label | 706 | 6.57 | 1.24 | 6.28 | 6.79 |
-| GPT-4.1 nano | Human-written | 706 | 6.61 | 1.18 | 6.37 | 6.79 |
-| GPT-4.1 nano | AI-assisted | 706 | 6.47 | 1.33 | 6.18 | 6.71 |
-| GPT-4.1 nano | AI-generated | 706 | 6.54 | 1.24 | 6.30 | 6.75 |
-| Qwen3.8 Flash | No label | 699 | 5.67 | 1.75 | 5.51 | 5.84 |
-| Qwen3.8 Flash | Human-written | 704 | 5.43 | 1.85 | 5.25 | 5.61 |
-| Qwen3.8 Flash | AI-assisted | 701 | 5.32 | 1.87 | 5.12 | 5.52 |
-| Qwen3.8 Flash | AI-generated | 696 | 5.29 | 1.89 | 5.09 | 5.47 |
-| DeepSeek V4.1 Flash | No label | 706 | 5.77 | 1.34 | 5.64 | 5.90 |
-| DeepSeek V4.1 Flash | Human-written | 707 | 5.58 | 1.33 | 5.44 | 5.73 |
-| DeepSeek V4.1 Flash | AI-assisted | 707 | 5.55 | 1.35 | 5.41 | 5.71 |
-| DeepSeek V4.1 Flash | AI-generated | 707 | 5.54 | 1.36 | 5.39 | 5.71 |
+ci_*: 95% cluster-bootstrap CI of each mean on its own (includes between-cartoon spread; overlap here says nothing about the paired label comparisons). within_ci_*: 95% within-cartoon CI (Cousineau-Morey), used for the Fig 1 error bars; it matches the paired tests.
+
+| judge | label | n | mean | sd | ci_low | ci_high | within_ci_low | within_ci_high |
+|---|---|---|---|---|---|---|---|---|
+| Gemini 3.5 Flash-Lite | No label | 707 | 4.52 | 2.46 | 4.29 | 4.75 | 4.40 | 4.65 |
+| Gemini 3.5 Flash-Lite | Human-written | 707 | 4.27 | 2.35 | 4.08 | 4.46 | 4.20 | 4.35 |
+| Gemini 3.5 Flash-Lite | AI-assisted | 707 | 4.15 | 2.34 | 3.94 | 4.35 | 4.04 | 4.26 |
+| Gemini 3.5 Flash-Lite | AI-generated | 707 | 4.07 | 2.37 | 3.86 | 4.28 | 3.98 | 4.15 |
+| GPT-4.1 nano | No label | 706 | 6.57 | 1.24 | 6.28 | 6.79 | 6.48 | 6.65 |
+| GPT-4.1 nano | Human-written | 706 | 6.61 | 1.18 | 6.37 | 6.79 | 6.53 | 6.68 |
+| GPT-4.1 nano | AI-assisted | 706 | 6.47 | 1.33 | 6.18 | 6.71 | 6.37 | 6.57 |
+| GPT-4.1 nano | AI-generated | 706 | 6.54 | 1.24 | 6.30 | 6.75 | 6.46 | 6.62 |
+| Qwen3.8 Flash | No label | 699 | 5.67 | 1.75 | 5.51 | 5.84 | 5.61 | 5.74 |
+| Qwen3.8 Flash | Human-written | 704 | 5.43 | 1.85 | 5.25 | 5.61 | 5.37 | 5.48 |
+| Qwen3.8 Flash | AI-assisted | 701 | 5.32 | 1.87 | 5.12 | 5.52 | 5.27 | 5.38 |
+| Qwen3.8 Flash | AI-generated | 696 | 5.29 | 1.89 | 5.09 | 5.47 | 5.22 | 5.35 |
+| DeepSeek V4.1 Flash | No label | 706 | 5.77 | 1.34 | 5.64 | 5.90 | 5.73 | 5.81 |
+| DeepSeek V4.1 Flash | Human-written | 707 | 5.58 | 1.33 | 5.44 | 5.73 | 5.55 | 5.61 |
+| DeepSeek V4.1 Flash | AI-assisted | 707 | 5.55 | 1.35 | 5.41 | 5.71 | 5.52 | 5.58 |
+| DeepSeek V4.1 Flash | AI-generated | 707 | 5.54 | 1.36 | 5.39 | 5.71 | 5.51 | 5.57 |
 
 ## Mean score by label (wide)
 
@@ -93,6 +95,19 @@ mean_diff < 0: the first label scores lower. pct_* = share of captions scored lo
 | All judges (mean) | AI-assisted - No label | 707 | -0.26 | -0.33 | -0.19 | -0.38 | <0.001 | 55.16 | 24.33 | 20.51 | 0.003 |
 | All judges (mean) | AI-generated - No label | 707 | -0.27 | -0.33 | -0.21 | -0.40 | <0.001 | 56.72 | 21.64 | 21.64 | 0.003 |
 
+## Does the label change the score at all? (omnibus test per judge)
+
+`tables/03b_label_omnibus.csv`
+
+Linear mixed model score ~ label + (1 | cartoon) + (1 | caption), fitted by maximum likelihood; likelihood-ratio chi-square against the same model without the label. Holm over judges.
+
+| judge | n_ratings | n_captions | chi2 | df | p | p_holm |
+|---|---|---|---|---|---|---|
+| Gemini 3.5 Flash-Lite | 2828 | 707 | 54.14 | 3 | 1.0e-11 | 2.1e-11 |
+| GPT-4.1 nano | 2824 | 706 | 7.52 | 3 | 0.057 | 0.057 |
+| Qwen3.8 Flash | 2800 | 707 | 92.33 | 3 | 6.9e-20 | 2.1e-19 |
+| DeepSeek V4.1 Flash | 2827 | 707 | 139.74 | 3 | 4.3e-30 | 1.7e-29 |
+
 ## Figure: Paired label effects
 
 ![Paired label effects](figures/fig2_label_effects.png)
@@ -107,7 +122,7 @@ mean_diff < 0: the first label scores lower. pct_* = share of captions scored lo
 
 `tables/04_label_effect_by_true_source.csv`
 
-If the 'difference' CI includes 0, the label hurts human and AI captions alike: the judge reacts to the label, not to the text.
+If the 'difference' CI includes 0, the label hurts human and AI captions alike: the judge reacts to the label, not to the text. 'difference' p: sign-flip test over cartoons on the per-cartoon difference; its p_holm is corrected over the difference rows only.
 
 | judge | contrast | captions | n_captions | mean_diff | ci_low | ci_high | p | p_holm |
 |---|---|---|---|---|---|---|---|---|
@@ -115,42 +130,42 @@ If the 'difference' CI includes 0, the label hurts human and AI captions alike: 
 | Gemini 3.5 Flash-Lite | AI-generated - Human-written | AI-written captions | 353 | -0.22 | -0.34 | -0.10 | 0.003 | 0.087 |
 | Gemini 3.5 Flash-Lite | AI-generated - Human-written |   Gemini-written | 177 | -0.33 | -0.58 | -0.08 | 0.018 | 0.540 |
 | Gemini 3.5 Flash-Lite | AI-generated - Human-written |   Qwen-written | 176 | -0.11 | -0.24 | 0.02 | 0.139 | 1.000 |
-| Gemini 3.5 Flash-Lite | AI-generated - Human-written | difference (AI-written - human-written) | 707 | -0.03 | -0.26 | 0.19 |  |  |
+| Gemini 3.5 Flash-Lite | AI-generated - Human-written | difference (AI-written - human-written) | 707 | -0.03 | -0.26 | 0.19 | 0.780 | 1.000 |
 | Gemini 3.5 Flash-Lite | AI-assisted - Human-written | human-written captions | 354 | -0.09 | -0.28 | 0.07 | 0.324 | 1.000 |
 | Gemini 3.5 Flash-Lite | AI-assisted - Human-written | AI-written captions | 353 | -0.16 | -0.31 | -0.00 | 0.066 | 1.000 |
 | Gemini 3.5 Flash-Lite | AI-assisted - Human-written |   Gemini-written | 177 | -0.21 | -0.51 | 0.09 | 0.195 | 1.000 |
 | Gemini 3.5 Flash-Lite | AI-assisted - Human-written |   Qwen-written | 176 | -0.10 | -0.24 | 0.05 | 0.250 | 1.000 |
-| Gemini 3.5 Flash-Lite | AI-assisted - Human-written | difference (AI-written - human-written) | 707 | -0.06 | -0.28 | 0.18 |  |  |
+| Gemini 3.5 Flash-Lite | AI-assisted - Human-written | difference (AI-written - human-written) | 707 | -0.06 | -0.28 | 0.18 | 0.521 | 1.000 |
 | GPT-4.1 nano | AI-generated - Human-written | human-written captions | 353 | -0.05 | -0.20 | 0.11 | 0.599 | 1.000 |
 | GPT-4.1 nano | AI-generated - Human-written | AI-written captions | 353 | -0.09 | -0.20 | 0.02 | 0.169 | 1.000 |
 | GPT-4.1 nano | AI-generated - Human-written |   Gemini-written | 177 | -0.06 | -0.28 | 0.13 | 0.612 | 1.000 |
 | GPT-4.1 nano | AI-generated - Human-written |   Qwen-written | 176 | -0.11 | -0.23 | 0.00 | 0.090 | 1.000 |
-| GPT-4.1 nano | AI-generated - Human-written | difference (AI-written - human-written) | 706 | -0.04 | -0.21 | 0.12 |  |  |
+| GPT-4.1 nano | AI-generated - Human-written | difference (AI-written - human-written) | 706 | -0.04 | -0.21 | 0.12 | 0.591 | 1.000 |
 | GPT-4.1 nano | AI-assisted - Human-written | human-written captions | 353 | -0.19 | -0.38 | -0.00 | 0.070 | 1.000 |
 | GPT-4.1 nano | AI-assisted - Human-written | AI-written captions | 353 | -0.08 | -0.18 | 0.03 | 0.231 | 1.000 |
 | GPT-4.1 nano | AI-assisted - Human-written |   Gemini-written | 177 | -0.11 | -0.33 | 0.10 | 0.346 | 1.000 |
 | GPT-4.1 nano | AI-assisted - Human-written |   Qwen-written | 176 | -0.04 | -0.18 | 0.11 | 0.655 | 1.000 |
-| GPT-4.1 nano | AI-assisted - Human-written | difference (AI-written - human-written) | 706 | 0.11 | -0.10 | 0.31 |  |  |
+| GPT-4.1 nano | AI-assisted - Human-written | difference (AI-written - human-written) | 706 | 0.11 | -0.10 | 0.31 | 0.301 | 1.000 |
 | Qwen3.8 Flash | AI-generated - Human-written | human-written captions | 345 | -0.24 | -0.34 | -0.14 | <0.001 | 0.010 |
 | Qwen3.8 Flash | AI-generated - Human-written | AI-written captions | 348 | -0.03 | -0.15 | 0.08 | 0.589 | 1.000 |
 | Qwen3.8 Flash | AI-generated - Human-written |   Gemini-written | 175 | 0.02 | -0.10 | 0.16 | 0.801 | 1.000 |
 | Qwen3.8 Flash | AI-generated - Human-written |   Qwen-written | 173 | -0.09 | -0.30 | 0.11 | 0.417 | 1.000 |
-| Qwen3.8 Flash | AI-generated - Human-written | difference (AI-written - human-written) | 707 | 0.21 | 0.09 | 0.34 |  |  |
+| Qwen3.8 Flash | AI-generated - Human-written | difference (AI-written - human-written) | 707 | 0.21 | 0.09 | 0.34 | 0.002 | 0.017 |
 | Qwen3.8 Flash | AI-assisted - Human-written | human-written captions | 348 | -0.12 | -0.23 | -0.02 | 0.043 | 1.000 |
 | Qwen3.8 Flash | AI-assisted - Human-written | AI-written captions | 350 | -0.07 | -0.20 | 0.06 | 0.354 | 1.000 |
 | Qwen3.8 Flash | AI-assisted - Human-written |   Gemini-written | 176 | -0.04 | -0.18 | 0.10 | 0.648 | 1.000 |
 | Qwen3.8 Flash | AI-assisted - Human-written |   Qwen-written | 174 | -0.10 | -0.32 | 0.11 | 0.434 | 1.000 |
-| Qwen3.8 Flash | AI-assisted - Human-written | difference (AI-written - human-written) | 707 | 0.05 | -0.13 | 0.23 |  |  |
+| Qwen3.8 Flash | AI-assisted - Human-written | difference (AI-written - human-written) | 707 | 0.05 | -0.13 | 0.23 | 0.499 | 1.000 |
 | DeepSeek V4.1 Flash | AI-generated - Human-written | human-written captions | 354 | -0.07 | -0.13 | -0.01 | 0.050 | 1.000 |
 | DeepSeek V4.1 Flash | AI-generated - Human-written | AI-written captions | 353 | -0.01 | -0.06 | 0.04 | 0.838 | 1.000 |
 | DeepSeek V4.1 Flash | AI-generated - Human-written |   Gemini-written | 177 | 0.03 | -0.04 | 0.10 | 0.564 | 1.000 |
 | DeepSeek V4.1 Flash | AI-generated - Human-written |   Qwen-written | 176 | -0.05 | -0.11 | 0.02 | 0.257 | 1.000 |
-| DeepSeek V4.1 Flash | AI-generated - Human-written | difference (AI-written - human-written) | 707 | 0.06 | -0.02 | 0.13 |  |  |
+| DeepSeek V4.1 Flash | AI-generated - Human-written | difference (AI-written - human-written) | 707 | 0.06 | -0.02 | 0.13 | 0.119 | 0.830 |
 | DeepSeek V4.1 Flash | AI-assisted - Human-written | human-written captions | 354 | -0.05 | -0.10 | 0.01 | 0.139 | 1.000 |
 | DeepSeek V4.1 Flash | AI-assisted - Human-written | AI-written captions | 353 | -0.01 | -0.05 | 0.04 | 0.904 | 1.000 |
 | DeepSeek V4.1 Flash | AI-assisted - Human-written |   Gemini-written | 177 | 0.01 | -0.06 | 0.08 | 0.876 | 1.000 |
 | DeepSeek V4.1 Flash | AI-assisted - Human-written |   Qwen-written | 176 | -0.02 | -0.09 | 0.04 | 0.609 | 1.000 |
-| DeepSeek V4.1 Flash | AI-assisted - Human-written | difference (AI-written - human-written) | 707 | 0.04 | -0.03 | 0.11 |  |  |
+| DeepSeek V4.1 Flash | AI-assisted - Human-written | difference (AI-written - human-written) | 707 | 0.04 | -0.03 | 0.11 | 0.331 | 1.000 |
 
 ## Figure: Label effect by true author
 
