@@ -1,16 +1,33 @@
 \section{Conclusion}
 \label{sec:conclusion}
-% Learned: LLM humour judges show an AI-label penalty like human readers; it is graded (AI-assisted in between);
-%   a prompt instruction reduces but does not remove it.
-% Next: more domains (memes, text jokes), larger judges, label wording variants, fine-tuning (Section~\ref{sec:further}).
-\todo{conclusion}
+
+This paper asked whether an ``AI-generated'' label changes how LLMs judge humour.
+Using a 708-caption benchmark of crowd-rated New Yorker captions and matched AI captions, we showed four LLM judges the same captions under four labels and found that it does.
+Every judge scored captions lowest when they were labelled ``AI-generated'', on average 0.40 points below the same captions labelled ``Human-written'' on a 1--9 scale, and this difference was statistically significant for every judge ($p < 0.001$; all Holm-corrected $p < 0.01$).
+The penalty was graded, with ``AI-assisted'' falling between the two, and it applied to captions that humans had really written as well as to AI-written ones, so the judges were responding to the label rather than to the text.
+The bias was also largely hidden: the judges' one-sentence explanations rarely mentioned the label, so reading their reasoning would not reveal it.
+For the three judges whose scores tracked the crowd ratings, the penalty was between 23\% and 41\% of the gap between top- and bottom-rated human captions, meaning a one-word label can matter about as much as a real difference in caption quality.
+
+Our secondary question was whether a prompt instruction could remove this bias.
+Adding a single instruction to ignore the label (j2) shrank the gap between ``AI-generated'' and ``Human-written'' by about 71\%, from 0.40 to 0.11 points, with little change in the judges' agreement with the crowd.
+After this instruction, the gap was no longer significant for three of the four judges; only Gemini retained a significant penalty ($-0.21$).
+However, the reduction varied across judges, from 57\% for Gemini to 92\% for DeepSeek, and for all judges except GPT-4.1 nano, showing any label at all still lowered scores relative to showing none.
+A prompt instruction is therefore a useful and cheap mitigation, but not a complete fix.
+In practice, the safest choice when evaluating humour with LLM judges is to remove source labels before judging.
+
+These findings mirror the AI disclosure penalty documented in human readers \cite{raj2026disclosure} and the label effects found in LLM judges for health information and literary writing \cite{sun2026label, haverals2025everyone}, and extend them to humour.
+Natural next steps are to test other kinds of humour, such as memes and text jokes, larger judge models, and different wordings of labels and instructions.
+Most importantly, fine-tuning an open-weight judge to give the same score regardless of the label, as outlined in Section~\ref{sec:further}, could address the bias more directly than prompting.
 
 \subsection{Limitations}
 \label{sec:limitations}
-% 25 cartoons, one domain (New Yorker), English only; one run per job at temperature 0 (APIs may change);
-%   small/cheap API models only (~$13 of credit); GPT-4.1 nano barely tracks humour quality;
-%   j1 AI-assisted condition run a week after the other labels (Dec 7 vs Nov 30) -> possible API drift; j1 vs j2 also a week apart;
-%   local judge incomplete; no fine-tuning (limited compute); one wording per label and per instruction.
-The AI-assisted label was added and run one week after the other 3 labels.
-We can't address any potential model changes over the APIs in that week.
-\todo{limitations}
+Our benchmark covers 25 cartoons from a single source, the New Yorker Cartoon Caption Contest, and only English captions, so the results may not generalise to other kinds of humour or other languages.
+Each caption--label pair was rated once at temperature 0 through commercial APIs, whose underlying models can change without notice.
+This matters because the ``AI-assisted'' condition was added and run one week after the other three labels, and the j1 and j2 runs were also collected about a week apart, so we cannot rule out model updates between these runs.
+For budget reasons, we used only small, low-cost API models, and larger judges may behave differently.
+One of these judges, GPT-4.1 nano, barely tracked the crowd ratings (Spearman $\rho = 0.05$), so its label results should be read with caution, although our main findings hold for the other three judges.
+The judges also tended to use only a few score values, so small effects appear as some captions jumping between scores rather than as gradual shifts.
+Because Gemini both generated half of the AI captions and served as a judge, and three of the four judges rated Gemini captions above Qwen captions, we could not separate self-preference from differences in caption quality.
+Only the human captions have crowd ratings, so we have no independent measure of how funny the AI captions are.
+We tested one wording for each label and one debias instruction, and other phrasings may produce smaller or larger effects.
+Finally, limited time and compute meant that our local open-weight judge (Qwen2.5-VL 7B) completed only about 300 ratings, and fine-tuning was beyond the scope of this four-week project.
