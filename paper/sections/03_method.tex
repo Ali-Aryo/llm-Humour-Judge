@@ -1,16 +1,7 @@
 \section{Method}
 \label{sec:method}
-% ===================== HOW TO WRITE THIS SECTION =====================
-% Goal: a reader could rebuild the experiment from this section alone.
-% For every choice, say WHAT you did and WHY (one clause is enough for the why).
-% Past tense, "we". One sentence per line. Numbers beat adjectives ("354 captions", not "many captions").
-% Leave results out: no scores here, those go in Section IV.
-% Delete the template comments once a subsection is written.
-% =====================================================================
 
 \subsection{Data}
-% TALKING POINTS (aim: ~2 paragraphs)
-% 1. What you needed: humour that already has human quality ratings, so you can check the judges later.
 For this project we needed a dataset of objectively human rated humour. The New Yorker Cartoon Caption Contest crowd ratings \cite{zhang2024humor} had what we needed.
 This is a database created from the New Yorker Cartoon Caption Contest. This contest had participants write captions for cartoons. 
 Then readers rated these captions either funny, somewhat funny, or not funny. 
@@ -49,11 +40,6 @@ The mean length of all the human written captions was 10.1 words, while it was 1
 \end{figure}
 
 \subsection{Judges}
-% TALKING POINTS (aim: 1 paragraph + optional small table: judge | lab | access)
-% 1. Four vision-language models from four labs: Gemini 3.5 Flash-Lite (Google), GPT-4.1 nano (OpenAI),
-%    Qwen3.8 Flash (Alibaba), DeepSeek V4.1 Flash (DeepSeek).
-%    WHY: all can see the cartoon image; small/cheap models of the kind used for large-scale evaluation; different labs so
-%    a result isn't one company's quirk.
 For our AI judges, we used four vision-language models from four different frontier labs:
 Gemini 3.5 Flash-Lite from Google,
 GPT-4.1 nano from OpenAI,
@@ -92,8 +78,7 @@ Therefore, 708 captions with 4 labels each means we had 2,832 iterations of rati
 Another Python script was used to duplicate, label, pool, and shuffled into random order (seed=419 - for the course name) in a master dataset. 
 Every judge got the same prompt (Appendix~\ref{app:prompts}) and saw all the caption-label pairs in the same order. Fig.~\ref{fig:judge_pipeline} shows the full judging pipeline.
 The AI-assisted label was run one week after the other three labels (see Section~\ref{sec:limitations}).
-% Figure idea: _attachments/label_swap_example.png (one caption, three labels).
-% Figure idea: pipeline diagram(s)
+
 
 \begin{figure}[!t]
 \centering
@@ -103,7 +88,6 @@ The AI-assisted label was run one week after the other three labels (see Section
 \end{figure}
 
 \subsection{Debias Prompt}
-% TALKING POINTS (aim: short paragraph)
 After running all 11,328 jobs with the j1 prompt; we wanted to see if we could reduce or remove the bias using an
 intentionally orchestrated prompt, without retraining. The new debias prompt (j2) contains the same start
 as the first j1 prompt, with one added instruction:
