@@ -2,14 +2,25 @@
 \label{sec:further}
 % State: outside this project's scope -- limited time and compute (7B vision model on a 24 GB laptop: ~14 s per rating).
 % Goal: same score whatever the label, without changing what the judge finds funny.
-% 1. Open vision-language judge (e.g. Qwen2.5-VL 3B-7B).
-% 2. Held-out training captions from contests not in the benchmark.
-% 3. Self-distillation targets: base model's no-label score.
-% 4. Pairs: each caption under every label -> same target.
-% 5. LoRA \cite{hu2022lora}: frozen base + vision encoder, adapters in language layers (rank 8-16, 1-2 epochs).
-%    The data, not the hyperparameters, removes the bias.
-% 6. Re-run the label audit; AI - Human gap before vs after.
-% 7. Check crowd agreement and tier ordering still hold.
-% 8. Compare with j2; does it also remove the "any label" penalty?
-% Alternative: crowd ratings as targets (mixes bias removal with better judging).
-\todo{further research}
+There is still room for further research outside this paper's scope. 
+For one, we tried to run a small open-weight Qwen2.5-VL 7B model locally, to see if we would get any different results running a model this way.
+This ended up being beyond our time and compute: a 7B vision model on our 24 GB laptop took about 14 seconds per rating, 
+so a single audit of 2,832 ratings would take over 11 hours before any training.
+
+Furthermore, after we ran the debias prompt to see if a prompt can remove the bias, 
+we thought of trying to fine-tune an open-weight model to see if we could manually remove the bias at a model's level. 
+
+The goal is a judge that gives a caption the same score whatever its label says, without changing what it finds funny.
+Low-Rank Adaptation (LoRA)~\cite{hu2022lora} makes this affordable: the original model weights stay frozen, and only small added matrices are trained.
+A fine-tuned judge could be built and tested in eight steps:
+\begin{enumerate}
+\item \textbf{Pick an open judge.} Use an open-weight vision-language model, such as Qwen2.5-VL (3B--7B), so its weights can be trained.
+\item \textbf{Collect new training captions.} Take a few hundred crowd-rated captions from New Yorker contests that are \emph{not} in our benchmark, so the model is never trained on the test set.
+\item \textbf{Get target scores.} Have the original model score each training caption with \emph{no label}; that score becomes the target.
+\item \textbf{Build training pairs.} Show each caption under every label (none, Human-written, AI-assisted, AI-generated), all with the same target score, so the label carries no information about the score.
+\item \textbf{Train with LoRA.} Freeze the base model and its vision encoder and train small LoRA adapters in the language layers (e.g. rank 8--16, 1--2 epochs). The training data, not these settings, is what removes the bias.
+\item \textbf{Re-run the label audit.} Rate our 708-caption benchmark under all four labels and compare the AI-generated $-$ Human-written gap before and after fine-tuning.
+\item \textbf{Check it still judges humour.} Agreement with the crowd ratings and the top $>$ middle $>$ bottom tier ordering should not drop; otherwise the model may simply have learned to give every caption the same score.
+\item \textbf{Compare with the debias prompt.} Test whether fine-tuning removes more of the bias than j2, including the penalty for showing any label at all.
+\end{enumerate}
+Using the crowd ratings as targets instead of the model's own no-label scores is an alternative, but it would change the judge's sense of humour as well as removing the bias, making the two effects hard to separate.

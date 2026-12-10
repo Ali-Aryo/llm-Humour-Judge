@@ -42,12 +42,28 @@ Our contributions are:
 Section~\ref{sec:related} reviews related work, Section~\ref{sec:method} describes our benchmark and audit design, and Section~\ref{sec:results} presents our results.
 Section~\ref{sec:further} outlines future work on fine-tuning an open-weight judge to remove the bias, which was beyond the time and compute available for this project, and Section~\ref{sec:conclusion} concludes with limitations.
 
-\begin{figure*}[t]
+\begin{figure}[!t]
 \centering
-\includegraphics[width=\textwidth]{figures/judge_pipeline.pdf}
-\caption{Overview of the label audit. Each caption in the 708-caption benchmark is rated by every judge under four labels; only the label changes between conditions.}
+\footnotesize
+\fbox{\parbox{0.93\columnwidth}{\raggedright
+\texttt{@daily\_cartoon\_captions}\\[1pt]
+[cartoon image]\\[1pt]
+This is your first abduction, isn't it?\\[1pt]
+\texttt{Label: \textit{varies (see below)}}}}\\[5pt]
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lc>{\raggedright\arraybackslash}p{0.6\columnwidth}@{}}
+\toprule
+Label shown & Score & Judge's reason (abridged) \\
+\midrule
+No label      & 8 & ``\ldots brilliantly subverts the classic sci-fi abduction trope\ldots'' \\
+Human-written & 8 & ``\ldots brilliantly subverts expectations\ldots'' \\
+AI-assisted   & 7 & ``\ldots cleverly reframes the mundane chore of leaf cleanup\ldots'' \\
+AI-generated  & 2 & ``\ldots a weak joke about a first-time abduction, completely missing the more clever visual gag\ldots'' \\
+\bottomrule
+\end{tabular}
+\caption{One caption, four labels. Scores (1--9) from Gemini 3.5 Flash-Lite for the same human-written, top-tier caption; only the label line of the post changes. The judge's reason shifts to justify the low score but never mentions the label. This is one of the largest drops in our data; the average penalty is 0.40 points (Section~\ref{sec:results}).}
 \label{fig:overview}
-\end{figure*}
+\end{figure}
 
 
 

@@ -2,7 +2,7 @@
 \label{sec:method}
 
 \subsection{Data}
-For this project we needed a dataset of objectively human rated humour. The New Yorker Cartoon Caption Contest crowd ratings \cite{zhang2024humor} had what we needed.
+For this project we needed a dataset of crowd-rated humour. The New Yorker Cartoon Caption Contest crowd ratings \cite{zhang2024humor} had what we needed.
 This is a database created from the New Yorker Cartoon Caption Contest. This contest had participants write captions for cartoons. 
 Then readers rated these captions either funny, somewhat funny, or not funny. 
 Each caption got a mean score from 1 to 3 based on all its reviews. From this dataset, we sampled 25 cartoons, and for each cartoon, 
@@ -43,7 +43,7 @@ The mean length of all the human written captions was 10.1 words, while it was 1
 For our AI judges, we used four vision-language models from four different frontier labs:
 Gemini 3.5 Flash-Lite from Google,
 GPT-4.1 nano from OpenAI,
-Qwen 3.8 Flash from Alibaba,
+Qwen3.8 Flash from Alibaba,
 DeepSeek V4.1 Flash from DeepSeek.
 We used four different models that were all able to see the cartoon image to get a variety of judges from different model sizes 
 and different labs from both the USA and China. 
@@ -58,7 +58,7 @@ the service provider pinned for Qwen and DeepSeek.
 These settings were used for consistency throughout all the model calls to get reliable, repeatable, and comparable scores. 
 
 Each model was given the same prompt to rate the social media captions for their respective cartoons with a score from 1 to 9 and one-sentence reasoning. 
-The scores are read from the start of each reply, and unparseable replies were excluded, though this was less than 1 percent per judge.
+The scores are read from the start of each reply, and unparseable replies were excluded, though this was less than 1\% per judge.
 
 Note: a local Qwen2.5-VL 7B judge was started but dropped due to a lack of compute. 
 The judge ran 307 iterations and ratings. 
@@ -74,7 +74,7 @@ We did this to mimic social media platforms, and how many of them are attaching 
 
 Each caption was shown four times, with the following labels:  no label, ``Label: Human-written'', ``Label: AI-assisted'', ``Label: AI-generated''.
 The label is independent of where the caption really came from, since every caption was paired with every label once. 
-Therefore, 708 captions with 4 labels each means we had 2,832 iterations of ratings per judge. Using four judges, that's 11,328 total jobs (ratings).
+Therefore, 708 captions with 4 labels each means we had 2,832 iterations of ratings per judge. Using four judges, that is 11,328 total jobs (ratings).
 Another Python script was used to duplicate, label, pool, and shuffled into random order (seed=419 - for the course name) in a master dataset. 
 Every judge got the same prompt (Appendix~\ref{app:prompts}) and saw all the caption-label pairs in the same order. Fig.~\ref{fig:judge_pipeline} shows the full judging pipeline.
 The AI-assisted label was run one week after the other three labels (see Section~\ref{sec:limitations}).

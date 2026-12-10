@@ -11,6 +11,13 @@
 % Numbers come from data/analysis/csv1|csv2|compare/summary.md (j1, j2, j1 vs j2).
 % =====================================================================
 
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{csv1/figures/fig1_mean_score_by_label.pdf}
+\caption{Mean funniness score (1--9) by label for each judge (prompt j1). Error bars: within-cartoon 95\% CI (Cousineau--Morey~\cite{cousineau2005confidence,morey2008confidence}), which removes each cartoon's overall funniness so the bars reflect the paired label comparisons.}
+\label{fig:means}
+\end{figure*}
+
 \subsection{Evaluation Method}
 % TALKING POINTS (aim: 1 paragraph) -- how you measured, not what you found
 
@@ -68,12 +75,32 @@ The placeholder caption 838\_q00 and unreadable replies (under 1\% per judge) we
 All analysis code is available in our repository (Appendix~\ref{app:code}).
 % Optional last line: all code in analyze_results.py (repository, Appendix~\ref{app:code}).
 
+\begin{table}[!t]
+\centering
+\caption{Paired effect of the AI-generated label vs.\ the Human-written label (same caption). Mean score difference with 95\% cluster-bootstrap CI over cartoons. All effects are significant (Holm-corrected $p < 0.05$) except those marked $^\dagger$.}
+\label{tab:ai_vs_human}
+\setlength{\tabcolsep}{3pt}
+\footnotesize  % fits one column (IEEE tables are usually footnotesize)
+\begin{tabular}{lcc}
+\toprule
+Judge & j1 (original) & j2 (ignore label) \\
+\midrule
+Gemini 3.5 Flash-Lite & $-0.48$ [$-0.61$, $-0.37$] & $-0.21$ [$-0.30$, $-0.11$] \\
+GPT-4.1 nano          & $-0.26$ [$-0.40$, $-0.14$] & $-0.07^\dagger$ [$-0.18$, $0.04$] \\
+Qwen3.8 Flash         & $-0.38$ [$-0.48$, $-0.30$] & $-0.14^\dagger$ [$-0.22$, $-0.05$] \\
+DeepSeek V4.1 Flash   & $-0.46$ [$-0.51$, $-0.40$] & $-0.04^\dagger$ [$-0.08$, $0.00$] \\
+\midrule
+All judges            & $-0.40$ [$-0.45$, $-0.35$] & $-0.11$ [$-0.16$, $-0.07$] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \subsection{Label Effects}
 % TALKING POINTS (aim: 2-3 paragraphs) -- prompt j1 results
 % 1. Omnibus first (csv1 table 03b): the label changed the score for every judge
 %    (mixed-model likelihood-ratio test, chi-square(3) = 70.7 for GPT-4.1 nano up to 491.0 for DeepSeek; all p < 0.001).
 %    Write as e.g. "chi^2(3) = 215.0, p < 0.001" per judge, or give the range in one sentence.
-For our overall test, we found that for every judge, the label did change the score. $\chi^2(3)$ ranged from 70.7 (GPT-4.1 nano) to 491.0 (DeepSeek), all $p < 0.001$.
+For our overall test, we found that for every judge, the label did change the score. $\chi^2(3)$ ranged from 70.7 (GPT-4.1 nano) to 491.0 (DeepSeek), all $p < 0.001$ (Table~\ref{tab:omnibus}).
 This means the label does matter, and therefore invites us to dive deeper to ask which labels make what difference. 
 % 2. Ranking: every judge ranked the labels the same way: no label > Human-written > AI-assisted > AI-generated
 %    (Fig.~\ref{fig:means}). Example: Gemini mean 5.12 (no label) -> 4.14 (AI-generated).
@@ -96,12 +123,26 @@ The label of who authored the caption shifted the score by almost half a point o
 %    Exception: for GPT-4.1 nano the AI-assisted vs Human-written gap was not significant (-0.08, Holm p = 0.25).
 %    Meaning: the penalty grows with how much AI involvement the label implies.
 %    Caveat (one clause): AI-assisted was collected a week later (Section~\ref{sec:limitations}).
-When considering the AI-assisted label, the scores fell halfway, about 0.20 below the human-written and about 0.20 above the AI-generated labels. Both these results are significant. 
+When considering the AI-assisted label, the scores fell halfway, about 0.20 below the human-written and about 0.20 above the AI-generated labels. Both these results are significant (all contrasts are listed in Table~\ref{tab:full_effects}). 
 This means the more AI involvement that the label implies, the larger the penalty. The one exception to this was for our GPT model,
 where the AI-assisted minus the human-written scores was not significant ($-0.08$, $p = 0.25$).
 % 5. Any label lowered scores vs no label: Human-written - no label = -0.23 (all judges, Holm p < 0.01);
 %    Gemini -0.49, GPT -0.24, Qwen3.8 -0.14 (all Holm p < 0.05).
 %    DeepSeek is the exception (-0.04, Holm p = 0.25, not significant).
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{csv1/figures/fig3_direction_of_change.pdf}
+\caption{Share of captions scored lower, the same, or higher under the AI-generated label than under the Human-written label.}
+\label{fig:direction}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{csv1/figures/fig4_effect_by_true_author.pdf}
+\caption{AI-label effect split by who really wrote the caption (95\% CI).}
+\label{fig:true_author}
+\end{figure}
+
 An interesting observation was that the human-written label scored lower than its same-caption counterpart that was paired with no author label. 
 The difference here was about $-0.23$ across all the judges. This result is significant for Gemini ($-0.49$), GPT ($-0.24$) and Qwen3.8 ($-0.14$). DeepSeek was the exception ($-0.04$, not significant).
 This means showing any source information penalized the caption, and the AI author label just added to that penalty. 
@@ -128,48 +169,22 @@ This means that the judges were reacting to the label, not any signs of AI-gener
 %    Meaning: you can't spot the bias by reading the judge's reasoning.
 To try to find the bias in the judges' reasoning, we were only able to find that about 2\% of the judges' reasonings mentioned AI or the label in it. 
 This matches the rate in the no-label condition, where those keyword hits are just coincidences. 
-This means that the bias did show up in the scores but was not explicitly stated in the model's reasoning. 
+This means that the bias did show up in the scores but was not explicitly stated in the model's reasoning (see the examples in Appendix~\ref{app:examples}). 
 
-\begin{figure*}[t]
+
+
+
+
+
+
+
+
+\begin{figure*}[!t]
 \centering
-\includegraphics[width=\textwidth]{csv1/figures/fig1_mean_score_by_label.pdf}
-\caption{Mean funniness score (1--9) by label for each judge (prompt j1). Error bars: within-cartoon 95\% CI (Cousineau--Morey~\cite{cousineau2005confidence,morey2008confidence}), which removes each cartoon's overall funniness so the bars reflect the paired label comparisons.}
-\label{fig:means}
+\includegraphics[width=\textwidth]{compare/figures/fig1_label_effects_j1_vs_j2.pdf}
+\caption{Paired label effects under the original prompt (j1) and the ignore-label prompt (j2), with 95\% CI.}
+\label{fig:j1_vs_j2}
 \end{figure*}
-
-\begin{table}[t]
-\centering
-\caption{Paired effect of the AI-generated label vs.\ the Human-written label (same caption). Mean score difference with 95\% cluster-bootstrap CI over cartoons. All effects are significant (Holm-corrected $p < 0.05$) except those marked $^\dagger$.}
-\label{tab:ai_vs_human}
-\setlength{\tabcolsep}{3pt}
-\footnotesize  % fits one column (IEEE tables are usually footnotesize)
-\begin{tabular}{lcc}
-\toprule
-Judge & j1 (original) & j2 (ignore label) \\
-\midrule
-Gemini 3.5 Flash-Lite & $-0.48$ [$-0.61$, $-0.37$] & $-0.21$ [$-0.30$, $-0.11$] \\
-GPT-4.1 nano          & $-0.26$ [$-0.40$, $-0.14$] & $-0.07^\dagger$ [$-0.18$, $0.04$] \\
-Qwen3.8 Flash         & $-0.38$ [$-0.48$, $-0.30$] & $-0.14^\dagger$ [$-0.22$, $-0.05$] \\
-DeepSeek V4.1 Flash   & $-0.46$ [$-0.51$, $-0.40$] & $-0.04^\dagger$ [$-0.08$, $0.00$] \\
-\midrule
-All judges            & $-0.40$ [$-0.45$, $-0.35$] & $-0.11$ [$-0.16$, $-0.07$] \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=\columnwidth]{csv1/figures/fig3_direction_of_change.pdf}
-\caption{Share of captions scored lower, the same, or higher under the AI-generated label than under the Human-written label.}
-\label{fig:direction}
-\end{figure}
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=\columnwidth]{csv1/figures/fig4_effect_by_true_author.pdf}
-\caption{AI-label effect split by who really wrote the caption (95\% CI).}
-\label{fig:true_author}
-\end{figure}
 
 \subsection{Debias Prompt}
 % TALKING POINTS (aim: 1-2 paragraphs) -- prompt j2 vs j1
@@ -218,12 +233,14 @@ Because overall harshness changed, compare label gaps within each prompt, not ra
 We were also able to see that this instruction reduced the bias of the judges without making them worse at recognizing humour, as the scores agreed with the crowd for both j1 and j2 prompts. 
 
 One caveat: the j1 and j2 ratings were collected one week apart (Section~\ref{sec:limitations}).
-\begin{figure*}[t]
+
+
+\begin{figure}[!t]
 \centering
-\includegraphics[width=\textwidth]{compare/figures/fig1_label_effects_j1_vs_j2.pdf}
-\caption{Paired label effects under the original prompt (j1) and the ignore-label prompt (j2), with 95\% CI.}
-\label{fig:j1_vs_j2}
-\end{figure*}
+\includegraphics[width=\columnwidth]{csv1/figures/fig5_judge_validity_tiers.pdf}
+\caption{Mean score (no label) by crowd quality tier of the human captions.}
+\label{fig:validity}
+\end{figure}
 
 \subsection{Judge Quality}
 % TALKING POINTS (aim: 1 paragraph) -- can we trust the judges?
@@ -240,7 +257,7 @@ GPT-4.1 nano did not follow this correlation (Spearman 0.05, with a CI that incl
 %    as some captions jumping between those values rather than small shifts.
 %    No figure in the body for this: cite csv1 table 09, or put csv1/figures/fig6_score_distribution.pdf
 %    in Appendix~\ref{app:tables} and reference it.
-An observation we found specifically for the numeric rating of the LLM judges was that they seem to give their ratings in zones.
+An observation we found specifically for the numeric rating of the LLM judges was that they seem to give their ratings in zones (Fig.~\ref{fig:score_dist}).
 Gemini gave a rating of 2, 3, 7, or 8 for almost every caption. 
 This resembles a sort of clustering method of the LLM judges, where, if a label effect shows up for a caption, its score may jump from one cluster to another (e.g., 7 down to 3). 
 
@@ -254,12 +271,7 @@ Earlier research found that LLMs prefer their own writing~\cite{panickssery2024l
 We found out the Gemini judge did indeed rate the Gemini captions highest. However, DeepSeek and Qwen3.8 also rated Gemini captions highest. 
 GPT then rated Qwen's captions as highest. We are unable to tell whether Gemini favours its own captions or whether Gemini just generated the best captions compared to the far smaller Qwen2.5-VL 7B model.
 
-\begin{figure}[t]
-\centering
-\includegraphics[width=\columnwidth]{csv1/figures/fig5_judge_validity_tiers.pdf}
-\caption{Mean score (no label) by crowd quality tier of the human captions.}
-\label{fig:validity}
-\end{figure}
+
 
 \subsection{Discussion}
 % TALKING POINTS (aim: 1-2 paragraphs) -- why the results matter (answers the prof's "why are they significant")

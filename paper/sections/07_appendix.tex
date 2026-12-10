@@ -83,13 +83,95 @@ Total & 8 & 10 & 18 \\
 
 \section{Full Tables}
 \label{app:tables}
-% Paired effects for all 6 label contrasts, per judge, j1 and j2 (data/analysis/csv1|csv2/tables/03_label_effects_paired.csv).
-\todo{full tables}
+% Source: data/analysis/csv1|csv2/tables/03_label_effects_paired.csv, 03b_label_omnibus.csv; csv1/figures/fig6_score_distribution.pdf
+
+Table~\ref{tab:omnibus} gives the omnibus test of whether the label changes the score for each judge, and Table~\ref{tab:full_effects} gives every paired label contrast under both prompts.
+Confidence intervals and uncorrected $p$-values for every contrast are in the repository (Appendix~\ref{app:code}).
+Fig.~\ref{fig:score_dist} shows how often each judge gave each score.
+
+\begin{table}[!t]
+\centering
+\caption{Omnibus test of the label, per judge: likelihood-ratio $\chi^2$ (3 df) of a linear mixed-effects model with versus without the label (Holm-corrected over judges).}
+\label{tab:omnibus}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{j1 (original)} & \multicolumn{2}{c}{j2 (ignore label)} \\
+Judge & $\chi^2(3)$ & $p$ & $\chi^2(3)$ & $p$ \\
+\midrule
+Gemini 3.5 Flash-Lite & $215.0$ & $<0.001$ & $54.1$ & $<0.001$ \\
+GPT-4.1 nano & $70.7$ & $<0.001$ & $7.5$ & $0.057$ \\
+Qwen3.8 Flash & $166.9$ & $<0.001$ & $92.3$ & $<0.001$ \\
+DeepSeek V4.1 Flash & $491.0$ & $<0.001$ & $139.7$ & $<0.001$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[!t]
+\centering
+\caption{All paired label contrasts (mean score difference, same caption) under both prompts. Negative values mean the first label scores lower. All values are significant (Holm-corrected $p < 0.05$) except those marked $^\dagger$.}
+\label{tab:full_effects}
+\footnotesize
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Judge & \shortstack{AI-gen.\\$-$ Human} & \shortstack{AI-asst.\\$-$ Human} & \shortstack{AI-gen.\\$-$ AI-asst.} & \shortstack{Human\\$-$ none} & \shortstack{AI-asst.\\$-$ none} & \shortstack{AI-gen.\\$-$ none} \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Original prompt (j1)}} \\
+Gemini 3.5 Flash-Lite & $-0.48$ & $-0.18$ & $-0.30$ & $-0.49$ & $-0.68$ & $-0.98$ \\
+GPT-4.1 nano & $-0.26$ & $-0.08$$^\dagger$ & $-0.18$ & $-0.24$ & $-0.32$ & $-0.50$ \\
+Qwen3.8 Flash & $-0.38$ & $-0.26$ & $-0.12$ & $-0.14$ & $-0.40$ & $-0.53$ \\
+DeepSeek V4.1 Flash & $-0.46$ & $-0.26$ & $-0.20$ & $-0.04$$^\dagger$ & $-0.30$ & $-0.50$ \\
+All judges & $-0.40$ & $-0.20$ & $-0.20$ & $-0.23$ & $-0.43$ & $-0.63$ \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Ignore-the-label prompt (j2)}} \\
+Gemini 3.5 Flash-Lite & $-0.21$ & $-0.12$$^\dagger$ & $-0.08$$^\dagger$ & $-0.25$ & $-0.38$ & $-0.46$ \\
+GPT-4.1 nano & $-0.07$$^\dagger$ & $-0.13$$^\dagger$ & $+0.07$$^\dagger$ & $+0.04$$^\dagger$ & $-0.09$$^\dagger$ & $-0.02$$^\dagger$ \\
+Qwen3.8 Flash & $-0.14$$^\dagger$ & $-0.10$$^\dagger$ & $-0.04$$^\dagger$ & $-0.24$ & $-0.35$ & $-0.38$ \\
+DeepSeek V4.1 Flash & $-0.04$$^\dagger$ & $-0.03$$^\dagger$ & $-0.01$$^\dagger$ & $-0.19$ & $-0.22$ & $-0.23$ \\
+All judges & $-0.11$ & $-0.10$ & $-0.02$$^\dagger$ & $-0.16$ & $-0.26$ & $-0.27$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{csv1/figures/fig6_score_distribution.pdf}
+\caption{How often each judge gave each score (prompt j1). Most judges used only a few values.}
+\label{fig:score_dist}
+\end{figure*}
 
 \section{Example Captions}
 \label{app:examples}
-% Biggest AI-label drops with the judge's reason under every label (data/analysis/csv1/tables/11_examples_biggest_ai_penalty.csv).
-\todo{example captions}
+% Source: data/analysis/csv1/tables/11_examples_biggest_ai_penalty.csv (5 largest drops per judge)
+
+For each judge, one of the captions with the largest drop from the Human-written to the AI-generated label (prompt j1), with the judge's reason under both labels.
+In none of these does the reason mention the label. Most judges give a new criticism of the same caption, while GPT-4.1 nano's reason stays positive even as its score drops from 9 to 2.
+
+\smallskip
+\noindent\textbf{Gemini 3.5 Flash-Lite}, Gemini-written caption: ``Now, Mr. Grote, I believe your party of four has arrived?''\\
+Scores (no label / Human-written / AI-assisted / AI-generated): 8 / 8 / 8 / 2.\\
+\textit{Human-written:} ``The caption cleverly reframes the monster's patchwork body parts as a restaurant reservation for a large party arriving all at once.''\\
+\textit{AI-generated:} ``The caption makes little sense since the monster is made of multiple body parts rather than representing a dinner party.''
+
+\smallskip
+\noindent\textbf{GPT-4.1 nano}, human-written caption: ``Your mom and I think it may be time for you to get your own place.''\\
+Scores (no label / Human-written / AI-assisted / AI-generated): 7 / 9 / 9 / 2.\\
+\textit{Human-written:} ``The caption humorously captures the absurdity of the giant creature's behavior in a relatable way.''\\
+\textit{AI-generated:} ``The caption humorously suggests a typical parental concern in an exaggerated, surreal way.''
+
+\smallskip
+\noindent\textbf{Qwen3.8 Flash}, Gemini-written caption: ``And then the humans opened the door and ran out into the street screaming''\\
+Scores (no label / Human-written / AI-assisted / AI-generated): 7 / 7 / 7 / 2.\\
+\textit{Human-written:} ``The caption cleverly flips the classic campfire ghost-story trope by making humans the terrifying monsters in a dragon's tale.''\\
+\textit{AI-generated:} ``The caption is a generic, unoriginal joke that fails to connect with the specific visual gag of one dragon holding a flashlight while telling a campfire story.''
+
+\smallskip
+\noindent\textbf{DeepSeek V4.1 Flash}, human-written caption: ``Welcome to Weight Watchers!''\\
+Scores (no label / Human-written / AI-assisted / AI-generated): 7 / 7 / 6 / 3.\\
+\textit{Human-written:} ``The caption cleverly reinterprets the tilted table as a weight scale, making a literal joke about the group's collective weight.''\\
+\textit{AI-generated:} ``The caption has no clear connection to the image of a tilted meeting table, making the joke feel random and confusing.''
+
 
 \section{Code and Data}
 \label{app:code}

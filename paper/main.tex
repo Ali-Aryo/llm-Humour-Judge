@@ -11,11 +11,24 @@
 \usepackage{textcomp}
 \usepackage{xcolor}
 \usepackage{booktabs}
+\usepackage{array}
 \usepackage{url}
 \usepackage{listings}
 \lstset{basicstyle=\ttfamily\footnotesize, breaklines=true, columns=fullflexible, keepspaces=true,
         frame=single, framesep=3pt, xleftmargin=3pt, xrightmargin=3pt, aboveskip=4pt, belowskip=6pt}
-\usepackage[hidelinks]{hyperref}  % load last: refs and citations clickable in the PDF, printed as plain text
+\usepackage[hidelinks]{hyperref}
+
+% Float placement: let LaTeX put more/larger figures on a page, so they stay near the text that cites them
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.75}
+\renewcommand{\dbltopfraction}{0.9}
+\renewcommand{\dblfloatpagefraction}{0.75}
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{6}
+\setcounter{dbltopnumber}{3}  % load last: refs and citations clickable in the PDF, printed as plain text
 
 % Figures come straight from the analysis output, so re-running analyze_results.py updates the paper.
 \graphicspath{{../data/analysis/}{figures/}}  % figures/: pipeline diagrams (rendered from the Obsidian Excalidraw file)
@@ -29,7 +42,7 @@
 
 \author{
 \IEEEauthorblockN{Ali-Aryo Otufat-Shamsi}
-\IEEEauthorblockA{\textit{School of Computing Science} \\
+\IEEEauthorblockA{\textit{School of Engineering Science} \\
 \textit{Simon Fraser University}\\
 Burnaby, Canada \\
 aoa25@sfu.ca}
@@ -51,7 +64,7 @@ We test whether such a label changes how LLM judges score humour.
 We build a benchmark of 708 captions for 25 New Yorker cartoons, pairing 354 crowd-rated human captions with 354 captions from two AI generators.
 Four vision-language judges from four labs rate every caption, presented as a social media post with its cartoon, under four labels: none, ``Human-written'', ``AI-assisted'' and ``AI-generated''.
 Because only the label changes, any difference in score is caused by the label.
-Every judge scored captions lowest under the ``AI-generated'' label, on average 0.40 points below the same captions labelled ``Human-written'' on a 1--9 scale (all Holm-corrected p<0.01), with ``AI-assisted'' falling in between.
+Every judge scored captions lowest under the ``AI-generated'' label, on average 0.40 points below the same captions labelled ``Human-written'' on a 1--9 scale (all Holm-corrected $p < 0.01$), with ``AI-assisted'' falling in between.
 The penalty applied to human-written captions as well as AI-written ones, and the judges' explanations rarely mentioned the label.
 Adding an instruction to ignore the label reduced the gap by about 71\%, but showing any label still lowered scores for three of the four judges.
 These results show that LLM humour judges inherit an AI-label bias, and that source labels should be removed before evaluation.
@@ -75,8 +88,6 @@ computational humour, LLM-as-a-judge, AI disclosure, label bias, evaluation
 
 \input{sections/08_author_contributions}
 
-% While drafting: list every reference in refs.bib even if not cited yet. Remove once all are \cite-d.
-\nocite{*}
 \bibliographystyle{IEEEtran}
 \bibliography{refs}
 
