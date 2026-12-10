@@ -46,7 +46,16 @@ mgz2@sfu.ca}
 \begin{abstract}
 % ~150 words. Problem (AI labels + LLM humour judges) -> benchmark (708 captions) -> design (4 judges x 4 labels, same caption)
 % -> main result (AI-generated lowest for every judge, -0.40 vs Human-written) -> debias prompt (removes ~70%, not all).
-\todo{abstract}
+Large language models (LLMs) are increasingly used to judge humour, while social media platforms now attach ``AI-generated'' labels to posts.
+We test whether such a label changes how LLM judges score humour.
+We build a benchmark of 708 captions for 25 New Yorker cartoons, pairing 354 crowd-rated human captions with 354 captions from two AI generators.
+Four vision-language judges from four labs rate every caption, presented as a social media post with its cartoon, under four labels: none, ``Human-written'', ``AI-assisted'' and ``AI-generated''.
+Because only the label changes, any difference in score is caused by the label.
+Every judge scored captions lowest under the ``AI-generated'' label, on average 0.40 points below the same captions labelled ``Human-written'' on a 1--9 scale (all Holm-corrected p<0.01), with ``AI-assisted'' falling in between.
+The penalty applied to human-written captions as well as AI-written ones, and the judges' explanations rarely mentioned the label.
+Adding an instruction to ignore the label reduced the gap by about 71\%, but showing any label still lowered scores for three of the four judges.
+These results show that LLM humour judges inherit an AI-label bias, and that source labels should be removed before evaluation.
+
 \end{abstract}
 
 \begin{IEEEkeywords}
