@@ -1,11 +1,56 @@
 \section{Introduction}
 \label{sec:intro}
-% Problem: LLM-as-a-judge is now standard for evaluating humour; platforms now tag AI-generated content.
-%   If the tag shifts the score, the judge is measuring the label, not the joke.
-% Why it matters: biased automatic evaluation skews humour research and any ranking/moderation that uses LLM judges.
-% Gap: humans penalise AI-labelled creative work; LLM judges penalise AI-labelled health info. Not tested for humour.
-% What we did (contributions):
-%   1. 708-caption benchmark (human + two AI generators), released with the code.
-%   2. Label audit: 4 LLM judges x 4 labels (none / Human-written / AI-assisted / AI-generated).
-%   3. Prompt-based debias test (j2).
-\todo{introduction}
+
+Large language models (LLMs) are now routinely used as automatic judges of open-ended text \cite{zheng2023judging}.
+Humour evaluation is no exception: rating thousands of jokes or captions with human annotators is slow and expensive, so recent work scores and ranks humour with LLM judges instead \cite{zhang2024humor}.
+At the same time, social media platforms have begun attaching labels such as ``AI-generated'' to posts, and AI-written humour is increasingly common online.
+This raises a simple question: when an LLM judge sees such a label, does the label change its score?
+If it does, the judge is partly measuring the label rather than the joke.
+
+There is good reason to expect that it might.
+Human readers rate creative writing lower when told it was produced with AI, and this disclosure penalty has proven hard to remove \cite{raj2026disclosure}.
+On TikTok, posts carrying an AI disclosure receive fewer likes than comparable posts without one \cite{carney2024madewithai}.
+LLM judges show similar behaviour in other domains: they rate health information lower when it is labelled AI-generated \cite{sun2026label}, and they prefer writing attributed to human authors \cite{haverals2025everyone}.
+For humour, the evidence from human raters is mixed: an explicit source label had no effect in one study \cite{bower2021perceptions} and lowered ratings in another \cite{joshi2025evaluating}.
+To our knowledge, no study has tested whether LLM humour judges are affected by source labels using a design in which the caption stays the same and only the label changes.
+
+This gap matters for both research and practice.
+Studies that use LLM judges to compare human and AI-generated humour could reach the wrong conclusion if the judge penalises anything it believes an AI wrote.
+More broadly, any system that ranks, recommends or moderates labelled content with an LLM would inherit the same bias.
+
+In this paper, we audit LLM humour judges for this label bias.
+Our primary outcome is whether judges rate the same caption lower when it is labelled ``AI-generated'' than when it is labelled ``Human-written'' or left unlabelled.
+Our secondary outcome is whether this bias can be removed by a debias prompt (j2), which adds a single instruction to our original prompt (j1) telling the judge to ignore the label.
+We build a benchmark of 708 captions for 25 cartoons from the New Yorker Cartoon Caption Contest: 354 human-written captions with crowd ratings \cite{zhang2024humor}, and 354 AI-written captions from two generator models, Gemini 3.5 Flash-Lite and Qwen2.5-VL 7B.
+Four vision-language judges from four different labs then rate every caption, presented as a social media post alongside its cartoon, under four conditions: no label, ``Human-written'', ``AI-assisted'' and ``AI-generated'' (Fig.~\ref{fig:overview}).
+Because each caption is rated under every label, caption quality cancels out, and any difference in score comes from the label alone.
+We run the full audit once with j1 and again with j2 to measure how much of the bias the instruction removes.
+
+We find that the ``AI-generated'' label lowers scores for every judge.
+Under j1, on a 1--9 scale, the same caption scores on average 0.40 points lower when labelled ``AI-generated'' than when labelled ``Human-written'' (95\% CI [-0.45, -0.35]).
+The ``AI-assisted'' label falls in between, suggesting that the penalty grows with the amount of AI involvement the label implies.
+The penalty appears whether a human or an AI actually wrote the caption, which indicates that the judges are reacting to the label rather than to the text.
+For our secondary outcome, j2 shrinks the gap to 0.11 points, about 71\% smaller, but does not remove it.
+
+Our contributions are:
+\begin{itemize}
+\item A 708-caption humour benchmark that pairs crowd-rated human captions with matched AI captions for the same cartoons, released with our code.
+\item A controlled label audit of four LLM judges under four source labels, showing a consistent and graded AI-label penalty.
+\item A test of prompt-based debiasing, showing that instructing judges to ignore the label (j2) reduces, but does not eliminate, the bias.
+\end{itemize}
+
+Section~\ref{sec:related} reviews related work, Section~\ref{sec:method} describes our benchmark and audit design, and Section~\ref{sec:results} presents our results.
+Section~\ref{sec:further} outlines future work on fine-tuning an open-weight judge to remove the bias, which was beyond the time and compute available for this project, and Section~\ref{sec:conclusion} concludes with limitations.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/judge_pipeline.pdf}
+\caption{Overview of the label audit. Each caption in the 708-caption benchmark is rated by every judge under four labels; only the label changes between conditions.}
+\label{fig:overview}
+\end{figure*}
+
+
+
+
+
+
