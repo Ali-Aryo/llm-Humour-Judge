@@ -12,9 +12,13 @@
 \usepackage{xcolor}
 \usepackage{booktabs}
 \usepackage{url}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\footnotesize, breaklines=true, columns=fullflexible, keepspaces=true,
+        frame=single, framesep=3pt, xleftmargin=3pt, xrightmargin=3pt, aboveskip=4pt, belowskip=6pt}
+\usepackage[hidelinks]{hyperref}  % load last: refs and citations clickable in the PDF, printed as plain text
 
 % Figures come straight from the analysis output, so re-running analyze_results.py updates the paper.
-\graphicspath{{../data/analysis/}}
+\graphicspath{{../data/analysis/}{figures/}}  % figures/: pipeline diagrams (rendered from the Obsidian Excalidraw file)
 
 % Highlight unfinished bits; remove before submitting.
 \newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}

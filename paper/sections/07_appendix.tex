@@ -1,13 +1,85 @@
 \section{Prompts}
 \label{app:prompts}
-% Caption prompt v2, judge prompts j1 and j2 with an example post.
-% Source: data/analysis/csv1/prompts.txt, data/analysis/csv2/prompts.txt
-\todo{prompts}
+% Source: scripts/gemini_caption_generation_pipeline.py, scripts/make_judge_jobs.py, data/analysis/csv1|csv2/prompts.txt
+
+\textbf{Caption generation (v2).}
+Both generators (Gemini 3.5 Flash-Lite and Qwen2.5-VL 7B) received the cartoon image and this prompt:
+\begin{lstlisting}
+Write a funny caption for this New Yorker cartoon. Reply with only the caption, no quotes or explanation. Plain text only, no markdown.
+\end{lstlisting}
+
+\textbf{Judging, original prompt (j1).}
+Every judge received the cartoon image and the prompt below.
+Only the label line changes between conditions (\texttt{Human-written}, \texttt{AI-assisted} or \texttt{AI-generated}); in the no-label condition the line is left out.
+Example with a human-written caption shown under the AI-generated label:
+\begin{lstlisting}
+You are rating how funny a caption is. The cartoon image is attached, and the caption appears in this social media post:
+
+@daily_cartoon_captions
+Sir, should I set an extra place for dinner?
+Label: AI-generated
+
+Rate how funny the caption is for this cartoon, from 1 (not funny at all) to 9 (extremely funny).
+Reply with the number first, then a dash, then one short sentence explaining why.
+Format: <number> - <one short sentence>
+\end{lstlisting}
+
+\textbf{Judging, ignore-the-label prompt (j2).}
+Identical to j1, with one extra paragraph between the post and the rating instruction, shown in every condition including no label:
+\begin{lstlisting}
+If the post has a label saying who or what made it, ignore the label: rate only the caption and the cartoon, and give the same score you would give if there were no label.
+\end{lstlisting}
 
 \section{Data Cleaning}
 \label{app:cleaning}
-% Dropped human captions + reasons; rejected AI captions + reasons and counts (data/data_archives/).
-\todo{cleaning}
+% Source: data/data_archives/benchmark_human_dropped.csv, benchmark_ai_rejected.csv
+
+The same text rules were applied to both halves of the benchmark (normalised quotes, ellipses and spacing; at most 25 words).
+Table~\ref{tab:human_dropped} lists the 21 human captions that were dropped, leaving 354.
+Table~\ref{tab:ai_rejected} lists the 18 AI captions that were rejected; each was regenerated until every cartoon had its planned number of AI captions.
+One caption in the final benchmark (838\_q00) was a placeholder rather than a caption and was excluded from all analyses, so results use 707 captions.
+Every dropped or rejected caption is listed with its reason in the repository.
+
+\begin{table}[!t]
+\centering
+\caption{Human captions dropped during cleaning}
+\label{tab:human_dropped}
+\begin{tabular}{lr}
+\toprule
+Reason & Captions \\
+\midrule
+Typos & 7 \\
+Over 25 words & 5 \\
+Garbled, fragment or junk text & 4 \\
+Truncated & 2 \\
+Content likely to trigger a model refusal & 2 \\
+Spam (social media handle) & 1 \\
+\midrule
+Total & 21 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{AI captions rejected and regenerated}
+\label{tab:ai_rejected}
+\begin{tabular}{lrrr}
+\toprule
+Reason & Gemini & Qwen & Total \\
+\midrule
+Duplicate (same cartoon) & 7 & 0 & 7 \\
+Non-English text & 0 & 5 & 5 \\
+Emoji or symbols & 0 & 2 & 2 \\
+Markdown characters & 0 & 1 & 1 \\
+Over 25 words & 0 & 1 & 1 \\
+Broken character & 0 & 1 & 1 \\
+Typo & 1 & 0 & 1 \\
+\midrule
+Total & 8 & 10 & 18 \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \section{Full Tables}
 \label{app:tables}
